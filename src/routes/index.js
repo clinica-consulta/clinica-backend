@@ -1,6 +1,7 @@
 const { Router } = require("express");
 
-const { autenticar, permitir } = require("../middlewares/auth");
+const { autenticar, permitir, EQUIPE } = require("../middlewares/auth");
+const dados = require("../controllers/dadosController");
 const saude = require("../controllers/saudeController");
 
 const rotas = Router();
@@ -22,10 +23,11 @@ rotas.use("/especialidades", require("./especialidadeRoutes"));
 rotas.use("/convenios", require("./convenioRoutes"));
 rotas.use("/configuracoes", require("./configuracaoRoutes"));
 rotas.use("/pagamentos", require("./pagamentoRoutes"));
-// Saúde e métricas (observabilidade).
+// Dados, indicadores e observabilidade (Projeto Integrador II).
+rotas.use("/dados", require("./dadosRoutes"));
+rotas.get("/indicadores", autenticar, permitir(...EQUIPE), dados.indicadores);
+rotas.use("/telemetria", require("./telemetriaRoutes"));
 rotas.get("/health", saude.health);
 rotas.get("/metricas", autenticar, permitir("administrador"), saude.metricas);
-// Sensores da clínica (extensão opcional de automação).
-rotas.use("/telemetria", require("./telemetriaRoutes"));
 
 module.exports = rotas;
