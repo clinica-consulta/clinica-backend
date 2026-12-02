@@ -27,6 +27,23 @@ Na primeira vez, o `npm run setup` cria sozinho o `.env` na raiz, com um segredo
 | `STRIPE_PUBLISHABLE_KEY` | vazio. Chave publicável do Stripe (`pk_test_...`), enviada ao site para exibir o formulário de pagamento |
 | `STRIPE_WEBHOOK_SECRET` | vazio. Segredo de assinatura do webhook (`whsec_...`). Obrigatório para confirmar Pix e boleto |
 | `FRONTEND_URL` | vazio (usa o primeiro endereço de `CORS_ORIGIN`). Endereço do site, usado no retorno de métodos com redirecionamento e no e-mail de cobrança |
+| `LOG_LEVEL` | `info`. Nível dos logs em JSON: `debug`, `info`, `aviso`, `erro` ou `silencioso` (nos testes o padrão é silencioso) |
+| `DISPOSITIVO_TOKEN` | vazio. Token dos sensores da clínica (`POST /api/telemetria`); sem ele a telemetria fica desligada (503) |
+| `AMBIENTE` | vazio. Nome do ambiente exibido no `/api/health` (no Render aparece `render`) |
+
+O modelo completo, sem valores secretos, está em [`.env.example`](../.env.example).
+
+### Dados, análise e sensores
+
+```bash
+npm run dados:gerar            # regenera data/sample/ (sempre igual: semente fixa)
+npm run dados:validar          # valida os CSV sem gravar (o pipeline usa este)
+npm run dados:importar         # importa os CSV no banco do MONGODB_URI
+npm run dados:analise-preparar # gera analise/dados/ para a análise em Python
+npm run sensores:simular       # envia leituras simuladas (precisa de DISPOSITIVO_TOKEN e API_URL)
+```
+
+Detalhes do fluxo de dados e dos indicadores em [dados.md](dados.md); operação, logs e recuperação em [operacao.md](operacao.md).
 
 ### Banco e acessos iniciais
 
