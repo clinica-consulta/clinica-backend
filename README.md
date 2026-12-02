@@ -9,10 +9,34 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Pagamentos-Stripe-635BFF?logo=stripe&logoColor=white)
 ![Render](https://img.shields.io/badge/Publicado%20no-Render-46E3B7?logo=render&logoColor=white)
+[![CI/CD](https://github.com/clinica-consulta/clinica-backend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/clinica-consulta/clinica-backend/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/clinica-consulta/clinica-backend/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/clinica-consulta/clinica-backend/actions/workflows/codeql.yml)
+[![Monitoramento](https://github.com/clinica-consulta/clinica-backend/actions/workflows/monitoramento.yml/badge.svg)](https://github.com/clinica-consulta/clinica-backend/actions/workflows/monitoramento.yml)
 
-[Site](https://gestao-consultas.vercel.app) · [API](https://clinica-senai-api.onrender.com) · [Interface web](https://github.com/clinica-consulta/clinica-frontend) · [Versões](https://github.com/clinica-consulta/clinica-backend/releases) · [Quadro do projeto](https://github.com/orgs/clinica-consulta/projects/3)
+[Site](https://gestao-consultas.vercel.app) · [API](https://clinica-senai-api.onrender.com) · [Interface web](https://github.com/clinica-consulta/clinica-frontend) · [Versões](https://github.com/clinica-consulta/clinica-backend/releases) · [Quadro do projeto](https://github.com/orgs/clinica-consulta/projects/3) · [Health check](https://clinica-senai-api.onrender.com/api/health) · [Imagem Docker](https://github.com/clinica-consulta/clinica-backend/pkgs/container/clinica-backend)
 
 </div>
+
+---
+
+> ### Projeto Integrador II · DevOps, Ciência de Dados e Computação em Nuvem
+>
+> Plano e evidências em PDF: [`docs/plano-projeto-integrador-ii.pdf`](docs/plano-projeto-integrador-ii.pdf). A fonte editável e o roteiro de apresentação estão no repositório [clinica-documentacao](https://github.com/clinica-consulta/clinica-documentacao/tree/main/docs).
+>
+> | Etapa do fluxo | Onde ver |
+> |---|---|
+> | Fonte de dados (CSV sintético, 2 origens) | [`data/sample/`](data/sample) · gerador [`scripts/gerar-dados-sinteticos.js`](scripts/gerar-dados-sinteticos.js) |
+> | Ingestão, validação e tratamento | [`src/dados/`](src/dados) · `POST /api/dados/importacoes` · [docs/dados.md](docs/dados.md) |
+> | Armazenamento | MongoDB Atlas: `atendimentos_historico`, `lotes_importacao`, `telemetria` ([seção 8](#8-modelagem-de-dados)) |
+> | Indicadores (fórmula, fonte, interpretação) | `GET /api/indicadores` · [docs/dados.md](docs/dados.md#5-indicadores) · página **Indicadores e dados** do site |
+> | Análise de dados (Python) | [`analise/`](analise) · [relatório gerado](analise/resultados/relatorio.md) |
+> | Nuvem | [Render](https://clinica-senai-api.onrender.com/api/health) + MongoDB Atlas + [Vercel](https://gestao-consultas.vercel.app) · [`render.yaml`](render.yaml) |
+> | Pipeline, testes, versão e imagem | [`.github/workflows/`](.github/workflows) · [execuções](https://github.com/clinica-consulta/clinica-backend/actions) · [`Dockerfile`](Dockerfile) · [`docker-compose.yml`](docker-compose.yml) |
+> | Logs, métricas, alertas e recuperação | [docs/operacao.md](docs/operacao.md) · `GET /api/health` · `GET /api/metricas` |
+> | Decisões técnicas | [docs/decisoes/](docs/decisoes) |
+> | Automação (opcional) | sensores da clínica: `POST /api/telemetria` · [`scripts/simulador-sensores.js`](scripts/simulador-sensores.js) |
+>
+> **Rodar tudo em 3 comandos:** `docker compose up -d --build` → `docker compose --profile dados run --rm importador` → abrir <http://localhost:3000/api/health>.
 
 ---
 
@@ -271,10 +295,16 @@ src/
 ├── models/         Esquemas das coleções do MongoDB
 ├── routes/         Rotas da API (/api/...)
 ├── services/       Agenda, notificações, e-mail e pagamentos (Stripe)
+├── dados/          Ingestão de CSV, validação, tratamento e cálculo dos indicadores
+├── observabilidade/ Logs estruturados, request id, métricas e versão em execução
 ├── seed/           Preparação do banco e corpo clínico
 └── utils/          Datas, CPF, textos e erros
-tests/              Testes de integração
-docs/               Guia técnico de desenvolvimento e implantação
+tests/              Testes unitários (dados) e de integração (API completa)
+scripts/            Gerador de dados sintéticos, importação/validação de CSV e simulador de sensores
+data/sample/        Histórico de atendimentos (fonte de dados) em CSV
+analise/            Análise exploratória em Python e relatório gerado
+docs/               Guias técnicos (desenvolvimento, dados, operação) e decisões (ADR)
+.github/workflows/  Pipeline de CI/CD, release, CodeQL e monitoramento
 ```
 
 ---
@@ -296,6 +326,9 @@ docs/               Guia técnico de desenvolvimento e implantação
 | `notificacoes` | Avisos, lembretes e documentos médicos |
 | `configuracoes` | Dados e preferências da clínica |
 | `contadores` | Sequência dos códigos das consultas |
+| `atendimentos_historico` | Histórico de atendimentos importado de CSV, tratado e anonimizado, com origem e lote |
+| `lotes_importacao` | Auditoria de cada importação: arquivo, hash, linhas aceitas/rejeitadas e motivos |
+| `telemetria` | Leituras dos sensores da clínica (expiram em 30 dias) |
 
 ### 8.2 Relacionamentos principais
 
@@ -346,6 +379,10 @@ Todas as rotas ficam sob o prefixo `/api` e trocam dados em JSON. São públicas
 | Configurações | `/configuracoes` | consultar e atualizar |
 | Usuários | `/usuarios` | gestão da equipe interna |
 | Relatórios | `/relatorios/resumo` | indicadores do painel |
+| Dados | `/dados` | importar CSV, lotes e rejeições, relatório de qualidade e exportação dos dados tratados |
+| Indicadores | `/indicadores` | absenteísmo, cancelamento, antecedência, efeito da confirmação e receita perdida, com filtros |
+| Telemetria | `/telemetria` | leituras dos sensores (token do dispositivo) e resumo com conformidade |
+| Saúde | `/health`, `/metricas` | health check público com versão e commit; métricas para o administrador |
 
 **Rotas de pagamento**
 
@@ -425,12 +462,20 @@ Os testes de integração, escritos com `node:test` e Supertest, executam a API 
 | Consultas | Agendamento, elegibilidade, conflito de horário, remarcação e cancelamento |
 | Pagamentos | Cobrança apenas para particular; fluxo Stripe com Pix pendente e compensado; webhook repetido; assinatura inválida |
 | Dados iniciais | Preparação do banco e atualização do corpo clínico |
+| Dados (unitários) | Cada regra de validação e tratamento do CSV, cálculo dos indicadores e alertas |
+| Fluxo de dados (integração) | Importação ponta a ponta, rejeição com motivo, idempotência, filtros dos indicadores, exportação |
+| Observabilidade e telemetria | Health check com versão, request id, métricas, token do dispositivo e alerta da geladeira |
 
 Execução:
 
 ```bash
-npm test
+npm test               # todos os testes
+npm run test:coverage  # com relatório de cobertura
+npm run lint           # análise estática
+npm run dados:validar  # esquema e qualidade dos CSV
 ```
+
+Todos rodam no pipeline (`.github/workflows/ci.yml`) a cada push e pull request, junto com auditoria de dependências, detecção de segredos, CodeQL e o smoke test da imagem Docker.
 
 ---
 
@@ -444,7 +489,10 @@ npm test
 | Pagamentos | Stripe |
 | E-mail | Brevo |
 
-As variáveis de ambiente, a preparação do banco e a configuração do Stripe estão descritas no guia técnico [docs/desenvolvimento.md](docs/desenvolvimento.md).
+| Imagem Docker | [GitHub Container Registry](https://github.com/clinica-consulta/clinica-backend/pkgs/container/clinica-backend) |
+| Pipeline | [GitHub Actions](https://github.com/clinica-consulta/clinica-backend/actions) |
+
+As variáveis de ambiente, a preparação do banco e a configuração do Stripe estão descritas no guia técnico [docs/desenvolvimento.md](docs/desenvolvimento.md). Como iniciar, testar e desligar cada ambiente, identificar a versão no ar, investigar falhas e voltar à versão anterior está em [docs/operacao.md](docs/operacao.md).
 
 ---
 
@@ -454,6 +502,9 @@ O projeto resultou em uma API funcional e publicada, integrada à interface web 
 
 | Versão | Entregas |
 |---|---|
+| [1.16.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.16.0) | Projeto Integrador II: ingestão e qualidade de dados, indicadores, análise em Python, observabilidade, Docker, pipeline de CI/CD e telemetria de sensores |
+| [1.15.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.15.0) | Consulta particular confirmada só depois do pagamento |
+| [1.14.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.14.0) | Novo pagamento após Pix ou boleto não pago, aviso de cancelamento no portal e avisos da recepção para o administrador |
 | [1.13.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.13.0) | Lista de espera por horário, aviso do dia, e-mails com a logo e exclusão completa |
 | [1.12.0](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.12.0) | Exclusão de paciente com login, consultas e notificações |
 | [1.11.1](https://github.com/clinica-consulta/clinica-backend/releases/tag/v1.11.1) | Horários já marcados aparecem ocupados para todos os perfis |

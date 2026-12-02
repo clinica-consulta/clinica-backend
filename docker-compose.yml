@@ -1,0 +1,73 @@
+# Ambiente completo e reproduzível: MongoDB + API (+ importação dos dados e simulador de sensores, opcionais).
+#
+#   docker compose up -d --build                          sobe banco e API em http://localhost:3000
+#   docker compose --profile dados run --rm importador    importa os CSV de data/sample para o banco
+#   docker compose --profile sensores up -d simulador     liga o simulador de sensores
+#   docker compose logs -f api                            acompanha os logs estruturados (JSON)
+#   docker compose down                                   desliga (os dados ficam no volume)
+#   docker compose down -v                                desliga e apaga os dados
+#
+# Os valores padrão abaixo são só para demonstração local; na nuvem eles vêm das variáveis do Render.
+
+x-api-env: &api-env
+  MONGODB_URI: mongodb://mongo:27017/clinica-senai
+  JWT_SECRET: ${JWT_SECRET:-segredo-local-apenas-para-demonstracao}
+  ADMIN_SENHA: ${ADMIN_SENHA:-admin123}
+  SENHA_PADRAO: "123456"
+  CORS_ORIGIN: ${CORS_ORIGIN:-}
+  DISPOSITIVO_TOKEN: ${DISPOSITIVO_TOKEN:-sensor-local-demo}
+  AMBIENTE: docker-local
+  # E-mail desligado no ambiente local: nenhuma mensagem real é enviada.
+  BREVO_API_KEY: ""
+  SMTP_HOST: ""
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - dados-mongo:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      args:
+        VERSAO: ${VERSAO:-local}
+        GIT_COMMIT: ${GIT_COMMIT:-local}
+    image: clinica-backend:local
+    restart: unless-stopped
+    environment: *api-env
+    ports:
+      - "3000:3000"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  importador:
+    image: clinica-backend:local
+    profiles: ["dados"]
+    environment: *api-env
+    command: ["node", "scripts/dados.js", "importar", "data/sample/historico-sistema-legado.csv", "data/sample/historico-planilha-recepcao.csv"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+  simulador:
+    image: clinica-backend:local
+    profiles: ["sensores"]
+    restart: unless-stopped
+    environment:
+      API_URL: http://api:3000
+      DISPOSITIVO_TOKEN: ${DISPOSITIVO_TOKEN:-sensor-local-demo}
+    command: ["node", "scripts/simulador-sensores.js", "--intervalo", "10"]
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  dados-mongo:

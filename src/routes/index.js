@@ -1,5 +1,10 @@
 const { Router } = require("express");
 
+const { autenticar, permitir, EQUIPE } = require("../middlewares/auth");
+const { limiteDados } = require("../middlewares/limite");
+const dados = require("../controllers/dadosController");
+const saude = require("../controllers/saudeController");
+
 const rotas = Router();
 
 rotas.get("/", (_req, res) => {
@@ -19,5 +24,11 @@ rotas.use("/especialidades", require("./especialidadeRoutes"));
 rotas.use("/convenios", require("./convenioRoutes"));
 rotas.use("/configuracoes", require("./configuracaoRoutes"));
 rotas.use("/pagamentos", require("./pagamentoRoutes"));
+// Dados, indicadores e observabilidade (Projeto Integrador II).
+rotas.use("/dados", require("./dadosRoutes"));
+rotas.get("/indicadores", limiteDados, autenticar, permitir(...EQUIPE), dados.indicadores);
+rotas.use("/telemetria", require("./telemetriaRoutes"));
+rotas.get("/health", saude.health);
+rotas.get("/metricas", limiteDados, autenticar, permitir("administrador"), saude.metricas);
 
 module.exports = rotas;

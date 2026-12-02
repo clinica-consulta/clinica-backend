@@ -1,0 +1,1243 @@
+id_registro,origem,data_agendamento,data_consulta,hora,especialidade,convenio,canal,idade_paciente,confirmou_presenca,status,valor
+LEG-00001,sistema-legado,2026-05-31,2026-06-01,08:00,Cardiologia,Particular,Recepção,52,não,Realizada,320
+LEG-00002,sistema-legado,2026-05-27,2026-06-01,08:00,Otorrinolaringologia,Bradesco Saúde,Recepção,56,sim,Realizada,0
+LEG-00003,sistema-legado,2026-05-31,2026-06-01,10:00,Ginecologia,Bradesco Saúde,Recepção,54,sim,Não compareceu,0
+LEG-00004,sistema-legado,2026-05-25,2026-06-01,10:30,Pediatria,SulAmérica,Recepção,4,sim,Realizada,0
+LEG-00005,sistema-legado,2026-05-27,2026-06-01,16:30,Clínica geral,Particular,Telefone,38,sim,Realizada,180
+LEG-00006,sistema-legado,2026-05-27,2026-06-01,10:00,Ginecologia,Particular,Portal,73,sim,Realizada,260
+LEG-00007,sistema-legado,2026-05-11,2026-06-01,09:30,Ortopedia,Bradesco Saúde,Portal,59,não,Cancelada,0
+LEG-00008,sistema-legado,2026-05-11,2026-06-01,16:00,Ginecologia,Hapvida,Telefone,44,sim,Realizada,0
+LEG-00009,sistema-legado,2026-05-02,2026-06-01,16:30,Neurologia,Particular,Recepção,23,não,Realizada,350
+LEG-00010,sistema-legado,2026-05-18,2026-06-01,08:00,Endocrinologia,Unimed,Recepção,59,sim,Não compareceu,0
+LEG-00011,sistema-legado,2026-06-06,2026-06-01,09:30,Endocrinologia,Porto Saúde,Portal,47,sim,Realizada,0
+LEG-00012,sistema-legado,2026-06-01,2026-06-01,10:30,Oftalmologia,Particular,Portal,80,sim,Realizada,250
+LEG-00013,sistema-legado,2026-05-22,2026-06-01,11:30,Ginecologia,SulAmérica,Recepção,70,sim,Realizada,0
+LEG-00014,sistema-legado,2026-05-27,2026-06-01,08:30,Psiquiatria,Unimed,Portal,31,sim,Realizada,0
+LEG-00015,sistema-legado,2026-05-30,2026-06-01,09:30,Urologia,Particular,Recepção,77,sim,Realizada,290
+LEG-00016,sistema-legado,2026-05-28,2026-06-02,17:00,Cardiologia,SulAmérica,Portal,21,sim,Realizada,0
+LEG-00017,sistema-legado,2026-06-02,2026-06-02,09:00,Clínica geral,Unimed,Portal,56,sim,Realizada,0
+LEG-00018,sistema-legado,2026-05-19,2026-06-02,08:30,Cardiologia,Particular,Telefone,32,sim,Não compareceu,320
+LEG-00019,sistema-legado,2026-05-31,2026-06-02,17:00,Cardiologia,Bradesco Saúde,Portal,30,sim,Realizada,0
+LEG-00020,sistema-legado,2026-05-26,2026-06-02,10:30,Otorrinolaringologia,Particular,Portal,57,não,Realizada,270
+LEG-00021,sistema-legado,2026-05-28,2026-06-02,09:30,Cardiologia,Amil,Recepção,73,não,Realizada,0
+LEG-00022,sistema-legado,2026-05-03,2026-06-02,09:00,Otorrinolaringologia,Particular,Telefone,31,sim,Realizada,270
+LEG-00023,sistema-legado,2026-06-02,2026-06-02,09:30,Cardiologia,Particular,Recepção,22,não,Não compareceu,320
+LEG-00024,sistema-legado,2026-05-12,2026-06-02,11:30,Endocrinologia,SulAmérica,Portal,62,sim,Realizada,0
+LEG-00025,sistema-legado,2026-05-31,2026-06-02,13:00,Clínica geral,Bradesco Saúde,Portal,26,sim,Realizada,0
+LEG-00026,sistema-legado,2026-05-03,2026-06-02,10:00,Psiquiatria,Bradesco Saúde,Portal,60,sim,Realizada,0
+LEG-00027,sistema-legado,2026-06-01,2026-06-02,17:00,Endocrinologia,Particular,Telefone,21,não,Realizada,300
+LEG-00028,sistema-legado,2026-05-12,2026-06-02,16:00,Ortopedia,SulAmérica,Portal,86,não,Realizada,0
+LEG-00029,sistema-legado,2026-05-12,2026-06-02,10:30,Otorrinolaringologia,Bradesco Saúde,Portal,,sim,Realizada,0
+LEG-00030,sistema-legado,2026-05-03,2026-06-02,15:00,Ginecologia,Amil,Portal,82,não,Realizada,0
+LEG-00031,sistema-legado,2026-06-01,2026-06-02,14:00,Psiquiatria,SulAmérica,Recepção,62,sim,Realizada,0
+LEG-00032,sistema-legado,2026-05-26,2026-06-02,09:30,Clínica geral,Amil,Portal,150,não,Realizada,0
+LEG-00033,sistema-legado,2026-06-02,2026-06-02,15:00,Cardiologia,Bradesco Saúde,Recepção,,não,Realizada,0
+LEG-00034,sistema-legado,2026-05-27,2026-06-03,08:00,Ginecologia,Particular,Portal,42,sim,Realizada,260
+LEG-00035,sistema-legado,2026-05-13,2026-06-03,17:30,Clínica geral,Unimed,Portal,,sim,Realizada,0
+LEG-00036,sistema-legado,2026-05-04,2026-06-03,14:00,Ginecologia,Particular,Portal,,não,Não compareceu,260
+LEG-00037,sistema-legado,2026-05-29,2026-06-03,15:30,Cardiologia,Particular,Recepção,27,sim,Não compareceu,320
+LEG-00038,sistema-legado,2026-06-01,2026-06-03,17:00,Neurologia,Particular,Telefone,49,sim,Realizada,350
+LEG-00039,sistema-legado,2026-06-03,2026-06-03,09:00,Clínica geral,Particular,Recepção,28,sim,Realizada,180
+LEG-00040,sistema-legado,2026-05-29,2026-06-03,10:00,Ginecologia,Porto Saúde,Portal,21,sim,Realizada,0
+LEG-00041,sistema-legado,2026-05-24,2026-06-03,11:00,Ortopedia,Particular,Recepção,47,sim,Realizada,300
+LEG-00042,sistema-legado,2026-05-27,2026-06-03,08:00,Psiquiatria,SulAmérica,Telefone,73,não,Realizada,0
+LEG-00043,sistema-legado,2026-05-29,2026-06-03,11:30,Ortopedia,SulAmérica,Recepção,35,sim,Realizada,0
+LEG-00044,sistema-legado,2026-05-27,2026-06-03,11:30,Clínica geral,Bradesco Saúde,Recepção,63,sim,Realizada,0
+LEG-00045,sistema-legado,2026-05-29,2026-06-03,11:00,Endocrinologia,SulAmérica,Portal,34,sim,Realizada,0
+LEG-00046,sistema-legado,2026-05-20,2026-06-03,14:00,Dermatologia,Unimed,site,81,sim,Realizada,0
+LEG-00047,sistema-legado,2026-05-20,2026-06-03,11:30,Dermatologia,Bradesco Saúde,Telefone,55,sim,Realizada,0
+LEG-00048,sistema-legado,2026-06-01,2026-06-03,15:30,Pediatria,Unimed,Portal,150,não,Realizada,0
+LEG-00049,sistema-legado,2026-05-04,2026-06-03,16:00,Pediatria,Amil,Recepção,14,não,Realizada,0
+LEG-00050,sistema-legado,2026-05-13,2026-06-03,08:30,Cardiologia,Bradesco Saúde,Portal,51,sim,Realizada,0
+LEG-00051,sistema-legado,2026-05-31,2026-06-03,10:00,Pediatria,Unimed,Portal,10,sim,Realizada,0
+LEG-00052,sistema-legado,2026-06-02,2026-06-04,13:00,Psiquiatria,Bradesco Saúde,Portal,30,não,Realizada,0
+LEG-00053,sistema-legado,2026-05-25,2026-06-04,10:00,Urologia,Particular,Recepção,36,não,Realizada,290
+LEG-00054,sistema-legado,2026-05-28,2026-06-04,15:30,Pediatria,Amil,Telefone,15,não,Realizada,0
+LEG-00055,sistema-legado,2026-05-25,2026-06-04,09:00,Clínica geral,Bradesco Saúde,Portal,84,não,Cancelada,0
+LEG-00056,sistema-legado,2026-06-04,2026-06-04,13:30,Cardiologia,Unimed,Recepção,82,sim,Realizada,0
+LEG-00057,sistema-legado,2026-05-14,2026-06-04,13:00,Clínica geral,SulAmérica,Recepção,38,sim,Não compareceu,0
+LEG-00058,sistema-legado,2026-06-09,2026-06-04,11:30,Pediatria,Particular,Portal,16,sim,Realizada,220
+LEG-00059,sistema-legado,2026-06-01,2026-06-04,17:30,Clínica geral,SulAmérica,Portal,49,sim,Não compareceu,0
+LEG-00060,sistema-legado,2026-05-25,2026-06-04,11:00,Ginecologia,Particular,Portal,28,não,Realizada,260
+LEG-00061,sistema-legado,2026-05-28,2026-06-04,13:30,Clínica geral,Amil,Telefone,19,sim,Realizada,0
+LEG-00062,sistema-legado,2026-06-03,2026-06-04,16:30,Otorrinolaringologia,Amil,Portal,85,sim,Realizada,0
+LEG-00063,sistema-legado,2026-05-30,2026-06-04,13:00,Ginecologia,Particular,Recepção,26,sim,Realizada,260
+LEG-00064,sistema-legado,2026-05-21,2026-06-04,14:30,Cardiologia,Bradesco Saúde,Portal,75,sim,Realizada,0
+LEG-00065,sistema-legado,2026-06-03,2026-06-04,10:00,Ginecologia,Particular,Recepção,43,sim,Realizada,260
+LEG-00066,sistema-legado,2026-06-04,2026-06-04,08:30,Ortopedia,SulAmérica,Recepção,85,sim,Realizada,0
+LEG-00067,sistema-legado,2026-06-05,2026-06-05,09:30,Psiquiatria,Amil,Recepção,83,sim,Realizada,0
+LEG-00068,sistema-legado,2026-05-26,2026-06-05,15:30,Psiquiatria,Particular,Recepção,22,não,Realizada,380
+LEG-00069,sistema-legado,2026-05-29,2026-06-05,13:30,Clínica geral,Porto Saúde,Portal,70,não,Realizada,0
+LEG-00070,sistema-legado,2026-05-15,2026-06-05,13:00,Cardiologia,Hapvida,Telefone,82,não,Realizada,0
+LEG-00071,sistema-legado,2026-05-15,2026-06-05,17:30,Cardiologia,Bradesco Saúde,Recepção,22,sim,Realizada,0
+LEG-00072,sistema-legado,2026-05-31,2026-06-05,11:00,Pediatria,Unimed,Portal,7,sim,Realizada,0
+LEG-00073,sistema-legado,2026-05-31,2026-06-05,09:00,Pediatria,SulAmérica,Recepção,3,sim,Realizada,0
+LEG-00074,sistema-legado,2026-06-05,2026-06-05,13:00,Clínica geral,Particular,Recepção,78,sim,Realizada,180
+LEG-00075,sistema-legado,2026-05-31,2026-06-05,17:30,Endocrinologia,Unimed,Recepção,74,sim,Realizada,0
+LEG-00076,sistema-legado,2026-05-31,2026-06-05,13:00,Pediatria,Particular,Portal,6,sim,Realizada,220
+LEG-00077,sistema-legado,2026-05-22,2026-06-05,15:00,Cardiologia,Porto Saúde,Portal,85,sim,Realizada,0
+LEG-00078,sistema-legado,2026-05-15,2026-06-05,11:30,Clínica geral,Unimed,Portal,35,não,Cancelada,0
+LEG-00079,sistema-legado,2026-05-29,2026-06-05,09:30,Cardiologia,Particular,Portal,73,sim,Realizada,320
+LEG-00080,sistema-legado,2026-05-15,2026-06-05,13:30,Pediatria,Particular,Telefone,0,não,Não compareceu,220
+LEG-00081,sistema-legado,2026-05-26,2026-06-05,17:30,Ortopedia,Amil,Portal,19,não,Realizada,0
+LEG-00082,sistema-legado,2026-06-04,2026-06-05,16:30,Clínica geral,Unimed,Recepção,72,não,Realizada,0
+LEG-00083,sistema-legado,2026-05-31,2026-06-05,08:00,Clínica geral,Particular,Portal,56,sim,Realizada,180
+LEG-00084,sistema-legado,2026-05-31,2026-06-05,14:00,Neurologia,Porto Saúde,Recepção,21,não,Realizada,0
+LEG-00085,sistema-legado,2026-05-29,2026-06-08,11:00,Oftalmologia,Particular,Telefone,41,sim,Não compareceu,250
+LEG-00086,sistema-legado,2026-06-06,2026-06-08,16:00,Psiquiatria,Particular,Recepção,79,não,Cancelada,380
+LEG-00087,sistema-legado,2026-05-29,2026-06-08,08:30,Cardiologia,Particular,Telefone,25,não,Realizada,320
+LEG-00088,sistema-legado,2026-06-07,2026-06-08,15:00,Cardiologia,Porto Saúde,Recepção,82,não,Realizada,0
+LEG-00089,sistema-legado,2026-05-18,2026-06-08,11:30,Psiquiatria,Bradesco Saúde,Portal,,sim,Realizada,0
+LEG-00090,sistema-legado,2026-06-07,2026-06-08,16:30,Oftalmologia,SulAmérica,Recepção,84,não,Não compareceu,0
+LEG-00091,sistema-legado,2026-06-03,2026-06-08,13:00,Clínica geral,Particular,Recepção,48,sim,Realizada,180
+LEG-00092,sistema-legado,2026-06-01,2026-06-08,15:30,Cardiologia,Hapvida,Portal,35,não,Não compareceu,0
+LEG-00093,sistema-legado,2026-05-18,2026-06-08,11:30,Clínica geral,Amil,Portal,70,não,Não compareceu,0
+LEG-00094,sistema-legado,2026-06-05,2026-06-08,14:00,Psiquiatria,Particular,Portal,44,não,Realizada,380
+LEG-00095,sistema-legado,2026-05-25,2026-06-08,15:30,Cardiologia,Unimed,Recepção,26,sim,Realizada,0
+LEG-00095,sistema-legado,2026-05-25,2026-06-08,15:30,Cardiologia,Unimed,Recepção,26,sim,Realizada,0
+LEG-00096,sistema-legado,2026-05-25,2026-06-08,10:00,Oftalmologia,Particular,Recepção,66,sim,Realizada,250
+LEG-00097,sistema-legado,2026-05-18,2026-06-08,17:30,Clínica geral,Unimed,Telefone,27,não,Realizada,0
+LEG-00098,sistema-legado,2026-05-29,2026-06-08,08:30,Oftalmologia,SulAmérica,Portal,60,sim,Realizada,0
+LEG-00099,sistema-legado,2026-06-01,2026-06-08,17:00,Ginecologia,Particular,Telefone,43,sim,Realizada,260
+LEG-00100,sistema-legado,2026-06-03,2026-06-08,17:30,Dermatologia,Particular,Portal,18,sim,Realizada,280
+LEG-00101,sistema-legado,2026-06-01,2026-06-08,08:30,Clínica geral,Hapvida,Portal,82,sim,Realizada,0
+LEG-00102,sistema-legado,2026-06-01,2026-06-08,11:00,Clínica geral,Hapvida,Telefone,52,não,Realizada,0
+LEG-00103,sistema-legado,2026-06-04,2026-06-09,08:00,Clínica geral,Unimed,Recepção,52,não,Realizada,0
+LEG-00104,sistema-legado,2026-06-08,2026-06-09,16:30,Dermatologia,Bradesco Saúde,Telefone,79,sim,Realizada,0
+LEG-00105,sistema-legado,2026-06-06,2026-06-09,11:00,Ginecologia,Bradesco Saúde,Telefone,82,não,Realizada,0
+LEG-00106,sistema-legado,2026-06-08,2026-06-09,13:30,Dermatologia,SulAmérica,Portal,62,sim,Realizada,0
+LEG-00107,sistema-legado,2026-05-19,2026-06-09,11:00,  ORTOPEDIA ,Unimed,Recepção,82,sim,Realizada,0
+LEG-00108,sistema-legado,2026-05-26,2026-06-09,10:00,Clínica geral,Particular,Telefone,86,sim,Realizada,180
+LEG-00109,sistema-legado,2026-05-10,2026-06-09,11:00,Pediatria,Porto Saúde,Telefone,0,sim,Realizada,0
+LEG-00110,sistema-legado,2026-06-02,2026-06-09,13:30,Cardiologia,Particular,Portal,86,sim,Realizada,320
+LEG-00111,sistema-legado,2026-06-02,2026-06-09,14:00,Clínica geral,Unimed,Telefone,21,não,Cancelada,0
+LEG-00112,sistema-legado,2026-06-04,2026-06-09,10:00,Psiquiatria,SulAmérica,Portal,22,sim,Realizada,0
+LEG-00113,sistema-legado,2026-06-07,2026-06-09,16:30,Dermatologia,SulAmérica,Telefone,21,não,Realizada,0
+LEG-00114,sistema-legado,2026-05-10,2026-06-09,11:30,Urologia,Particular,Portal,41,sim,Realizada,290
+LEG-00115,sistema-legado,2026-06-08,2026-06-09,13:30,Oftalmologia,Unimed,Telefone,45,sim,Realizada,0
+LEG-00116,sistema-legado,2026-05-26,2026-06-09,08:30,Neurologia,Particular,Portal,62,não,Realizada,350
+LEG-00117,sistema-legado,2026-06-06,2026-06-09,08:30,Urologia,Amil,Recepção,87,não,Cancelada,0
+LEG-00118,sistema-legado,2026-06-06,2026-06-09,08:00,Ortopedia,Amil,Recepção,24,não,Cancelada,0
+LEG-00119,sistema-legado,2026-06-02,2026-06-09,17:00,Pediatria,Hapvida,Portal,7,não,Realizada,0
+LEG-00120,sistema-legado,2026-05-30,2026-06-09,15:30,Clínica geral,SulAmérica,Portal,47,sim,Realizada,0
+LEG-00121,sistema-legado,2026-06-08,2026-06-09,13:00,Clínica geral,SulAmérica,Portal,18,sim,Realizada,0
+LEG-00122,sistema-legado,2026-06-09,2026-06-10,11:30,Neurologia,SulAmérica,Recepção,75,não,Realizada,0
+LEG-00123,sistema-legado,2026-05-27,2026-06-10,09:30,Pediatria,Amil,Portal,0,sim,Realizada,0
+LEG-00124,sistema-legado,2026-05-11,2026-06-10,10:30,Pediatria,Particular,Recepção,13,sim,Realizada,220
+LEG-00125,sistema-legado,2026-05-11,2026-06-10,17:00,Endocrinologia,Porto Saúde,Recepção,76,sim,Realizada,0
+LEG-00126,sistema-legado,2026-05-31,2026-06-10,14:00,Ginecologia,Particular,Portal,21,não,Realizada,260
+LEG-00127,sistema-legado,2026-05-31,2026-06-10,10:30,Cardiologia,Bradesco Saúde,Telefone,78,sim,Realizada,0
+LEG-00128,sistema-legado,2026-05-20,2026-06-10,11:30,Neurologia,Particular,Portal,67,sim,Realizada,350
+LEG-00129,sistema-legado,2026-06-08,2026-06-10,17:00,Urologia,Bradesco Saúde,Recepção,64,não,Cancelada,0
+LEG-00130,sistema-legado,2026-06-03,2026-06-10,16:00,Neurologia,Particular,Recepção,42,sim,Realizada,350
+LEG-00131,sistema-legado,2026-05-31,2026-06-10,16:30,Clínica geral,Particular,Portal,84,talvez,Realizada,180
+LEG-00132,sistema-legado,2026-06-03,2026-06-10,15:00,Clínica geral,Porto Saúde,Recepção,41,não,Não compareceu,0
+LEG-00133,sistema-legado,2026-05-20,2026-06-10,14:30,Ginecologia,Unimed,Portal,27,não,Realizada,0
+LEG-00134,sistema-legado,2026-06-03,2026-06-10,13:30,Otorrinolaringologia,Particular,Telefone,55,não,Realizada,270
+LEG-00135,sistema-legado,2026-06-08,2026-06-10,16:00,Cardiologia,Particular,Recepção,41,não,Realizada,320
+LEG-00136,sistema-legado,2026-06-07,2026-06-10,14:30,Pediatria,Particular,Recepção,12,sim,Realizada,220
+LEG-00137,sistema-legado,2026-05-20,2026-06-10,14:30,Ortopedia,Amil,Portal,,sim,,0
+LEG-00138,sistema-legado,2026-05-11,2026-06-10,14:30,Clínica geral,Hapvida,Recepção,77,não,Realizada,0
+LEG-00139,sistema-legado,2026-06-10,2026-06-10,09:00,Clínica geral,Bradesco Saúde,Telefone,78,sim,Realizada,0
+LEG-00140,sistema-legado,2026-06-11,2026-06-11,11:30,Psiquiatria,Amil,Recepção,67,sim,Realizada,0
+LEG-00141,sistema-legado,2026-06-10,2026-06-11,13:30,Ortopedia,Bradesco Saúde,Portal,59,sim,Realizada,0
+LEG-00142,sistema-legado,2026-06-06,2026-06-11,11:00,Neurologia,Particular,Telefone,71,sim,Realizada,350
+LEG-00143,sistema-legado,2026-06-06,2026-06-11,17:30,Cardiologia,Amil,Telefone,27,sim,Realizada,0
+LEG-00144,sistema-legado,2026-06-06,2026-06-11,17:30,Cardiologia,Bradesco Saúde,Recepção,34,sim,Realizada,0
+LEG-00145,sistema-legado,2026-06-10,2026-06-11,13:00,Clínica geral,Particular,Portal,65,sim,Realizada,180
+LEG-00146,sistema-legado,2026-06-01,2026-06-11,14:00,Dermatologia,Amil,Telefone,82,não,Realizada,0
+LEG-00146,sistema-legado,2026-06-01,2026-06-11,14:00,Dermatologia,Amil,Telefone,82,não,Realizada,0
+LEG-00147,sistema-legado,2026-06-11,2026-06-11,11:00,Clínica geral,Bradesco Saúde,Portal,80,sim,Realizada,0
+LEG-00148,sistema-legado,2026-06-01,2026-06-11,10:30,Pediatria,Unimed,Recepção,11,não,Realizada,0
+LEG-00149,sistema-legado,2026-05-28,2026-06-11,11:00,Endocrinologia,Particular,Recepção,82,não,Cancelada,300
+LEG-00150,sistema-legado,2026-05-28,2026-06-11,17:30,Pediatria,SulAmérica,Telefone,16,sim,Realizada,0
+LEG-00151,sistema-legado,2026-06-06,2026-06-11,15:30,Oftalmologia,Unimed,Portal,56,não,Realizada,0
+LEG-00152,sistema-legado,2026-06-11,2026-06-11,13:00,Endocrinologia,SulAmérica,Recepção,71,não,Não compareceu,0
+LEG-00153,sistema-legado,2026-06-06,2026-06-11,17:00,Clínica geral,Unimed,Recepção,81,sim,Realizada,0
+LEG-00154,sistema-legado,2026-06-01,2026-06-11,17:30,Clínica geral,Particular,Portal,66,sim,Realizada,180
+LEG-00155,sistema-legado,2026-06-01,2026-06-11,09:30,Pediatria,Bradesco Saúde,Recepção,10,não,Realizada,0
+LEG-00156,sistema-legado,2026-06-09,2026-06-12,09:30,Clínica geral,Unimed,Portal,38,não,Realizada,0
+LEG-00157,sistema-legado,2026-06-02,2026-06-12,10:30,Dermatologia,Particular,Portal,53,não,Não compareceu,280
+LEG-00158,sistema-legado,2026-06-11,2026-06-12,08:00,Clínica geral,Unimed,Portal,23,sim,Realizada,0
+LEG-00159,sistema-legado,2026-06-11,2026-06-12,09:00,Oftalmologia,Unimed,Recepção,52,sim,Realizada,0
+LEG-00160,sistema-legado,2026-06-09,2026-06-12,16:00,Cardiologia,Bradesco Saúde,Portal,39,sim,Realizada,0
+LEG-00161,sistema-legado,2026-06-10,2026-06-12,10:30,Ginecologia,Particular,Portal,76,sim,Realizada,260
+LEG-00162,sistema-legado,2026-06-10,2026-06-12,10:00,Psiquiatria,Particular,Recepção,79,sim,Realizada,380
+LEG-00163,sistema-legado,2026-06-10,2026-06-12,15:30,Ginecologia,Amil,Recepção,56,sim,Não compareceu,0
+LEG-00164,sistema-legado,2026-06-07,2026-06-12,08:30,Clínica geral,Porto Saúde,Portal,40,sim,Realizada,0
+LEG-00165,sistema-legado,2026-05-13,2026-06-12,09:00,Neurologia,Unimed,Recepção,46,sim,Realizada,0
+LEG-00166,sistema-legado,2026-05-22,2026-06-12,08:30,Oftalmologia,Unimed,Portal,55,sim,Realizada,0
+LEG-00167,sistema-legado,2026-06-10,2026-06-12,15:30,Clínica geral,Unimed,Recepção,68,não,Realizada,0
+LEG-00168,sistema-legado,2026-05-22,2026-06-12,15:30,  CLÍNICA GERAL ,Particular,Portal,46,não,Realizada,180
+LEG-00169,sistema-legado,2026-06-02,2026-06-12,11:00,Cardiologia,Particular,Recepção,73,não,Realizada,320
+LEG-00170,sistema-legado,2026-06-02,2026-06-12,08:30,Ortopedia,Bradesco Saúde,Portal,65,não,Realizada,0
+LEG-00171,sistema-legado,2026-06-07,2026-06-12,16:30,Clínica geral,Particular,Portal,78,não,Realizada,180
+LEG-00172,sistema-legado,2026-05-25,2026-06-15,11:00,Dermatologia,Amil,Portal,53,sim,Realizada,0
+LEG-00173,sistema-legado,2026-05-25,2026-06-15,08:00,Urologia,Particular,Portal,47,não,Não compareceu,290
+LEG-00174,sistema-legado,2026-06-14,2026-06-15,09:00,Pediatria,Particular,Recepção,,sim,Realizada,220
+LEG-00175,sistema-legado,2026-06-01,2026-06-15,08:00,Ortopedia,SulAmérica,Portal,86,sim,Realizada,0
+LEG-00176,sistema-legado,2026-06-13,2026-06-15,08:30,Pediatria,Particular,Recepção,4,sim,realizada,220
+LEG-00177,sistema-legado,2026-06-10,2026-06-15,11:00,Clínica geral,Bradesco Saúde,Recepção,37,sim,Realizada,0
+LEG-00178,sistema-legado,2026-06-08,2026-06-15,16:30,Clínica geral,Particular,Recepção,34,não,Realizada,180
+LEG-00179,sistema-legado,2026-05-25,2026-06-15,09:00,Clínica geral,Particular,Recepção,75,sim,Realizada,180
+LEG-00180,sistema-legado,2026-06-10,2026-06-15,10:30,Oftalmologia,Particular,Portal,59,sim,Realizada,250
+LEG-00181,sistema-legado,2026-06-12,2026-06-15,09:00,Endocrinologia,SulAmérica,Portal,64,sim,Realizada,0
+LEG-00182,sistema-legado,2026-06-13,2026-06-15,15:30,Clínica geral,Particular,Portal,29,sim,Realizada,180
+LEG-00183,sistema-legado,2026-06-15,2026-06-15,17:00,Pediatria,Particular,Portal,10,não,Realizada,220
+LEG-00184,sistema-legado,2026-06-14,2026-06-15,10:30,Psiquiatria,Bradesco Saúde,Recepção,53,sim,Realizada,0
+LEG-00185,sistema-legado,2026-06-01,2026-06-15,16:00,Urologia,Unimed,Telefone,21,sim,Realizada,0
+LEG-00186,sistema-legado,2026-06-05,2026-06-15,17:00,Cardiologia,Hapvida,Recepção,76,não,Não compareceu,0
+LEG-00187,sistema-legado,2026-06-08,2026-06-15,14:00,Odontologia,Bradesco Saúde,Portal,52,sim,Realizada,0
+LEG-00188,sistema-legado,2026-06-14,2026-06-15,13:30,Cardiologia,Unimed,Recepção,37,não,Não compareceu,0
+LEG-00189,sistema-legado,2026-06-05,2026-06-15,13:30,Clínica geral,Amil,Telefone,76,sim,Realizada,0
+LEG-00190,sistema-legado,2026-05-16,2026-06-15,10:00,Oftalmologia,Amil,Portal,150,sim,Realizada,0
+LEG-00191,sistema-legado,2026-06-02,2026-06-16,10:00,Psiquiatria,Particular,Telefone,19,sim,Realizada,380
+LEG-00192,sistema-legado,2026-06-06,2026-06-16,11:00,Oftalmologia,Particular,Recepção,73,sim,Realizada,250
+LEG-00193,sistema-legado,2026-06-13,2026-06-16,16:30,Clínica geral,SulAmérica,Portal,86,sim,Realizada,0
+LEG-00194,sistema-legado,2026-05-26,2026-06-16,15:00,Psiquiatria,Unimed,Recepção,81,sim,Realizada,0
+LEG-00195,sistema-legado,2026-06-06,2026-06-16,09:00,Endocrinologia,Amil,Telefone,83,sim,Realizada,0
+LEG-00196,sistema-legado,2026-06-09,2026-06-16,13:00,Dermatologia,Unimed,Telefone,27,não,Cancelada,0
+LEG-00197,sistema-legado,2026-06-11,2026-06-16,11:00,Otorrinolaringologia,Particular,Recepção,86,não,Cancelada,270
+LEG-00198,sistema-legado,2026-06-15,2026-06-16,17:30,Otorrinolaringologia,Unimed,Portal,50,sim,Realizada,0
+LEG-00199,sistema-legado,2026-06-16,2026-06-16,11:30,Ginecologia,Unimed,Recepção,75,sim,Realizada,0
+LEG-00200,sistema-legado,2026-06-09,2026-06-16,16:00,Psiquiatria,Bradesco Saúde,Recepção,57,não,Realizada,0
+LEG-00201,sistema-legado,2026-06-09,2026-06-16,09:00,Cardiologia,Bradesco Saúde,Telefone,86,sim,Realizada,0
+LEG-00202,sistema-legado,2026-06-09,2026-06-16,16:00,Ortopedia,SulAmérica,Recepção,22,não,Não compareceu,0
+LEG-00203,sistema-legado,2026-06-02,2026-06-16,17:30,Ginecologia,Bradesco Saúde,Portal,24,sim,Realizada,0
+LEG-00204,sistema-legado,2026-06-06,2026-06-16,08:30,Cardiologia,Porto Saúde,Portal,69,sim,Realizada,0
+LEG-00205,sistema-legado,2026-06-14,2026-06-16,14:30,Ortopedia,SulAmérica,Telefone,62,não,Realizada,0
+LEG-00206,sistema-legado,2026-06-13,2026-06-16,15:30,Endocrinologia,Bradesco Saúde,Recepção,81,não,Não compareceu,0
+LEG-00207,sistema-legado,2026-06-09,2026-06-16,08:00,Cardiologia,Unimed,Recepção,54,não,Cancelada,0
+LEG-00208,sistema-legado,2026-06-12,2026-06-17,13:00,Otorrinolaringologia,Particular,Telefone,30,sim,Realizada,270
+LEG-00209,sistema-legado,2026-05-18,2026-06-17,16:00,Psiquiatria,Particular,Portal,39,sim,Não compareceu,380
+LEG-00210,sistema-legado,2026-06-07,2026-06-17,10:30,Clínica geral,Bradesco Saúde,Recepção,48,sim,Realizada,0
+LEG-00211,sistema-legado,2026-06-10,2026-06-17,10:30,Dermatologia,Amil,Telefone,83,sim,realizada,0
+LEG-00212,sistema-legado,2026-06-14,2026-06-17,09:30,Pediatria,Porto Saúde,Recepção,15,não,Realizada,0
+LEG-00213,sistema-legado,2026-05-27,2026-06-17,16:00,Otorrinolaringologia,Particular,Portal,,sim,Realizada,270
+LEG-00214,sistema-legado,2026-06-03,2026-06-17,10:00,Pediatria,Unimed,Recepção,,não,Realizada,0
+LEG-00215,sistema-legado,2026-06-10,2026-06-17,15:00,Ginecologia,Bradesco Saúde,Portal,81,sim,Realizada,0
+LEG-00216,sistema-legado,2026-06-17,2026-06-17,11:30,Pediatria,Hapvida,Telefone,0,sim,Realizada,0
+LEG-00217,sistema-legado,2026-06-07,2026-06-17,09:00,Clínica geral,SulAmérica,Portal,32,sim,Realizada,0
+LEG-00218,sistema-legado,2026-06-14,2026-06-17,09:30,Ginecologia,Particular,Recepção,56,sim,Realizada,260
+LEG-00219,sistema-legado,2026-06-16,2026-06-17,09:30,Clínica geral,Unimed,Portal,,sim,Realizada,0
+LEG-00220,sistema-legado,2026-06-16,2026-06-17,13:30,Dermatologia,Amil,Recepção,67,sim,Realizada,0
+LEG-00221,sistema-legado,2026-06-07,2026-06-17,14:00,Otorrinolaringologia,Porto Saúde,Portal,45,sim,Realizada,0
+LEG-00222,sistema-legado,2026-06-17,2026-06-18,17:30,Pediatria,SulAmérica,Telefone,8,não,Cancelada,0
+LEG-00223,sistema-legado,2026-05-28,2026-06-18,15:30,Psiquiatria,Particular,Telefone,26,não,Não compareceu,380
+LEG-00224,sistema-legado,2026-06-16,2026-06-18,16:00,Clínica geral,Amil,Portal,72,sim,Realizada,0
+LEG-00225,sistema-legado,2026-05-19,2026-06-18,10:00,Cardiologia,Unimed,Recepção,,não,Cancelada,0
+LEG-00226,sistema-legado,2026-05-28,2026-06-18,11:00,Ortopedia,Particular,Recepção,85,não,Cancelada,300
+LEG-00227,sistema-legado,2026-06-16,2026-06-18,11:00,Clínica geral,Unimed,Portal,81,sim,Realizada,0
+LEG-00228,sistema-legado,2026-05-19,2026-06-18,11:30,Clínica geral,Bradesco Saúde,Recepção,83,sim,Realizada,0
+LEG-00229,sistema-legado,2026-06-17,2026-06-18,14:00,Clínica geral,SulAmérica,Portal,23,não,Cancelada,0
+LEG-00230,sistema-legado,2026-06-13,2026-06-18,13:30,Endocrinologia,Amil,Portal,38,não,Não compareceu,0
+LEG-00231,sistema-legado,2026-06-16,2026-06-18,17:30,Clínica geral,Particular,Recepção,24,sim,Realizada,180
+LEG-00232,sistema-legado,2026-06-13,2026-06-18,13:30,Psiquiatria,Particular,Recepção,,não,Realizada,380
+LEG-00233,sistema-legado,2026-06-17,2026-06-18,11:30,Cardiologia,Amil,Telefone,26,não,Realizada,0
+LEG-00234,sistema-legado,2026-06-11,2026-06-18,09:00,Ginecologia,Unimed,Portal,18,sim,Realizada,0
+LEG-00235,sistema-legado,2026-06-04,2026-06-18,16:00,Oftalmologia,Hapvida,Portal,22,sim,Realizada,0
+LEG-00236,sistema-legado,2026-06-08,2026-06-18,10:30,Clínica geral,Particular,Recepção,,sim,Realizada,180
+LEG-00237,sistema-legado,2026-06-16,2026-06-19,09:30,Clínica geral,Particular,Recepção,59,sim,Realizada,180
+LEG-00238,sistema-legado,2026-06-14,2026-06-19,14:00,Dermatologia,Particular,Portal,28,sim,Não compareceu,280
+LEG-00239,sistema-legado,2026-05-20,2026-06-19,16:30,Pediatria,Particular,Portal,11,não,Realizada,220
+LEG-00240,sistema-legado,2026-05-29,2026-06-19,11:30,Ginecologia,Hapvida,Recepção,18,não,Não compareceu,0
+LEG-00241,sistema-legado,2026-06-17,2026-06-19,11:30,Ortopedia,Hapvida,Portal,59,sim,Realizada,0
+LEG-00242,sistema-legado,2026-05-29,2026-06-19,10:30,Urologia,Unimed,Recepção,24,sim,Realizada,0
+LEG-00243,sistema-legado,2026-06-19,2026-06-19,14:30,Otorrinolaringologia,Particular,Telefone,55,sim,Realizada,270
+LEG-00244,sistema-legado,2026-06-17,2026-06-19,13:30,Pediatria,Bradesco Saúde,Recepção,7,sim,Realizada,0
+LEG-00245,sistema-legado,2026-06-09,2026-06-19,17:00,Clínica geral,Bradesco Saúde,Telefone,26,não,Não compareceu,0
+LEG-00246,sistema-legado,2026-06-12,2026-06-19,15:30,Neurologia,Unimed,Portal,86,não,Não compareceu,0
+LEG-00247,sistema-legado,2026-06-16,2026-06-19,10:30,Clínica geral,Porto Saúde,Portal,53,não,Realizada,0
+LEG-00248,sistema-legado,2026-06-05,2026-06-19,13:00,Cardiologia,Particular,Portal,23,não,Realizada,320
+LEG-00249,sistema-legado,2026-06-16,2026-06-19,10:30,Dermatologia,Particular,Portal,76,sim,Realizada,280
+LEG-00250,sistema-legado,2026-06-19,2026-06-19,10:00,Cardiologia,Unimed,Telefone,19,não,Realizada,0
+LEG-00251,sistema-legado,2026-05-20,2026-06-19,17:30,Clínica geral,Particular,Recepção,54,não,Realizada,180
+LEG-00252,sistema-legado,2026-06-19,2026-06-19,17:30,Dermatologia,Unimed,Telefone,82,não,Realizada,0
+LEG-00253,sistema-legado,2026-06-05,2026-06-19,15:30,Otorrinolaringologia,Unimed,Recepção,68,sim,Não compareceu,0
+LEG-00254,sistema-legado,2026-06-12,2026-06-19,17:00,Psiquiatria,Unimed,Portal,60,sim,Realizada,0
+LEG-00255,sistema-legado,2026-06-15,2026-06-22,08:00,Psiquiatria,SulAmérica,Portal,85,sim,Realizada,0
+LEG-00256,sistema-legado,2026-06-22,2026-06-22,08:00,Ortopedia,SulAmérica,Recepção,20,sim,Realizada,0
+LEG-00257,sistema-legado,2026-06-22,2026-06-22,09:30,Otorrinolaringologia,Particular,Portal,50,sim,Realizada,270
+LEG-00258,sistema-legado,2026-06-12,2026-06-22,10:00,Endocrinologia,Particular,Recepção,57,não,Realizada,300
+LEG-00259,sistema-legado,2026-05-23,2026-06-22,11:00,Ginecologia,Particular,Portal,47,sim,Realizada,260
+LEG-00260,sistema-legado,2026-06-20,2026-06-22,08:00,Dermatologia,Particular,Portal,55,não,Realizada,280
+LEG-00261,sistema-legado,2026-06-19,2026-06-22,13:00,Dermatologia,SulAmérica,Recepção,72,sim,Realizada,0
+LEG-00262,sistema-legado,2026-06-21,2026-06-22,08:00,Oftalmologia,Particular,Portal,,não,Cancelada,250
+LEG-00263,sistema-legado,2026-06-08,2026-06-22,11:30,Otorrinolaringologia,Unimed,Telefone,,sim,Não compareceu,0
+LEG-00264,sistema-legado,2026-06-20,2026-06-22,14:00,Clínica geral,Particular,Recepção,51,sim,Realizada,180
+LEG-00265,sistema-legado,2026-06-12,2026-06-22,08:30,Urologia,Bradesco Saúde,Telefone,44,sim,Não compareceu,0
+LEG-00266,sistema-legado,2026-05-23,2026-06-22,08:00,Ginecologia,Particular,Portal,47,não,Realizada,260
+LEG-00267,sistema-legado,2026-06-15,2026-06-22,16:30,Ginecologia,Particular,Recepção,79,sim,Realizada,260
+LEG-00268,sistema-legado,2026-05-23,2026-06-22,09:30,Neurologia,Particular,Portal,41,não,Cancelada,350
+LEG-00269,sistema-legado,2026-06-19,2026-06-22,14:30,Cardiologia,Bradesco Saúde,Portal,53,não,Realizada,0
+LEG-00270,sistema-legado,2026-06-19,2026-06-22,15:00,Psiquiatria,Bradesco Saúde,Portal,62,sim,Realizada,0
+LEG-00271,sistema-legado,2026-06-08,2026-06-22,16:30,Oftalmologia,SulAmérica,Portal,75,sim,Realizada,0
+LEG-00272,sistema-legado,2026-06-16,2026-06-23,10:00,Cardiologia,SulAmérica,Recepção,87,não,Realizada,0
+LEG-00273,sistema-legado,2026-06-23,2026-06-23,08:30,Otorrinolaringologia,Unimed,Recepção,,não,Realizada,0
+LEG-00274,sistema-legado,2026-06-16,2026-06-23,15:00,Ortopedia,Particular,Recepção,56,sim,Realizada,300
+LEG-00275,sistema-legado,2026-06-21,2026-06-23,13:30,Ortopedia,Hapvida,Telefone,52,não,Não compareceu,0
+LEG-00276,sistema-legado,2026-06-20,2026-06-23,17:30,Ginecologia,Amil,Telefone,30,sim,Realizada,0
+LEG-00277,sistema-legado,2026-06-13,2026-06-23,10:30,Ginecologia,SulAmérica,Portal,52,sim,Realizada,0
+LEG-00278,sistema-legado,2026-06-22,2026-06-23,09:30,Clínica geral,Unimed,Recepção,43,sim,Realizada,0
+LEG-00279,sistema-legado,2026-06-20,2026-06-23,13:30,Neurologia,Particular,Portal,41,não,Cancelada,350
+LEG-00280,sistema-legado,2026-06-21,2026-06-23,13:30,Psiquiatria,SulAmérica,Portal,49,sim,Realizada,0
+LEG-00281,sistema-legado,2026-05-24,2026-06-23,16:00,Pediatria,Unimed,Recepção,6,não,Cancelada,0
+LEG-00282,sistema-legado,2026-06-21,2026-06-23,09:00,Endocrinologia,Hapvida,Portal,43,sim,Realizada,0
+LEG-00283,sistema-legado,2026-06-02,2026-06-23,17:00,Clínica geral,Particular,Recepção,21,não,Realizada,180
+LEG-00284,sistema-legado,2026-06-13,2026-06-23,14:30,Psiquiatria,Bradesco Saúde,Portal,48,sim,Realizada,0
+LEG-00285,sistema-legado,2026-06-02,2026-06-23,16:30,Neurologia,Unimed,Recepção,61,não,Realizada,0
+LEG-00286,sistema-legado,2026-06-21,2026-06-23,17:30,Ginecologia,Particular,Portal,60,sim,Realizada,260
+LEG-00287,sistema-legado,2026-06-09,2026-06-23,13:00,Clínica geral,Particular,Telefone,82,sim,Realizada,180
+LEG-00288,sistema-legado,2026-06-09,2026-06-23,17:00,Clínica geral,Unimed,Recepção,85,sim,Realizada,0
+LEG-00289,sistema-legado,2026-06-10,2026-06-24,17:00,Dermatologia,Particular,Recepção,44,não,Não compareceu,280
+LEG-00290,sistema-legado,2026-06-10,2026-06-24,16:30,Clínica geral,SulAmérica,Recepção,87,sim,Realizada,0
+LEG-00291,sistema-legado,2026-06-14,2026-06-24,17:00,Ginecologia,Unimed,Telefone,56,sim,Realizada,0
+LEG-00292,sistema-legado,2026-06-23,2026-06-24,13:00,Clínica geral,Particular,Recepção,24,sim,Realizada,180
+LEG-00293,sistema-legado,2026-05-25,2026-06-24,15:30,Clínica geral,Particular,Recepção,67,sim,Realizada,180
+LEG-00294,sistema-legado,2026-06-10,2026-06-24,09:00,Dermatologia,Bradesco Saúde,Recepção,52,sim,Realizada,0
+LEG-00295,sistema-legado,2026-06-17,2026-06-24,08:00,Otorrinolaringologia,SulAmérica,Portal,47,sim,Realizada,0
+LEG-00296,sistema-legado,2026-05-25,2026-06-24,14:30,Clínica geral,Bradesco Saúde,Recepção,27,não,Realizada,0
+LEG-00297,sistema-legado,2026-06-03,2026-06-24,15:30,Pediatria,Porto Saúde,Portal,14,não,Não compareceu,0
+LEG-00298,sistema-legado,2026-06-24,2026-06-24,15:30,Neurologia,Particular,Portal,62,sim,Realizada,350
+LEG-00299,sistema-legado,2026-06-14,2026-06-24,15:30,  OTORRINOLARINGOLOGIA ,Bradesco Saúde,Telefone,85,não,Cancelada,0
+LEG-00300,sistema-legado,2026-06-10,2026-06-24,15:30,Clínica geral,Bradesco Saúde,Portal,28,sim,Realizada,0
+LEG-00301,sistema-legado,2026-06-14,2026-06-24,10:00,Dermatologia,Particular,Recepção,51,não,Cancelada,280
+LEG-00302,sistema-legado,2026-06-21,2026-06-24,10:00,Ginecologia,Particular,Recepção,65,sim,Realizada,260
+LEG-00303,sistema-legado,2026-06-17,2026-06-24,13:00,Pediatria,Unimed,Portal,2,sim,Realizada,0
+LEG-00303,sistema-legado,2026-06-17,2026-06-24,13:00,Pediatria,Unimed,Portal,2,sim,Realizada,0
+LEG-00304,sistema-legado,2026-05-25,2026-06-24,16:00,Ortopedia,Particular,Recepção,28,não,Realizada,300
+LEG-00305,sistema-legado,2026-06-21,2026-06-24,08:00,Psiquiatria,Bradesco Saúde,Recepção,59,não,Não compareceu,0
+LEG-00306,sistema-legado,2026-06-22,2026-06-25,08:00,Oftalmologia,SulAmérica,Portal,24,não,Cancelada,0
+LEG-00307,sistema-legado,2026-06-25,2026-06-25,09:00,Cardiologia,Porto Saúde,Recepção,44,sim,Realizada,0
+LEG-00308,sistema-legado,2026-06-20,2026-06-25,13:00,Ortopedia,Porto Saúde,Portal,38,sim,Realizada,0
+LEG-00309,sistema-legado,2026-06-15,2026-06-25,15:00,Dermatologia,Amil,Recepção,70,sim,Realizada,0
+LEG-00310,sistema-legado,2026-06-04,2026-06-25,13:00,Ginecologia,Bradesco Saúde,Telefone,42,não,Realizada,0
+LEG-00311,sistema-legado,2026-06-15,2026-06-25,10:30,Dermatologia,Unimed,Portal,54,sim,Realizada,0
+LEG-00312,sistema-legado,2026-06-18,2026-06-25,09:30,Ginecologia,Hapvida,Recepção,40,sim,Realizada,0
+LEG-00313,sistema-legado,2026-06-23,2026-06-25,14:00,Neurologia,Hapvida,Portal,30,sim,Realizada,0
+LEG-00314,sistema-legado,2026-06-15,2026-06-25,14:30,Clínica geral,Unimed,Recepção,85,sim,Realizada,0
+LEG-00315,sistema-legado,2026-06-24,2026-06-25,16:30,Neurologia,Particular,Telefone,21,não,Cancelada,350
+LEG-00316,sistema-legado,2026-06-04,2026-06-25,10:00,Clínica geral,Amil,Portal,27,não,Não compareceu,0
+LEG-00317,sistema-legado,2026-06-15,2026-06-25,08:30,Ginecologia,Particular,Telefone,54,sim,Realizada,260
+LEG-00318,sistema-legado,2026-06-25,2026-06-25,16:30,  DERMATOLOGIA ,Particular,Recepção,84,não,Realizada,280
+LEG-00319,sistema-legado,2026-06-20,2026-06-25,11:30,Ortopedia,SulAmérica,Portal,29,sim,Não compareceu,0
+LEG-00320,sistema-legado,2026-06-04,2026-06-25,17:00,Clínica geral,Particular,Telefone,60,não,Não compareceu,180
+LEG-00321,sistema-legado,2026-06-22,2026-06-25,08:00,Ginecologia,Unimed,Telefone,47,não,Não compareceu,0
+LEG-00322,sistema-legado,2026-06-22,2026-06-25,08:30,Clínica geral,SulAmérica,Recepção,76,sim,Realizada,0
+LEG-00323,sistema-legado,2026-05-26,2026-06-25,11:30,Clínica geral,Particular,Portal,68,não,Realizada,180
+LEG-00324,sistema-legado,2026-06-18,2026-06-25,08:00,Urologia,Unimed,Telefone,57,sim,Realizada,0
+LEG-00325,sistema-legado,2026-06-21,2026-06-26,15:00,Otorrinolaringologia,SulAmérica,Portal,83,sim,Realizada,0
+LEG-00326,sistema-legado,2026-06-26,2026-06-26,13:30,Psiquiatria,SulAmérica,Portal,77,não,Realizada,0
+LEG-00327,sistema-legado,2026-05-27,2026-06-26,09:30,Clínica geral,SulAmérica,Recepção,78,sim,Realizada,0
+LEG-00328,sistema-legado,2026-06-19,2026-06-26,09:30,Clínica geral,Amil,Telefone,53,não,Realizada,0
+LEG-00329,sistema-legado,2026-06-21,2026-06-26,09:30,Clínica geral,SulAmérica,Portal,43,sim,Realizada,0
+LEG-00330,sistema-legado,2026-06-05,2026-06-26,15:00,Clínica geral,Particular,Recepção,86,sim,Realizada,180
+LEG-00331,sistema-legado,2026-06-23,2026-06-26,11:00,Clínica geral,Amil,Portal,34,sim,Não compareceu,0
+LEG-00332,sistema-legado,2026-06-23,2026-06-26,10:00,Cardiologia,Particular,Portal,43,sim,Realizada,320
+LEG-00333,sistema-legado,2026-06-16,2026-06-26,16:00,Dermatologia,Particular,Telefone,55,não,Realizada,280
+LEG-00334,sistema-legado,2026-06-05,2026-06-26,10:30,Otorrinolaringologia,Unimed,Telefone,83,não,Cancelada,0
+LEG-00335,sistema-legado,2026-05-27,2026-06-26,09:00,Oftalmologia,Particular,Portal,82,sim,Não compareceu,250
+LEG-00336,sistema-legado,2026-06-21,2026-06-26,11:30,Ortopedia,Amil,Portal,25,sim,Não compareceu,0
+LEG-00337,sistema-legado,2026-06-23,2026-06-26,11:00,Ginecologia,Particular,Recepção,27,não,Realizada,260
+LEG-00338,sistema-legado,2026-06-25,2026-06-26,16:00,Clínica geral,Hapvida,Recepção,25,sim,Realizada,0
+LEG-00339,sistema-legado,2026-06-16,2026-06-26,15:30,Dermatologia,Amil,Portal,51,sim,Realizada,0
+LEG-00340,sistema-legado,2026-06-24,2026-06-26,10:00,Pediatria,Bradesco Saúde,Portal,12,sim,Realizada,0
+LEG-00341,sistema-legado,2026-06-12,2026-06-26,08:00,Dermatologia,Bradesco Saúde,Telefone,82,sim,Realizada,0
+LEG-00342,sistema-legado,2026-06-19,2026-06-26,13:30,Clínica geral,Particular,Portal,60,sim,Realizada,180
+LEG-00343,sistema-legado,2026-06-19,2026-06-29,16:30,Oftalmologia,Bradesco Saúde,Portal,25,não,Não compareceu,0
+LEG-00344,sistema-legado,2026-06-19,2026-06-29,15:30,Cardiologia,Unimed,Recepção,24,sim,Não compareceu,0
+LEG-00345,sistema-legado,2026-06-24,2026-06-29,10:00,Cardiologia,Particular,Portal,75,sim,Realizada,320
+LEG-00346,sistema-legado,2026-06-28,2026-06-29,11:00,Dermatologia,Particular,Recepção,80,não,Realizada,280
+LEG-00347,sistema-legado,2026-06-08,2026-06-29,08:00,Pediatria,Particular,Portal,7,sim,Realizada,220
+LEG-00348,sistema-legado,2026-06-22,2026-06-29,16:30,Oftalmologia,Hapvida,Portal,69,sim,Realizada,0
+LEG-00349,sistema-legado,2026-06-08,2026-06-29,15:30,Clínica geral,Particular,Recepção,22,não,Realizada,180
+LEG-00350,sistema-legado,2026-06-28,2026-06-29,14:30,Ortopedia,Particular,Recepção,83,não,Realizada,300
+LEG-00351,sistema-legado,2026-06-15,2026-06-29,10:00,Dermatologia,Bradesco Saúde,Telefone,60,não,Realizada,0
+LEG-00352,sistema-legado,2026-06-26,2026-06-29,15:00,Endocrinologia,Amil,Telefone,79,não,Realizada,0
+LEG-00353,sistema-legado,2026-06-26,2026-06-29,14:30,Cardiologia,Unimed,Portal,82,sim,Realizada,0
+LEG-00354,sistema-legado,2026-06-15,2026-06-29,08:00,Pediatria,Particular,Telefone,6,sim,Realizada,220
+LEG-00355,sistema-legado,2026-06-15,2026-06-29,13:00,Clínica geral,Porto Saúde,Portal,19,não,Não compareceu,0
+LEG-00356,sistema-legado,2026-06-28,2026-06-29,11:30,Urologia,Particular,Portal,83,sim,Realizada,290
+LEG-00357,sistema-legado,2026-06-27,2026-06-29,09:30,Dermatologia,Particular,Portal,65,não,Realizada,280
+LEG-00358,sistema-legado,2026-06-24,2026-06-29,17:00,Pediatria,Hapvida,Portal,16,sim,Realizada,0
+LEG-00359,sistema-legado,2026-06-19,2026-06-29,15:30,Cardiologia,Particular,Portal,55,sim,Não compareceu,320
+LEG-00360,sistema-legado,2026-06-19,2026-06-29,09:00,Clínica geral,Particular,Portal,40,sim,Realizada,180
+LEG-00361,sistema-legado,2026-06-22,2026-06-29,15:30,Oftalmologia,Unimed,Recepção,56,sim,Realizada,0
+LEG-00362,sistema-legado,2026-06-16,2026-06-30,17:00,Neurologia,SulAmérica,Recepção,50,não,Realizada,0
+LEG-00363,sistema-legado,2026-06-28,2026-06-30,08:00,Clínica geral,Particular,Portal,72,sim,Realizada,180
+LEG-00364,sistema-legado,2026-06-27,2026-06-30,15:30,Clínica geral,Unimed,Telefone,74,sim,Realizada,0
+LEG-00365,sistema-legado,2026-06-20,2026-06-30,15:30,Ginecologia,Hapvida,Portal,69,sim,Realizada,0
+LEG-00366,sistema-legado,2026-06-09,2026-06-30,16:30,Dermatologia,SulAmérica,Telefone,31,sim,Realizada,0
+LEG-00367,sistema-legado,2026-06-27,2026-06-30,17:30,Pediatria,Amil,Recepção,11,sim,Realizada,0
+LEG-00368,sistema-legado,2026-06-27,2026-06-30,08:30,Oftalmologia,SulAmérica,Portal,,não,Realizada,0
+LEG-00369,sistema-legado,2026-06-27,2026-06-30,10:30,Clínica geral,Unimed,Recepção,87,sim,Realizada,0
+LEG-00370,sistema-legado,2026-06-25,2026-06-30,13:30,Psiquiatria,Bradesco Saúde,Recepção,67,não,Realizada,0
+LEG-00371,sistema-legado,2026-06-16,2026-06-30,14:30,Clínica geral,Amil,Portal,70,sim,Realizada,0
+LEG-00372,sistema-legado,2026-05-31,2026-06-30,16:00,  OFTALMOLOGIA ,Bradesco Saúde,Portal,61,sim,Realizada,0
+LEG-00372,sistema-legado,2026-05-31,2026-06-30,16:00,Oftalmologia,Bradesco Saúde,Portal,61,sim,Realizada,0
+LEG-00373,sistema-legado,2026-06-20,2026-06-30,16:30,Dermatologia,Hapvida,Recepção,77,não,Realizada,0
+LEG-00374,sistema-legado,2026-06-09,2026-06-30,08:00,Dermatologia,SulAmérica,Recepção,65,não,Cancelada,0
+LEG-00375,sistema-legado,2026-06-30,2026-06-30,17:30,Pediatria,Particular,Recepção,15,sim,Realizada,220
+LEG-00376,sistema-legado,2026-06-29,2026-06-30,11:00,Oftalmologia,Amil,Telefone,,sim,Realizada,0
+LEG-00377,sistema-legado,2026-06-28,2026-06-30,16:00,Clínica geral,Bradesco Saúde,Recepção,85,não,Realizada,0
+LEG-00378,sistema-legado,2026-06-24,2026-07-01,09:00,Cardiologia,Amil,Telefone,73,sim,Realizada,0
+LEG-00379,sistema-legado,2026-06-17,2026-07-01,08:30,Ginecologia,Particular,Telefone,55,sim,Realizada,260
+LEG-00380,sistema-legado,2026-06-21,2026-07-01,17:00,Clínica geral,Bradesco Saúde,Telefone,,sim,Realizada,0
+LEG-00381,sistema-legado,2026-06-01,2026-07-01,15:00,Cardiologia,Bradesco Saúde,Portal,63,sim,Realizada,0
+LEG-00382,sistema-legado,2026-06-17,2026-07-01,17:00,Urologia,Porto Saúde,Recepção,42,não,Realizada,0
+LEG-00383,sistema-legado,2026-06-30,2026-07-01,10:30,Clínica geral,Unimed,Recepção,76,não,Não compareceu,0
+LEG-00384,sistema-legado,2026-06-24,2026-07-01,17:30,Ginecologia,SulAmérica,Telefone,45,não,,0
+LEG-00385,sistema-legado,2026-06-01,2026-07-01,10:30,Neurologia,Unimed,Telefone,22,não,Cancelada,0
+LEG-00386,sistema-legado,2026-06-17,2026-07-01,09:30,Pediatria,Amil,Recepção,5,sim,Realizada,0
+LEG-00387,sistema-legado,2026-06-01,2026-07-01,09:00,Otorrinolaringologia,Bradesco Saúde,Telefone,24,sim,Realizada,0
+LEG-00388,sistema-legado,2026-06-29,2026-07-01,09:00,Ortopedia,Unimed,Portal,67,sim,Realizada,0
+LEG-00389,sistema-legado,2026-06-17,2026-07-01,15:00,Clínica geral,Unimed,Portal,77,sim,Realizada,0
+LEG-00390,sistema-legado,2026-06-24,2026-07-01,15:30,Clínica geral,Unimed,Recepção,86,não,Realizada,0
+LEG-00391,sistema-legado,2026-06-29,2026-07-01,10:00,Ginecologia,Bradesco Saúde,Portal,78,não,Realizada,0
+LEG-00392,sistema-legado,2026-06-17,2026-02-30,11:00,Oftalmologia,Particular,Recepção,31,não,Não compareceu,250
+LEG-00393,sistema-legado,2026-06-30,2026-07-01,16:00,Psiquiatria,Amil,Telefone,42,sim,Realizada,0
+LEG-00394,sistema-legado,2026-06-01,2026-07-01,08:30,Ortopedia,Particular,Telefone,72,não,Não compareceu,300
+LEG-00395,sistema-legado,2026-06-18,2026-07-02,08:00,Oftalmologia,Unimed,Recepção,46,não,Não compareceu,0
+LEG-00396,sistema-legado,2026-06-27,2026-07-02,14:00,Neurologia,Particular,Portal,26,não,Não compareceu,350
+LEG-00397,sistema-legado,2026-07-02,2026-07-02,14:00,Ginecologia,Unimed,Portal,,sim,Realizada,0
+LEG-00398,sistema-legado,2026-06-11,2026-07-02,09:00,Ortopedia,Particular,Portal,48,não,Realizada,300
+LEG-00399,sistema-legado,2026-07-02,2026-07-02,16:30,Clínica geral,SulAmérica,Recepção,53,sim,Realizada,0
+LEG-00400,sistema-legado,2026-06-27,2026-07-02,10:00,Pediatria,Unimed,Portal,12,sim,Realizada,0
+LEG-00401,sistema-legado,2026-07-01,2026-07-02,15:00,Ginecologia,Bradesco Saúde,Recepção,40,não,Realizada,0
+LEG-00402,sistema-legado,2026-07-02,2026-07-02,13:30,Ginecologia,Particular,Portal,76,não,Realizada,260
+LEG-00403,sistema-legado,2026-07-01,2026-07-02,09:30,Clínica geral,SulAmérica,Portal,19,sim,Realizada,0
+LEG-00404,sistema-legado,2026-06-11,2026-07-02,09:00,Dermatologia,Amil,Recepção,79,não,Realizada,0
+LEG-00405,sistema-legado,2026-06-29,2026-07-02,10:00,Otorrinolaringologia,SulAmérica,Portal,30,não,Não compareceu,0
+LEG-00406,sistema-legado,2026-06-22,2026-07-02,15:30,Clínica geral,Particular,Recepção,85,sim,Realizada,180
+LEG-00407,sistema-legado,2026-07-07,2026-07-02,11:30,Ginecologia,Unimed,Recepção,45,sim,Realizada,0
+LEG-00408,sistema-legado,2026-06-25,2026-07-02,13:00,Clínica geral,Unimed,Telefone,79,sim,Realizada,0
+LEG-00409,sistema-legado,2026-06-02,2026-07-02,13:30,Ginecologia,Porto Saúde,Telefone,71,não,Cancelada,0
+LEG-00410,sistema-legado,2026-06-25,2026-07-02,11:00,Clínica geral,Unimed,Recepção,37,sim,Realizada,0
+LEG-00411,sistema-legado,2026-06-27,2026-07-02,09:30,Ginecologia,Hapvida,Portal,64,sim,Realizada,0
+LEG-00412,sistema-legado,2026-06-19,2026-07-03,13:00,Cardiologia,Amil,Recepção,69,não,Realizada,0
+LEG-00413,sistema-legado,2026-06-23,2026-07-03,14:00,Pediatria,Bradesco Saúde,Portal,4,não,Realizada,0
+LEG-00414,sistema-legado,2026-06-19,2026-07-03,16:30,Neurologia,Amil,Portal,86,sim,Realizada,0
+LEG-00415,sistema-legado,2026-06-12,2026-07-03,09:30,Clínica geral,Porto Saúde,Telefone,55,não,Realizada,0
+LEG-00416,sistema-legado,2026-07-02,2026-07-03,16:30,Clínica geral,Particular,Recepção,32,sim,Realizada,180
+LEG-00417,sistema-legado,2026-07-08,2026-07-03,09:00,Clínica geral,Unimed,Portal,41,sim,Realizada,0
+LEG-00418,sistema-legado,2026-07-01,2026-07-03,11:30,Dermatologia,Amil,Recepção,77,não,Realizada,0
+LEG-00419,sistema-legado,2026-06-12,2026-07-03,13:30,Dermatologia,Particular,Portal,60,não,Cancelada,280
+LEG-00420,sistema-legado,2026-07-03,2026-07-03,08:00,Urologia,SulAmérica,Telefone,74,sim,Realizada,0
+LEG-00421,sistema-legado,2026-06-03,2026-07-03,16:00,Clínica geral,Hapvida,Portal,68,sim,Realizada,0
+LEG-00422,sistema-legado,2026-07-03,2026-07-03,11:00,Clínica geral,Hapvida,Portal,42,não,Realizada,0
+LEG-00423,sistema-legado,2026-06-28,2026-07-03,11:00,Dermatologia,Particular,Portal,25,sim,Realizada,280
+LEG-00424,sistema-legado,2026-07-01,2026-07-03,16:30,Ortopedia,SulAmérica,Recepção,65,não,Cancelada,0
+LEG-00425,sistema-legado,2026-06-23,2026-07-03,11:30,Clínica geral,Bradesco Saúde,Portal,32,sim,Realizada,0
+LEG-00426,sistema-legado,2026-07-02,2026-07-03,10:30,Clínica geral,Bradesco Saúde,Recepção,42,sim,Realizada,0
+LEG-00427,sistema-legado,2026-06-12,2026-07-03,09:00,Dermatologia,Bradesco Saúde,Recepção,57,sim,Realizada,0
+LEG-00428,sistema-legado,2026-06-19,2026-07-03,11:00,Psiquiatria,Unimed,Portal,68,sim,Realizada,0
+LEG-00429,sistema-legado,2026-06-23,2026-07-03,11:00,Pediatria,Particular,Recepção,15,sim,Realizada,220
+LEG-00430,sistema-legado,2026-06-26,2026-07-03,15:00,Clínica geral,Bradesco Saúde,Portal,78,sim,Realizada,0
+LEG-00431,sistema-legado,2026-07-04,2026-07-06,11:30,Ginecologia,Unimed,Portal,54,sim,Realizada,0
+LEG-00432,sistema-legado,2026-06-22,2026-07-06,11:00,Cardiologia,Amil,Portal,76,sim,Não compareceu,0
+LEG-00433,sistema-legado,2026-07-01,2026-07-06,08:00,Cardiologia,Particular,Portal,78,não,Realizada,320
+LEG-00434,sistema-legado,2026-07-04,2026-07-06,16:30,Clínica geral,Unimed,Portal,47,talvez,Realizada,0
+LEG-00435,sistema-legado,2026-06-26,2026-07-06,11:00,Psiquiatria,Particular,Portal,72,não,Realizada,380
+LEG-00436,sistema-legado,2026-06-15,2026-07-06,17:30,Clínica geral,Unimed,Recepção,73,não,Não compareceu,0
+LEG-00437,sistema-legado,2026-07-06,2026-07-06,10:00,Pediatria,Unimed,Portal,0,sim,Realizada,0
+LEG-00438,sistema-legado,2026-07-06,2026-07-06,16:30,Pediatria,Particular,Recepção,1,sim,Realizada,220
+LEG-00439,sistema-legado,2026-07-03,2026-07-06,16:30,Dermatologia,Unimed,Recepção,76,sim,Realizada,0
+LEG-00440,sistema-legado,2026-07-05,2026-07-06,17:30,Psiquiatria,Unimed,Recepção,62,sim,Realizada,0
+LEG-00441,sistema-legado,2026-07-06,2026-07-06,08:30,Clínica geral,Unimed,Portal,84,sim,Realizada,0
+LEG-00442,sistema-legado,2026-06-22,2026-07-06,11:30,Clínica geral,Unimed,Recepção,27,sim,Realizada,0
+LEG-00443,sistema-legado,2026-06-22,2026-07-06,09:30,Psiquiatria,Bradesco Saúde,Portal,48,sim,Realizada,0
+LEG-00444,sistema-legado,2026-07-06,2026-07-06,10:00,Cardiologia,Particular,Portal,33,sim,Realizada,320
+LEG-00445,sistema-legado,2026-06-06,2026-07-06,10:00,Ginecologia,Unimed,Portal,31,sim,Realizada,0
+LEG-00446,sistema-legado,2026-06-29,2026-07-06,15:30,Cardiologia,Particular,Recepção,68,sim,Realizada,320
+LEG-00447,sistema-legado,2026-06-15,2026-07-06,15:00,Urologia,Particular,Recepção,37,não,Realizada,290
+LEG-00448,sistema-legado,2026-07-03,2026-07-06,15:00,Psiquiatria,Hapvida,Telefone,87,sim,Realizada,0
+LEG-00449,sistema-legado,2026-07-05,2026-07-06,17:30,Pediatria,SulAmérica,Recepção,8,não,Cancelada,0
+LEG-00450,sistema-legado,2026-06-29,2026-07-06,11:00,Clínica geral,Particular,Portal,47,não,Não compareceu,180
+LEG-00451,sistema-legado,2026-06-15,2026-07-06,15:00,Pediatria,Amil,Telefone,7,sim,Realizada,0
+LEG-00452,sistema-legado,2026-06-30,2026-07-07,16:30,Psiquiatria,SulAmérica,Portal,86,sim,Realizada,0
+LEG-00453,sistema-legado,2026-06-23,2026-07-07,17:00,Endocrinologia,Bradesco Saúde,Recepção,31,sim,Realizada,0
+LEG-00454,sistema-legado,2026-06-16,2026-07-07,11:30,Ginecologia,Unimed,Portal,27,sim,Realizada,0
+LEG-00455,sistema-legado,2026-06-07,2026-07-07,15:30,Clínica geral,Particular,Portal,55,sim,Realizada,180
+LEG-00456,sistema-legado,2026-06-16,2026-07-07,17:30,Psiquiatria,Unimed,Portal,40,sim,Realizada,0
+LEG-00457,sistema-legado,2026-06-16,2026-07-07,17:30,Pediatria,SulAmérica,Portal,12,sim,Realizada,0
+LEG-00458,sistema-legado,2026-06-27,2026-07-07,14:00,Ginecologia,Unimed,Recepção,86,sim,Realizada,0
+LEG-00459,sistema-legado,2026-06-16,2026-07-07,10:30,Ortopedia,SulAmérica,Telefone,43,não,Realizada,0
+LEG-00460,sistema-legado,2026-07-04,2026-07-07,13:30,Ortopedia,Particular,Telefone,58,sim,Realizada,300
+LEG-00461,sistema-legado,2026-07-02,2026-07-07,14:30,Clínica geral,Bradesco Saúde,Recepção,37,sim,Realizada,0
+LEG-00462,sistema-legado,2026-07-04,2026-07-07,16:00,Ortopedia,SulAmérica,Recepção,36,sim,Realizada,0
+LEG-00463,sistema-legado,2026-06-23,2026-07-07,15:30,Oftalmologia,Particular,Portal,52,sim,Realizada,250
+LEG-00464,sistema-legado,2026-07-04,2026-07-07,15:30,Clínica geral,Particular,Portal,29,sim,Realizada,180
+LEG-00465,sistema-legado,2026-06-30,2026-07-07,14:30,Endocrinologia,Unimed,Telefone,29,não,Realizada,0
+LEG-00466,sistema-legado,2026-07-06,2026-07-07,13:30,Ortopedia,Unimed,Recepção,24,sim,Realizada,0
+LEG-00467,sistema-legado,2026-11-20,2027-01-15,09:30,Oftalmologia,Bradesco Saúde,Portal,73,não,Realizada,0
+LEG-00468,sistema-legado,2026-06-23,2026-07-07,13:00,Clínica geral,Particular,Portal,85,sim,Realizada,180
+LEG-00469,sistema-legado,2026-07-04,2026-07-07,15:30,Ginecologia,Porto Saúde,Telefone,64,sim,Realizada,0
+LEG-00470,sistema-legado,2026-07-05,2026-07-07,16:30,Cardiologia,Particular,Recepção,86,não,Realizada,320
+LEG-00471,sistema-legado,2026-06-27,2026-07-07,16:30,Pediatria,Particular,Telefone,10,não,Cancelada,220
+LEG-00472,sistema-legado,2026-07-08,2026-07-08,10:30,Clínica geral,Unimed,Recepção,59,sim,Realizada,0
+LEG-00473,sistema-legado,2026-06-28,2026-07-08,17:30,Ortopedia,Unimed,Recepção,,não,Realizada,0
+LEG-00474,sistema-legado,2026-06-17,2026-07-08,15:00,Clínica geral,Amil,Telefone,,sim,Realizada,0
+LEG-00475,sistema-legado,2026-06-28,2026-07-08,08:00,Neurologia,SulAmérica,Portal,59,sim,Realizada,0
+LEG-00476,sistema-legado,2026-07-08,2026-07-08,10:00,Urologia,Amil,Portal,24,sim,Realizada,0
+LEG-00477,sistema-legado,2026-07-05,2026-07-08,17:30,Clínica geral,Particular,Recepção,52,sim,Realizada,180
+LEG-00478,sistema-legado,2026-07-03,2026-07-08,08:00,Ortopedia,Bradesco Saúde,Telefone,80,sim,Realizada,0
+LEG-00479,sistema-legado,2026-06-24,2026-07-08,14:30,Cardiologia,Unimed,Portal,45,sim,Realizada,0
+LEG-00480,sistema-legado,2026-06-08,2026-07-08,13:00,Dermatologia,Unimed,Portal,86,não,Não compareceu,0
+LEG-00481,sistema-legado,2026-07-03,2026-07-08,15:00,Dermatologia,Bradesco Saúde,Telefone,28,sim,Realizada,0
+LEG-00482,sistema-legado,2026-07-05,2026-07-08,08:30,Cardiologia,Particular,Portal,,não,Realizada,320
+LEG-00483,sistema-legado,2026-07-08,2026-07-08,13:30,Ortopedia,Amil,Portal,29,sim,Realizada,0
+LEG-00484,sistema-legado,2026-07-01,2026-07-08,08:00,Pediatria,SulAmérica,Portal,5,sim,Realizada,0
+LEG-00485,sistema-legado,2026-07-01,2026-07-08,13:30,Pediatria,Bradesco Saúde,Portal,11,sim,Realizada,0
+LEG-00486,sistema-legado,2026-06-17,2026-07-08,13:30,Neurologia,Unimed,Telefone,27,não,Realizada,0
+LEG-00487,sistema-legado,2026-06-28,2026-07-08,15:00,Ortopedia,Particular,Telefone,150,não,Realizada,300
+LEG-00488,sistema-legado,2026-07-07,2026-07-08,15:00,Ortopedia,Amil,Telefone,29,sim,Realizada,0
+LEG-00489,sistema-legado,2026-06-17,2026-07-08,15:00,Cardiologia,Particular,Recepção,46,não,Não compareceu,320
+LEG-00490,sistema-legado,2026-07-01,2026-07-08,08:30,Neurologia,Particular,Portal,52,sim,Realizada,350
+LEG-00491,sistema-legado,2026-06-24,2026-07-08,11:00,Psiquiatria,Particular,Portal,86,não,Realizada,380
+LEG-00492,sistema-legado,2026-07-06,2026-07-08,17:00,Ortopedia,Amil,Portal,70,sim,Realizada,0
+LEG-00493,sistema-legado,2026-06-09,2026-07-09,08:00,Clínica geral,Particular,Recepção,43,não,Realizada,180
+LEG-00494,sistema-legado,2026-06-18,2026-07-09,09:00,Dermatologia,SulAmérica,Portal,55,não,Cancelada,0
+LEG-00495,sistema-legado,2026-07-09,2026-07-09,09:00,Clínica geral,Particular,Recepção,76,sim,Realizada,180
+LEG-00496,sistema-legado,2026-06-29,2026-07-09,17:00,Pediatria,Bradesco Saúde,Portal,1,sim,Realizada,0
+LEG-00497,sistema-legado,2026-07-02,2026-07-09,08:30,Dermatologia,Particular,Portal,,não,Realizada,280
+LEG-00498,sistema-legado,2026-07-02,2026-07-09,10:00,Ginecologia,Particular,Portal,28,sim,Realizada,260
+LEG-00499,sistema-legado,2026-06-18,2026-07-09,11:30,Neurologia,SulAmérica,Telefone,34,sim,Realizada,0
+LEG-00500,sistema-legado,2026-07-06,2026-07-09,13:30,Oftalmologia,Hapvida,Recepção,22,não,Não compareceu,0
+LEG-00501,sistema-legado,2026-06-29,2026-07-09,14:00,Pediatria,Unimed,Portal,13,não,Realizada,0
+LEG-00502,sistema-legado,2026-06-09,2026-07-09,15:00,Ortopedia,Hapvida,Recepção,,sim,Realizada,0
+LEG-00503,sistema-legado,2026-07-02,2026-07-09,09:00,Pediatria,Particular,Recepção,6,não,Realizada,220
+LEG-00504,sistema-legado,2026-07-08,2026-07-09,13:00,Psiquiatria,Particular,Recepção,85,sim,Realizada,380
+LEG-00505,sistema-legado,2026-06-29,2026-07-09,11:30,Psiquiatria,Particular,Recepção,67,não,Realizada,380
+LEG-00506,sistema-legado,2026-06-18,2026-07-09,08:00,Clínica geral,Amil,Portal,73,sim,Realizada,0
+LEG-00507,sistema-legado,2026-07-09,2026-07-09,14:30,Oftalmologia,Unimed,Telefone,82,sim,Realizada,0
+LEG-00508,sistema-legado,2026-07-08,2026-07-09,11:00,Clínica geral,Bradesco Saúde,Telefone,19,sim,Realizada,0
+LEG-00509,sistema-legado,2026-07-07,2026-07-09,17:00,Ginecologia,SulAmérica,Portal,67,sim,Realizada,0
+LEG-00510,sistema-legado,2026-06-18,2026-07-09,10:00,Psiquiatria,Particular,Portal,56,sim,Realizada,380
+LEG-00511,sistema-legado,2026-06-18,2026-07-09,11:30,Clínica geral,Particular,Portal,50,não,Não compareceu,180
+LEG-00512,sistema-legado,2026-06-29,2026-07-09,14:30,Ginecologia,Particular,Portal,78,sim,Realizada,260
+LEG-00513,sistema-legado,2026-06-18,2026-07-09,09:30,Oftalmologia,Amil,Telefone,35,sim,Realizada,0
+LEG-00514,sistema-legado,2026-06-19,2026-07-10,14:30,Cardiologia,Amil,Recepção,86,sim,Realizada,0
+LEG-00515,sistema-legado,2026-07-09,2026-07-10,16:30,Pediatria,Unimed,Recepção,3,não,Realizada,0
+LEG-00516,sistema-legado,2026-06-30,2026-07-10,16:30,Ortopedia,Unimed,Portal,26,não,Realizada,0
+LEG-00517,sistema-legado,2026-07-09,2026-07-10,08:00,Cardiologia,Amil,Telefone,80,sim,Realizada,0
+LEG-00518,sistema-legado,2026-07-05,2026-07-10,10:30,Oftalmologia,SulAmérica,Recepção,87,não,Realizada,0
+LEG-00519,sistema-legado,2026-07-09,2026-07-10,13:30,Neurologia,Unimed,Recepção,,sim,Realizada,0
+LEG-00520,sistema-legado,2026-06-26,2026-07-10,08:30,Oftalmologia,Bradesco Saúde,Portal,38,não,Não compareceu,0
+LEG-00521,sistema-legado,2026-06-10,2026-07-10,14:30,Psiquiatria,Particular,Telefone,86,não,Não compareceu,380
+LEG-00522,sistema-legado,2026-06-30,2026-07-10,17:30,Pediatria,Hapvida,Telefone,13,não,Cancelada,0
+LEG-00523,sistema-legado,2026-07-07,2026-07-10,13:00,Dermatologia,Particular,Telefone,41,sim,Realizada,280
+LEG-00524,sistema-legado,2026-07-07,2026-07-10,15:00,Ginecologia,Particular,Portal,65,sim,Realizada,260
+LEG-00525,sistema-legado,2026-06-30,2026-07-10,16:30,Pediatria,Particular,Telefone,0,sim,Realizada,220
+LEG-00526,sistema-legado,2026-06-30,2026-07-10,11:00,Cardiologia,Particular,Portal,77,sim,Não compareceu,320
+LEG-00527,sistema-legado,2026-07-07,2026-07-10,09:30,Oftalmologia,Bradesco Saúde,Recepção,84,sim,Realizada,0
+LEG-00528,sistema-legado,2026-07-03,2026-07-10,08:30,Pediatria,Unimed,Portal,9,não,Cancelada,0
+LEG-00529,sistema-legado,2026-07-09,2026-07-10,11:00,Ginecologia,Unimed,Recepção,33,não,Cancelada,0
+LEG-00530,sistema-legado,2026-06-10,2026-07-10,08:00,Psiquiatria,Particular,Portal,44,sim,Não compareceu,380
+LEG-00531,sistema-legado,2026-06-26,2026-07-10,17:30,Oftalmologia,Unimed,Portal,86,sim,Realizada,0
+LEG-00532,sistema-legado,2026-06-26,2026-07-10,08:00,Cardiologia,Particular,Portal,67,sim,Realizada,320
+LEG-00533,sistema-legado,2026-07-03,2026-07-13,13:30,Pediatria,Unimed,Telefone,8,sim,Realizada,0
+LEG-00534,sistema-legado,2026-07-06,2026-07-13,11:30,Pediatria,Unimed,Telefone,16,sim,Realizada,0
+LEG-00535,sistema-legado,2026-06-22,2026-07-13,13:00,Ginecologia,Particular,Portal,63,sim,Realizada,260
+LEG-00536,sistema-legado,2026-06-13,2026-07-13,14:00,Dermatologia,Amil,Telefone,42,sim,Realizada,0
+LEG-00537,sistema-legado,2026-07-12,2026-07-13,08:00,Cardiologia,Unimed,Portal,81,sim,Realizada,0
+LEG-00538,sistema-legado,2026-07-03,2026-07-13,13:30,Clínica geral,Unimed,Portal,66,não,Cancelada,0
+LEG-00539,sistema-legado,2026-07-06,2026-07-13,09:30,Neurologia,Hapvida,Telefone,53,sim,Realizada,0
+LEG-00540,sistema-legado,2026-07-08,2026-07-13,13:30,Pediatria,SulAmérica,Telefone,13,sim,Realizada,0
+LEG-00541,sistema-legado,2026-07-13,2026-07-13,08:00,Cardiologia,Particular,Portal,45,não,Realizada,320
+LEG-00542,sistema-legado,2026-07-10,2026-07-13,13:30,Clínica geral,Amil,Telefone,23,sim,Não compareceu,0
+LEG-00543,sistema-legado,2026-07-13,2026-07-13,08:30,Pediatria,Unimed,Portal,0,sim,Realizada,0
+LEG-00544,sistema-legado,2026-07-12,2026-07-13,11:00,Pediatria,Unimed,Recepção,11,não,Cancelada,0
+LEG-00545,sistema-legado,2026-07-03,2026-07-13,09:30,Ginecologia,SulAmérica,Recepção,66,sim,Realizada,0
+LEG-00546,sistema-legado,2026-06-13,2026-07-13,17:30,Urologia,Unimed,Telefone,65,sim,Realizada,0
+LEG-00547,sistema-legado,2026-06-22,2026-07-13,16:00,Psiquiatria,Hapvida,Portal,85,não,Não compareceu,0
+LEG-00548,sistema-legado,2026-07-13,2026-07-13,09:30,Clínica geral,Unimed,Recepção,62,não,Realizada,0
+LEG-00549,sistema-legado,2026-07-06,2026-07-13,13:00,Cardiologia,Amil,Telefone,34,sim,Realizada,0
+LEG-00550,sistema-legado,2026-06-22,2026-07-13,14:30,Ginecologia,Bradesco Saúde,Portal,,sim,Realizada,0
+LEG-00551,sistema-legado,2026-07-03,2026-07-13,13:30,  OTORRINOLARINGOLOGIA ,Particular,Telefone,54,sim,Realizada,270
+LEG-00552,sistema-legado,2026-07-13,2026-07-13,13:00,Ginecologia,SulAmérica,Recepção,34,não,Realizada,0
+LEG-00553,sistema-legado,2026-07-10,2026-07-13,09:00,Clínica geral,SulAmérica,Portal,28,sim,Realizada,0
+LEG-00554,sistema-legado,2026-06-23,2026-07-14,13:30,Ortopedia,Bradesco Saúde,Portal,71,sim,Não compareceu,0
+LEG-00555,sistema-legado,2026-06-23,2026-07-14,08:00,Oftalmologia,Unimed,Portal,41,não,Não compareceu,0
+LEG-00556,sistema-legado,2026-07-09,2026-07-14,09:00,Ginecologia,Bradesco Saúde,Portal,23,sim,Realizada,0
+LEG-00557,sistema-legado,2026-06-30,2026-07-14,17:00,Pediatria,Unimed,Portal,,não,Cancelada,0
+LEG-00558,sistema-legado,2026-06-23,2026-07-14,17:00,Dermatologia,Unimed,Portal,23,não,Não compareceu,0
+LEG-00559,sistema-legado,2026-07-13,2026-07-14,13:00,Endocrinologia,Particular,Recepção,64,não,Realizada,300
+LEG-00560,sistema-legado,2026-06-14,2026-07-14,17:00,Otorrinolaringologia,Hapvida,Portal,20,sim,Realizada,0
+LEG-00561,sistema-legado,2026-07-14,2026-07-14,14:30,Clínica geral,Bradesco Saúde,Portal,70,não,Não compareceu,0
+LEG-00562,sistema-legado,2026-06-14,2026-07-14,09:30,Psiquiatria,Particular,site,73,não,Cancelada,380
+LEG-00563,sistema-legado,2026-06-14,2026-07-14,16:00,Pediatria,SulAmérica,Portal,7,não,Realizada,0
+LEG-00564,sistema-legado,2026-06-23,2026-07-14,15:00,Ginecologia,Hapvida,Telefone,82,sim,Realizada,0
+LEG-00565,sistema-legado,2026-07-11,2026-07-14,15:00,Ortopedia,Particular,Portal,22,não,Cancelada,300
+LEG-00566,sistema-legado,2026-07-13,2026-07-14,08:30,Ginecologia,Particular,Portal,40,sim,Realizada,260
+LEG-00567,sistema-legado,2026-06-23,2026-07-14,15:30,Ortopedia,SulAmérica,Telefone,38,não,Realizada,0
+LEG-00568,sistema-legado,2026-07-13,2026-07-14,14:00,Otorrinolaringologia,SulAmérica,Telefone,84,não,Realizada,0
+LEG-00569,sistema-legado,2026-07-04,2026-07-14,08:30,Dermatologia,Particular,Recepção,41,sim,Realizada,280
+LEG-00570,sistema-legado,2026-07-11,2026-07-14,10:30,Pediatria,Particular,Portal,10,sim,Realizada,220
+LEG-00571,sistema-legado,2026-07-14,2026-07-15,09:30,Dermatologia,Unimed,Recepção,24,sim,Realizada,0
+LEG-00572,sistema-legado,2026-07-12,2026-07-15,13:30,Clínica geral,Unimed,Telefone,40,sim,Realizada,0
+LEG-00573,sistema-legado,2026-07-13,2026-07-15,13:30,Otorrinolaringologia,Particular,Portal,73,sim,Realizada,270
+LEG-00574,sistema-legado,2026-07-10,2026-07-15,16:30,  GINECOLOGIA ,Particular,Portal,69,sim,Realizada,260
+LEG-00575,sistema-legado,2026-07-13,2026-07-15,13:30,Clínica geral,Unimed,Portal,25,sim,Realizada,0
+LEG-00576,sistema-legado,2026-07-05,2026-07-15,17:00,Urologia,Unimed,Portal,39,sim,Realizada,0
+LEG-00577,sistema-legado,2026-07-01,2026-07-15,17:00,Cardiologia,Hapvida,Portal,24,sim,Realizada,0
+LEG-00578,sistema-legado,2026-07-15,2026-07-15,15:00,Clinica geral,Particular,Portal,31,sim,Realizada,180
+LEG-00579,sistema-legado,2026-07-05,2026-02-30,16:30,Neurologia,Amil,Telefone,18,não,Realizada,0
+LEG-00580,sistema-legado,2026-06-15,2026-07-15,11:00,Ortopedia,Amil,Recepção,79,sim,Não compareceu,0
+LEG-00581,sistema-legado,2026-06-24,2026-07-15,15:00,Clínica geral,Bradesco Saúde,Portal,76,não,Cancelada,0
+LEG-00582,sistema-legado,2026-06-15,2026-07-15,16:30,Clínica geral,SulAmérica,Recepção,71,não,Não compareceu,0
+LEG-00583,sistema-legado,2026-06-15,2026-07-15,16:30,Psiquiatria,SulAmérica,Telefone,77,sim,Realizada,0
+LEG-00584,sistema-legado,2026-07-05,2026-07-15,14:00,Pediatria,Particular,Portal,14,sim,Realizada,220
+LEG-00585,sistema-legado,2026-07-10,2026-07-15,09:30,Endocrinologia,Bradesco Saúde,Recepção,87,não,Realizada,0
+LEG-00586,sistema-legado,2026-07-15,2026-07-15,11:00,Urologia,Particular,Portal,43,sim,Realizada,290
+LEG-00587,sistema-legado,2026-07-01,2026-07-15,17:30,Dermatologia,SulAmérica,Portal,39,não,Realizada,0
+LEG-00588,sistema-legado,2026-07-14,2026-07-15,11:00,Pediatria,Particular,Recepção,15,não,Realizada,220
+LEG-00589,sistema-legado,2026-07-08,2026-07-15,17:00,Clínica geral,Porto Saúde,Recepção,21,sim,Realizada,0
+LEG-00590,sistema-legado,2026-07-09,2026-07-16,15:30,Endocrinologia,Bradesco Saúde,Portal,84,sim,Realizada,0
+LEG-00591,sistema-legado,2026-07-02,2026-07-16,09:30,Otorrinolaringologia,Unimed,Portal,39,sim,Realizada,0
+LEG-00592,sistema-legado,2026-06-25,2026-07-16,10:00,Clínica geral,Particular,Recepção,46,não,Não compareceu,180
+LEG-00593,sistema-legado,2026-07-09,2026-07-16,10:00,Oftalmologia,SulAmérica,Recepção,78,sim,Realizada,0
+LEG-00594,sistema-legado,2026-07-09,2026-07-16,09:00,Cardiologia,Particular,Portal,47,não,Não compareceu,320
+LEG-00595,sistema-legado,2026-07-11,2026-07-16,14:00,  ENDOCRINOLOGIA ,Unimed,Portal,66,não,Realizada,0
+LEG-00596,sistema-legado,2026-07-14,2026-07-16,11:00,Dermatologia,Bradesco Saúde,Telefone,63,sim,Realizada,0
+LEG-00597,sistema-legado,2026-07-15,2026-07-16,10:00,Clínica geral,Bradesco Saúde,Recepção,36,sim,Realizada,0
+LEG-00598,sistema-legado,2026-07-09,2026-07-16,13:30,Ginecologia,SulAmérica,Portal,50,sim,Realizada,0
+LEG-00599,sistema-legado,2026-07-13,2026-07-16,13:30,Ginecologia,Amil,Recepção,71,não,Realizada,0
+LEG-00600,sistema-legado,2026-07-13,2026-07-16,17:00,Ginecologia,Particular,Recepção,57,sim,Realizada,260
+LEG-00601,sistema-legado,2026-07-16,2026-07-16,13:30,Clínica geral,SulAmérica,Portal,44,não,Cancelada,0
+LEG-00602,sistema-legado,2026-07-11,2026-07-16,10:00,Clínica geral,Hapvida,Portal,44,não,Cancelada,0
+LEG-00603,sistema-legado,2026-07-15,2026-07-16,17:00,Ortopedia,Particular,Portal,77,não,Cancelada,300
+LEG-00604,sistema-legado,2026-06-16,2026-07-16,10:30,Clínica geral,Bradesco Saúde,Recepção,47,não,Cancelada,0
+LEG-00605,sistema-legado,2026-06-25,2026-07-16,14:00,Pediatria,Particular,Portal,0,sim,Realizada,220
+LEG-00606,sistema-legado,2026-07-14,2026-07-16,08:00,Ortopedia,SulAmérica,Portal,19,sim,Realizada,0
+LEG-00607,sistema-legado,2026-07-11,2026-07-16,17:00,Pediatria,SulAmérica,Telefone,4,não,Realizada,0
+LEG-00608,sistema-legado,2026-07-11,2026-07-16,15:30,Ortopedia,SulAmérica,Portal,42,sim,Realizada,0
+LEG-00609,sistema-legado,2026-07-06,2026-07-16,08:30,Cardiologia,Particular,Telefone,79,sim,Realizada,320
+LEG-00610,sistema-legado,2026-07-13,2026-07-16,13:00,Clínica geral,Bradesco Saúde,Recepção,63,sim,Realizada,0
+LEG-00611,sistema-legado,2026-06-26,2026-07-17,13:00,Urologia,Unimed,Recepção,74,sim,Realizada,0
+LEG-00612,sistema-legado,2026-07-12,2026-07-17,16:30,Urologia,Hapvida,Portal,22,sim,Realizada,0
+LEG-00613,sistema-legado,2026-07-14,2026-07-17,08:00,Clínica geral,Particular,Recepção,42,sim,Realizada,180
+LEG-00614,sistema-legado,2026-07-15,2026-07-17,14:00,Neurologia,Unimed,Portal,28,sim,Realizada,0
+LEG-00615,sistema-legado,2026-07-15,2026-07-17,16:00,Ortopedia,Hapvida,Telefone,22,não,Realizada,0
+LEG-00616,sistema-legado,2026-07-10,2026-07-17,16:00,Cardiologia,Unimed,Telefone,69,não,Realizada,0
+LEG-00617,sistema-legado,2026-07-12,2026-07-17,17:00,Dermatologia,Amil,Portal,44,sim,Não compareceu,0
+LEG-00618,sistema-legado,2026-07-16,2026-07-17,14:00,Neurologia,Particular,Recepção,,não,Realizada,350
+LEG-00619,sistema-legado,2026-06-26,2026-07-17,16:00,Ginecologia,Particular,Recepção,83,não,Realizada,260
+LEG-00620,sistema-legado,2026-07-15,2026-07-17,13:30,Clínica geral,Particular,Portal,51,sim,Realizada,180
+LEG-00621,sistema-legado,2026-07-12,2026-07-17,13:30,Clínica geral,Amil,Portal,40,sim,Realizada,0
+LEG-00622,sistema-legado,2026-07-14,2026-07-17,08:30,Otorrinolaringologia,Particular,Telefone,50,não,Não compareceu,270
+LEG-00623,sistema-legado,2026-06-17,2026-07-17,10:30,Ortopedia,Unimed,Telefone,19,não,Não compareceu,0
+LEG-00624,sistema-legado,2026-06-17,2026-07-17,08:00,Ginecologia,Amil,Portal,72,não,Cancelada,0
+LEG-00625,sistema-legado,2026-07-10,2026-07-17,17:00,Dermatologia,Bradesco Saúde,Telefone,37,sim,Realizada,0
+LEG-00626,sistema-legado,2026-06-26,2026-07-17,14:30,Ginecologia,Amil,Portal,63,não,Realizada,0
+LEG-00627,sistema-legado,2026-06-29,2026-07-20,15:00,Neurologia,Hapvida,Recepção,53,sim,Realizada,0
+LEG-00628,sistema-legado,2026-07-17,2026-07-20,10:30,Clínica geral,Unimed,Telefone,20,não,Não compareceu,-180
+LEG-00629,sistema-legado,2026-07-17,2026-07-20,13:30,Clínica geral,Bradesco Saúde,Recepção,33,não,Realizada,0
+LEG-00630,sistema-legado,2026-07-13,2026-07-20,11:30,Psiquiatria,Particular,Portal,82,não,Cancelada,380
+LEG-00631,sistema-legado,2026-06-20,2026-07-20,14:00,Ginecologia,Particular,Recepção,26,sim,Não compareceu,260
+LEG-00632,sistema-legado,2026-07-17,2026-07-20,09:30,Clínica geral,Bradesco Saúde,Portal,,sim,Realizada,0
+LEG-00633,sistema-legado,2026-07-17,2026-07-20,13:00,Clínica geral,Hapvida,Telefone,26,sim,Realizada,0
+LEG-00634,sistema-legado,2026-07-06,2026-07-20,14:30,Oftalmologia,SulAmérica,Telefone,18,não,Não compareceu,0
+LEG-00635,sistema-legado,2026-07-13,2026-07-20,10:00,Cardiologia,Unimed,Recepção,20,sim,Realizada,0
+LEG-00636,sistema-legado,2026-06-29,2026-07-20,15:30,Oftalmologia,Bradesco Saúde,Recepção,54,não,Realizada,0
+LEG-00637,sistema-legado,2026-06-20,2026-07-20,15:00,Oftalmologia,Unimed,Recepção,71,sim,Realizada,0
+LEG-00638,sistema-legado,2026-06-29,2026-07-20,16:00,Urologia,Hapvida,Portal,84,não,Cancelada,0
+LEG-00639,sistema-legado,2026-07-18,2026-07-20,14:30,Pediatria,Particular,Portal,15,sim,Realizada,220
+LEG-00640,sistema-legado,2026-07-19,2026-07-20,13:00,Ortopedia,Particular,Portal,26,sim,Realizada,300
+LEG-00641,sistema-legado,2026-07-18,2026-07-20,14:00,Ginecologia,Bradesco Saúde,Recepção,83,sim,Realizada,0
+LEG-00642,sistema-legado,2026-07-20,2026-07-20,09:30,Ortopedia,Unimed,Telefone,63,sim,Realizada,0
+LEG-00643,sistema-legado,2026-06-20,2026-07-20,15:30,Neurologia,Particular,Telefone,79,não,Realizada,350
+LEG-00644,sistema-legado,2026-06-29,2026-07-20,11:00,Clínica geral,Unimed,Portal,50,sim,Realizada,0
+LEG-00645,sistema-legado,2026-07-20,2026-07-21,13:00,Psiquiatria,SulAmérica,Recepção,75,não,Realizada,0
+LEG-00646,sistema-legado,2026-07-11,2026-07-21,16:00,Clínica geral,Particular,Recepção,85,não,Cancelada,180
+LEG-00647,sistema-legado,2026-07-20,2026-07-21,09:30,Dermatologia,Porto Saúde,Telefone,60,sim,Realizada,0
+LEG-00648,sistema-legado,2026-07-18,2026-07-21,13:00,Clínica geral,Unimed,Telefone,66,não,Não compareceu,0
+LEG-00649,sistema-legado,2026-07-19,2026-07-21,15:00,Clínica geral,Particular,Portal,62,sim,Realizada,180
+LEG-00650,sistema-legado,2026-06-30,2026-07-21,13:30,Clínica geral,Hapvida,Portal,52,sim,realizada,0
+LEG-00651,sistema-legado,2026-06-30,2026-07-21,13:00,Dermatologia,Unimed,Portal,24,não,Realizada,0
+LEG-00652,sistema-legado,2026-06-21,2026-07-21,17:00,Cardiologia,Hapvida,Portal,65,sim,Realizada,0
+LEG-00653,sistema-legado,2026-07-21,2026-07-21,16:30,Cardiologia,Unimed,Telefone,56,não,Cancelada,0
+LEG-00654,sistema-legado,2026-06-21,2026-07-21,17:30,  CARDIOLOGIA ,Particular,Recepção,65,sim,Realizada,320
+LEG-00655,sistema-legado,2026-07-20,2026-07-21,13:00,Otorrinolaringologia,SulAmérica,Portal,76,não,Realizada,0
+LEG-00656,sistema-legado,2026-07-07,2026-07-21,14:30,Neurologia,Unimed,Portal,28,sim,Realizada,0
+LEG-00657,sistema-legado,2026-07-21,2026-07-21,13:30,Psiquiatria,Particular,Telefone,54,não,Realizada,380
+LEG-00658,sistema-legado,2026-07-07,2026-07-21,17:30,Oftalmologia,Unimed,Portal,45,não,Realizada,0
+LEG-00659,sistema-legado,2026-07-16,2026-07-21,10:00,Ginecologia,Particular,Telefone,70,sim,Realizada,260
+LEG-00659,sistema-legado,2026-07-16,2026-07-21,10:00,Ginecologia,Particular,Telefone,70,sim,Realizada,260
+LEG-00660,sistema-legado,2026-07-19,2026-07-21,09:00,Cardiologia,Particular,Telefone,81,sim,Realizada,320
+LEG-00661,sistema-legado,2026-07-21,2026-07-22,08:00,Oftalmologia,SulAmérica,Portal,36,não,Não compareceu,0
+LEG-00662,sistema-legado,2026-07-08,2026-07-22,16:00,Oftalmologia,Particular,Telefone,39,não,Cancelada,250
+LEG-00663,sistema-legado,2026-07-20,2026-07-22,16:30,Ortopedia,Particular,Telefone,38,sim,Realizada,300
+LEG-00664,sistema-legado,2026-07-21,2026-07-22,10:00,Pediatria,SulAmérica,Portal,0,não,Cancelada,0
+LEG-00665,sistema-legado,2026-07-12,2026-07-22,11:00,Clínica geral,Particular,Portal,54,sim,Realizada,180
+LEG-00666,sistema-legado,2026-07-17,2026-07-22,10:30,Pediatria,Particular,Portal,14,sim,Realizada,220
+LEG-00667,sistema-legado,2026-07-15,2026-07-22,13:30,Ortopedia,Particular,Recepção,73,não,Realizada,300
+LEG-00668,sistema-legado,2026-07-12,2026-07-22,10:30,Urologia,Bradesco Saúde,Portal,44,sim,Realizada,0
+LEG-00669,sistema-legado,2026-07-20,2026-07-22,10:30,Clínica geral,Bradesco Saúde,Recepção,86,sim,Realizada,0
+LEG-00670,sistema-legado,2026-07-12,2026-07-22,14:00,Clínica geral,Particular,Portal,,sim,Realizada,180
+LEG-00671,sistema-legado,2026-07-12,2026-07-22,08:00,Endocrinologia,Porto Saúde,Portal,43,não,Não compareceu,0
+LEG-00672,sistema-legado,2026-06-22,2026-07-22,15:00,Pediatria,SulAmérica,Recepção,0,não,Cancelada,0
+LEG-00673,sistema-legado,2026-07-22,2026-07-22,13:30,Dermatologia,Bradesco Saúde,Recepção,55,não,Realizada,0
+LEG-00674,sistema-legado,2026-07-17,2026-07-22,13:30,Oftalmologia,Bradesco Saúde,Recepção,74,não,Realizada,0
+LEG-00675,sistema-legado,2026-07-08,2026-07-22,13:00,Otorrinolaringologia,Amil,Portal,71,não,Realizada,0
+LEG-00676,sistema-legado,2026-07-12,2026-07-22,09:00,Ortopedia,Particular,Portal,39,não,Não compareceu,300
+LEG-00677,sistema-legado,2026-07-21,2026-07-22,11:30,Clínica geral,Hapvida,Recepção,29,sim,Não compareceu,0
+LEG-00678,sistema-legado,2026-07-12,2026-07-22,15:00,Clínica geral,Particular,Portal,25,sim,Realizada,180
+LEG-00679,sistema-legado,2026-07-01,2026-07-22,10:00,Cardiologia,Particular,Recepção,21,não,Cancelada,320
+LEG-00680,sistema-legado,2026-07-20,2026-07-22,14:30,Urologia,Particular,Recepção,76,não,Realizada,290
+LEG-00681,sistema-legado,2026-07-22,2026-07-23,13:00,Otorrinolaringologia,Unimed,Recepção,31,não,Realizada,0
+LEG-00682,sistema-legado,2026-07-21,2026-07-23,11:00,Pediatria,Bradesco Saúde,Telefone,3,sim,Realizada,0
+LEG-00683,sistema-legado,2026-07-16,2026-07-23,08:30,Clínica geral,Unimed,Telefone,49,não,Não compareceu,0
+LEG-00684,sistema-legado,2026-07-09,2026-07-23,16:00,Ginecologia,SulAmérica,Portal,87,sim,Realizada,0
+LEG-00685,sistema-legado,2026-07-22,2026-07-23,09:30,Urologia,Particular,Recepção,24,não,Realizada,290
+LEG-00686,sistema-legado,2026-06-23,2026-07-23,09:30,Neurologia,Amil,Recepção,37,não,Realizada,0
+LEG-00687,sistema-legado,2026-06-23,2026-07-23,09:00,Clínica geral,Porto Saúde,Telefone,84,não,Não compareceu,0
+LEG-00688,sistema-legado,2026-07-02,2026-07-23,09:30,Cardiologia,Amil,Portal,40,não,Cancelada,0
+LEG-00689,sistema-legado,2026-07-13,2026-07-23,09:00,Oftalmologia,Unimed,Portal,69,não,Realizada,0
+LEG-00690,sistema-legado,2026-07-13,2026-07-23,10:00,Ginecologia,SulAmérica,Recepção,26,sim,Realizada,0
+LEG-00691,sistema-legado,2026-07-22,2026-07-23,08:30,Psiquiatria,Particular,Telefone,66,sim,Realizada,380
+LEG-00692,sistema-legado,2026-07-21,2026-07-23,15:00,Cardiologia,Bradesco Saúde,Recepção,51,não,Realizada,0
+LEG-00693,sistema-legado,2026-07-02,2026-07-23,11:30,Endocrinologia,Unimed,Portal,65,não,Não compareceu,0
+LEG-00694,sistema-legado,2026-07-21,2026-07-23,14:00,Ortopedia,Unimed,Recepção,51,não,Realizada,0
+LEG-00695,sistema-legado,2026-07-09,2026-07-23,17:30,Ortopedia,Bradesco Saúde,Portal,48,sim,Realizada,0
+LEG-00696,sistema-legado,2026-07-18,2026-07-23,11:00,Pediatria,Particular,Portal,10,sim,Realizada,220
+LEG-00697,sistema-legado,2026-07-23,2026-07-23,08:00,Endocrinologia,Bradesco Saúde,Telefone,33,sim,Realizada,0
+LEG-00698,sistema-legado,2026-07-21,2026-07-23,17:30,Dermatologia,Bradesco Saúde,Portal,39,não,Não compareceu,0
+LEG-00699,sistema-legado,2026-07-17,2026-07-24,16:30,Cardiologia,Unimed,Portal,46,não,Realizada,0
+LEG-00700,sistema-legado,2026-07-21,2026-07-24,09:00,Ginecologia,Hapvida,Portal,65,não,Realizada,0
+LEG-00701,sistema-legado,2026-07-17,2026-07-24,11:30,Clínica geral,Unimed,Portal,29,sim,Realizada,0
+LEG-00702,sistema-legado,2026-07-17,2026-07-24,14:00,Clínica geral,Particular,Portal,18,sim,Realizada,180
+LEG-00703,sistema-legado,2026-07-14,2026-07-24,14:30,Psiquiatria,Amil,Recepção,63,sim,Realizada,0
+LEG-00704,sistema-legado,2026-07-23,2026-07-24,15:00,Otorrinolaringologia,SulAmérica,Recepção,28,não,Realizada,0
+LEG-00705,sistema-legado,2026-07-10,2026-07-24,10:00,Ginecologia,Particular,Portal,18,sim,Realizada,260
+LEG-00706,sistema-legado,2026-07-14,2026-07-24,16:00,Ginecologia,Amil,Recepção,45,sim,Realizada,0
+LEG-00707,sistema-legado,2026-07-22,2026-07-24,15:00,Clínica geral,Particular,Recepção,85,não,Realizada,180
+LEG-00708,sistema-legado,2026-07-24,2026-07-24,16:30,Oftalmologia,Particular,Telefone,69,sim,Realizada,250
+LEG-00709,sistema-legado,2026-07-22,2026-07-24,11:30,Cardiologia,Hapvida,Portal,86,sim,Realizada,0
+LEG-00710,sistema-legado,2026-07-03,2026-07-24,17:00,Clínica geral,Particular,Telefone,20,sim,Realizada,180
+LEG-00711,sistema-legado,2026-07-23,2026-07-24,10:30,Dermatologia,Bradesco Saúde,Recepção,71,sim,Realizada,0
+LEG-00712,sistema-legado,2026-07-03,2026-07-24,09:00,Otorrinolaringologia,Bradesco Saúde,Telefone,67,sim,Realizada,0
+LEG-00713,sistema-legado,2026-07-22,2026-07-24,15:30,Cardiologia,SulAmérica,Recepção,,sim,Realizada,0
+LEG-00714,sistema-legado,2026-07-03,2026-07-24,08:30,Neurologia,Unimed,Telefone,36,sim,Realizada,0
+LEG-00715,sistema-legado,2026-07-14,2026-07-24,14:30,Ortopedia,SulAmérica,Recepção,73,não,Realizada,0
+LEG-00716,sistema-legado,2026-07-23,2026-07-24,11:30,Pediatria,Amil,Recepção,0,não,Cancelada,0
+LEG-00717,sistema-legado,2026-07-14,2026-07-24,11:00,Clínica geral,Unimed,Portal,32,não,Não compareceu,0
+LEG-00718,sistema-legado,2026-07-26,2026-07-27,10:00,Pediatria,Particular,Portal,6,sim,Realizada,220
+LEG-00719,sistema-legado,2026-07-22,2026-07-27,09:30,Neurologia,Particular,Portal,34,não,Realizada,350
+LEG-00720,sistema-legado,2026-07-25,2026-07-27,09:30,Oftalmologia,Particular,Telefone,41,não,Realizada,250
+LEG-00721,sistema-legado,2026-07-27,2026-07-27,13:30,Psiquiatria,Unimed,Recepção,35,sim,Realizada,0
+LEG-00722,sistema-legado,2026-07-13,2026-07-27,11:30,Oftalmologia,SulAmérica,Portal,83,não,Cancelada,0
+LEG-00723,sistema-legado,2026-07-17,2026-07-27,16:30,Dermatologia,Amil,Telefone,50,não,Realizada,0
+LEG-00724,sistema-legado,2026-07-06,2026-07-27,10:30,Cardiologia,SulAmérica,Portal,57,não,Realizada,0
+LEG-00725,sistema-legado,2026-07-24,2026-07-27,09:00,Clínica geral,Amil,Portal,72,não,Cancelada,0
+LEG-00726,sistema-legado,2026-07-20,2026-07-27,13:30,Ginecologia,SulAmérica,Recepção,21,não,Realizada,0
+LEG-00727,sistema-legado,2026-07-26,2026-07-27,10:30,Ginecologia,Unimed,Telefone,26,não,Realizada,0
+LEG-00728,sistema-legado,2026-07-24,2026-07-27,17:30,Clínica geral,Particular,Recepção,46,não,Não compareceu,180
+LEG-00729,sistema-legado,2026-07-06,2026-07-27,15:30,Clínica geral,Bradesco Saúde,Portal,73,não,Realizada,0
+LEG-00730,sistema-legado,2026-07-25,2026-07-27,11:00,Ortopedia,Particular,Recepção,40,sim,Realizada,300
+LEG-00731,sistema-legado,2026-07-26,2026-07-27,09:00,Ginecologia,Unimed,Telefone,84,sim,Realizada,0
+LEG-00731,sistema-legado,2026-07-26,2026-07-27,09:00,Ginecologia,Unimed,Telefone,84,sim,Realizada,0
+LEG-00732,sistema-legado,2026-07-25,2026-07-27,14:30,Psiquiatria,Particular,Recepção,66,sim,Realizada,380
+LEG-00733,sistema-legado,2026-07-06,2026-07-27,15:00,Clínica geral,Porto Saúde,Recepção,52,sim,Realizada,0
+LEG-00734,sistema-legado,2026-07-22,2026-07-27,10:00,Ginecologia,Particular,Telefone,58,não,Cancelada,260
+LEG-00735,sistema-legado,2026-07-20,2026-07-27,08:30,Pediatria,Bradesco Saúde,Portal,4,sim,Realizada,0
+LEG-00736,sistema-legado,2026-07-23,2026-07-28,08:30,Dermatologia,Hapvida,Recepção,46,não,Realizada,0
+LEG-00737,sistema-legado,2026-07-18,2026-07-28,11:00,Ginecologia,Bradesco Saúde,Portal,84,sim,Realizada,0
+LEG-00738,sistema-legado,2026-06-28,2026-07-28,11:30,Clínica geral,Amil,Recepção,40,sim,Não compareceu,0
+LEG-00739,sistema-legado,2026-07-27,2026-07-28,09:00,Ginecologia,Particular,Portal,84,não,Não compareceu,260
+LEG-00740,sistema-legado,2026-07-26,2026-07-28,10:30,Clínica geral,Unimed,Recepção,24,não,Não compareceu,0
+LEG-00741,sistema-legado,2026-07-25,2026-07-28,13:30,Clínica geral,Particular,Recepção,65,sim,Realizada,180
+LEG-00742,sistema-legado,2026-06-28,2026-07-28,14:00,Clínica geral,Bradesco Saúde,Recepção,20,não,Realizada,0
+LEG-00743,sistema-legado,2026-07-26,2026-07-28,16:00,Cardiologia,Particular,Recepção,64,sim,Realizada,320
+LEG-00744,sistema-legado,2026-06-28,2026-07-28,16:30,Otorrinolaringologia,Amil,Recepção,40,não,Não compareceu,0
+LEG-00745,sistema-legado,2026-07-23,2026-07-28,10:00,Clínica geral,Amil,Portal,80,não,Não compareceu,0
+LEG-00746,sistema-legado,2026-07-23,2026-07-28,13:00,Neurologia,Unimed,Portal,67,sim,Realizada,0
+LEG-00747,sistema-legado,2026-07-07,2026-07-28,16:30,Pediatria,Particular,Portal,11,sim,Realizada,220
+LEG-00748,sistema-legado,2026-07-07,2026-07-28,11:00,Cardiologia,Porto Saúde,Portal,80,não,Cancelada,0
+LEG-00749,sistema-legado,2026-07-07,2026-07-28,16:30,Pediatria,Unimed,Recepção,2,não,Não compareceu,0
+LEG-00750,sistema-legado,2026-07-25,2026-07-28,17:00,Endocrinologia,Unimed,Telefone,76,sim,Realizada,0
+LEG-00751,sistema-legado,2026-07-25,2026-07-28,03:15,Neurologia,Unimed,Recepção,73,sim,Realizada,0
+LEG-00752,sistema-legado,2026-07-14,2026-07-28,15:00,Clínica geral,Particular,Portal,41,sim,Não compareceu,180
+LEG-00753,sistema-legado,2026-07-07,2026-07-28,13:30,Endocrinologia,SulAmérica,Portal,69,não,Realizada,0
+LEG-00754,sistema-legado,2026-07-14,2026-07-28,09:00,Dermatologia,Unimed,Portal,39,sim,Não compareceu,0
+LEG-00755,sistema-legado,2026-07-28,2026-07-28,09:30,Cardiologia,Hapvida,Telefone,53,sim,Realizada,0
+LEG-00756,sistema-legado,2026-07-24,2026-07-29,15:00,Cardiologia,Particular,Recepção,26,não,Realizada,320
+LEG-00757,sistema-legado,2026-07-08,2026-07-29,15:30,Oftalmologia,Hapvida,Portal,34,sim,Realizada,0
+LEG-00758,sistema-legado,2026-07-27,2026-07-29,08:30,Cardiologia,Amil,Portal,45,sim,Realizada,0
+LEG-00759,sistema-legado,2026-07-28,2026-07-29,17:00,Endocrinologia,Particular,Portal,81,não,Cancelada,300
+LEG-00760,sistema-legado,2026-07-15,2026-07-29,14:00,Cardiologia,Porto Saúde,Recepção,80,sim,Realizada,0
+LEG-00761,sistema-legado,2026-07-29,2026-07-29,14:30,Pediatria,Particular,Telefone,14,sim,Realizada,220
+LEG-00762,sistema-legado,2026-07-26,2026-07-29,15:00,Pediatria,Unimed,Recepção,16,não,Realizada,0
+LEG-00763,sistema-legado,2026-07-08,2026-07-29,16:30,Cardiologia,Particular,Portal,78,não,Não compareceu,320
+LEG-00764,sistema-legado,2026-07-15,2026-07-29,10:30,Pediatria,SulAmérica,Telefone,11,não,Realizada,0
+LEG-00765,sistema-legado,2026-07-26,2026-07-29,10:30,Ginecologia,Unimed,Portal,29,sim,Realizada,0
+LEG-00766,sistema-legado,2026-07-28,2026-07-29,15:00,Clínica geral,Hapvida,Recepção,,sim,Realizada,0
+LEG-00767,sistema-legado,2026-07-15,2026-07-29,14:00,Ginecologia,Particular,Recepção,29,sim,Realizada,260
+LEG-00768,sistema-legado,2026-07-29,2026-07-29,15:00,Otorrinolaringologia,Bradesco Saúde,Telefone,62,sim,Realizada,0
+LEG-00769,sistema-legado,2026-07-27,2026-07-29,09:00,Pediatria,Particular,Portal,0,não,Realizada,220
+LEG-00770,sistema-legado,2026-06-29,2026-07-29,08:30,Dermatologia,Particular,Portal,31,sim,Realizada,280
+LEG-00771,sistema-legado,2026-07-19,2026-07-29,16:30,Clínica geral,Particular,Telefone,54,não,Cancelada,180
+LEG-00772,sistema-legado,2026-07-29,2026-07-29,16:30,Dermatologia,Particular,Recepção,81,não,Realizada,280
+LEG-00773,sistema-legado,2026-07-22,2026-07-29,11:00,Psiquiatria,Particular,Recepção,68,sim,Realizada,380
+LEG-00774,sistema-legado,2026-07-27,2026-07-29,11:30,Ortopedia,Porto Saúde,Recepção,58,sim,Realizada,0
+LEG-00775,sistema-legado,2026-07-15,2026-07-29,10:00,Clínica geral,Particular,Portal,18,sim,Realizada,180
+LEG-00776,sistema-legado,2026-07-27,2026-07-30,16:00,Dermatologia,Bradesco Saúde,Portal,49,sim,Não compareceu,0
+LEG-00777,sistema-legado,2026-07-23,2026-07-30,10:30,Oftalmologia,Particular,Telefone,71,não,Realizada,250
+LEG-00778,sistema-legado,2026-07-27,2026-07-30,09:30,Endocrinologia,Bradesco Saúde,Portal,54,não,Realizada,0
+LEG-00779,sistema-legado,2026-07-20,2026-07-30,10:30,Psiquiatria,Particular,Recepção,84,sim,Realizada,380
+LEG-00780,sistema-legado,2026-07-30,2026-07-30,13:00,Oftalmologia,Porto Saúde,Recepção,66,não,Realizada,0
+LEG-00781,sistema-legado,2026-07-09,2026-07-30,08:00,Dermatologia,Unimed,Portal,40,sim,Realizada,0
+LEG-00782,sistema-legado,2026-07-29,2026-07-30,10:00,Otorrinolaringologia,Porto Saúde,Recepção,81,não,Realizada,0
+LEG-00783,sistema-legado,2026-07-20,2026-07-30,10:00,Psiquiatria,Hapvida,Recepção,58,não,Não compareceu,0
+LEG-00784,sistema-legado,2026-07-20,2026-07-30,17:30,Otorrinolaringologia,Bradesco Saúde,Recepção,20,sim,Realizada,0
+LEG-00785,sistema-legado,2026-06-30,2026-07-30,13:30,Oftalmologia,Hapvida,Recepção,49,sim,Não compareceu,0
+LEG-00786,sistema-legado,2026-07-23,2026-07-30,11:00,Oftalmologia,Particular,Portal,58,sim,Realizada,250
+LEG-00787,sistema-legado,2026-07-28,2026-07-30,09:30,Urologia,Amil,Telefone,76,não,Realizada,0
+LEG-00788,sistema-legado,2026-07-20,2026-07-30,09:00,Clínica geral,SulAmérica,Portal,76,sim,Realizada,0
+LEG-00789,sistema-legado,2026-07-27,2026-07-30,13:30,Pediatria,Unimed,Recepção,,sim,Realizada,0
+LEG-00790,sistema-legado,2026-07-16,2026-07-30,09:00,Clínica geral,Hapvida,Portal,39,não,Realizada,0
+LEG-00791,sistema-legado,2026-07-27,2026-07-30,08:00,Pediatria,Particular,Portal,16,sim,Realizada,220
+LEG-00792,sistema-legado,2026-07-27,2026-07-30,16:00,Ginecologia,SulAmérica,Recepção,19,sim,Realizada,0
+LEG-00793,sistema-legado,2026-07-28,2026-07-30,08:00,Ginecologia,SulAmérica,Portal,74,sim,Realizada,0
+LEG-00794,sistema-legado,2026-07-30,2026-07-30,11:30,Neurologia,Particular,Recepção,,sim,Realizada,350
+LEG-00795,sistema-legado,2026-07-23,2026-07-30,11:00,Psiquiatria,Porto Saúde,Portal,58,sim,Realizada,0
+LEG-00796,sistema-legado,2026-07-16,2026-07-30,09:30,Pediatria,Particular,Telefone,12,não,Realizada,220
+LEG-00797,sistema-legado,2026-07-26,2026-07-31,15:30,Psiquiatria,Amil,Recepção,56,não,Cancelada,0
+LEG-00798,sistema-legado,2026-07-29,2026-07-31,17:00,Ortopedia,Hapvida,Recepção,32,sim,Realizada,0
+LEG-00799,sistema-legado,2026-07-21,2026-07-31,10:00,Urologia,Particular,Portal,77,não,Realizada,290
+LEG-00800,sistema-legado,2026-07-26,2026-07-31,11:00,Ortopedia,Unimed,Portal,82,sim,Realizada,0
+LEG-00801,sistema-legado,2026-07-17,2026-07-31,08:00,Neurologia,Unimed,Portal,38,sim,Realizada,0
+LEG-00802,sistema-legado,2026-07-01,2026-07-31,11:00,Pediatria,Amil,Portal,11,sim,Realizada,0
+LEG-00803,sistema-legado,2026-07-10,2026-07-31,16:00,Pediatria,Particular,Telefone,5,não,Cancelada,220
+LEG-00804,sistema-legado,2026-07-29,2026-07-31,08:30,Clínica geral,Bradesco Saúde,Portal,35,sim,Realizada,0
+LEG-00805,sistema-legado,2026-07-10,2026-07-31,10:00,Cardiologia,Particular,Portal,34,não,Cancelada,320
+LEG-00806,sistema-legado,2026-07-01,2026-07-31,16:00,Clínica geral,Particular,Portal,20,não,Realizada,180
+LEG-00807,sistema-legado,2026-07-24,2026-07-31,14:00,Endocrinologia,Unimed,Telefone,65,sim,Realizada,0
+LEG-00808,sistema-legado,2026-07-28,2026-07-31,17:30,Dermatologia,Porto Saúde,Recepção,37,sim,Não compareceu,0
+LEG-00809,sistema-legado,2026-07-29,2026-07-31,16:00,Ortopedia,Amil,Portal,44,não,Realizada,0
+LEG-00810,sistema-legado,2026-07-21,2026-07-31,16:30,Clínica geral,Particular,Telefone,46,sim,Realizada,180
+LEG-00811,sistema-legado,2026-07-21,2026-07-31,09:00,Oftalmologia,Bradesco Saúde,Portal,37,sim,Realizada,0
+LEG-00812,sistema-legado,2026-07-31,2026-07-31,13:30,Endocrinologia,Particular,Recepção,86,sim,Realizada,300
+LEG-00813,sistema-legado,2026-07-24,2026-08-03,11:00,Ortopedia,Amil,Portal,31,não,Realizada,0
+LEG-00814,sistema-legado,2026-08-02,2026-08-03,16:30,Clínica geral,Particular,Recepção,50,sim,Realizada,180
+LEG-00815,sistema-legado,2026-07-13,2026-08-03,10:00,Urologia,SulAmérica,Portal,86,sim,Realizada,0
+LEG-00816,sistema-legado,2026-07-24,2026-08-03,14:00,Cardiologia,Unimed,Recepção,86,sim,Realizada,0
+LEG-00817,sistema-legado,2026-08-01,2026-08-03,15:30,Cardiologia,Unimed,Recepção,38,não,Realizada,0
+LEG-00818,sistema-legado,2026-07-29,2026-08-03,10:30,Cardiologia,Unimed,Portal,63,sim,Realizada,0
+LEG-00819,sistema-legado,2026-07-20,2026-08-03,13:30,Pediatria,Hapvida,Recepção,6,sim,Realizada,0
+LEG-00820,sistema-legado,2026-08-02,2026-08-03,09:00,Clínica geral,Amil,Telefone,46,sim,Realizada,0
+LEG-00821,sistema-legado,2026-07-13,2026-08-03,09:00,Oftalmologia,Unimed,Recepção,33,não,Não compareceu,0
+LEG-00822,sistema-legado,2026-08-02,2026-08-03,13:00,Ginecologia,Unimed,Telefone,63,não,Realizada,0
+LEG-00823,sistema-legado,2026-07-27,2026-08-03,10:30,Clínica geral,Bradesco Saúde,telefone,80,não,Cancelada,0
+LEG-00824,sistema-legado,2026-08-03,2026-08-03,08:30,Cardiologia,SulAmérica,Portal,65,sim,Realizada,0
+LEG-00825,sistema-legado,2026-08-01,2026-08-03,13:30,Otorrinolaringologia,Unimed,Portal,68,sim,Realizada,0
+LEG-00826,sistema-legado,2026-07-24,2026-08-03,15:30,Neurologia,Particular,Recepção,82,sim,Realizada,350
+LEG-00827,sistema-legado,2026-07-04,2026-08-03,13:00,Psiquiatria,Bradesco Saúde,Recepção,65,não,Não compareceu,0
+LEG-00828,sistema-legado,2026-07-24,2026-08-03,17:30,Pediatria,Unimed,Portal,16,sim,Realizada,0
+LEG-00829,sistema-legado,2026-07-13,2026-08-03,13:30,Pediatria,Particular,Portal,5,não,Cancelada,220
+LEG-00830,sistema-legado,2026-07-04,2026-08-03,17:00,Pediatria,Porto Saúde,Portal,1,não,Não compareceu,0
+LEG-00831,sistema-legado,2026-07-14,2026-08-04,15:30,Ginecologia,Particular,Portal,39,sim,Realizada,260
+LEG-00832,sistema-legado,2026-07-14,2026-08-04,13:30,Ginecologia,Bradesco Saúde,Telefone,84,não,Realizada,0
+LEG-00833,sistema-legado,2026-08-01,2026-08-04,11:00,Ortopedia,Amil,Telefone,24,sim,Realizada,0
+LEG-00834,sistema-legado,2026-07-25,2026-08-04,15:00,Cardiologia,Amil,Recepção,66,sim,Realizada,0
+LEG-00835,sistema-legado,2026-08-03,2026-08-04,17:00,Cardiologia,Particular,Recepção,34,sim,Realizada,320
+LEG-00836,sistema-legado,2026-07-28,2026-08-04,15:30,Urologia,Particular,Recepção,52,não,Cancelada,290
+LEG-00837,sistema-legado,2026-08-03,2026-08-04,15:00,Psiquiatria,Amil,Recepção,28,sim,Realizada,0
+LEG-00838,sistema-legado,2026-07-28,2026-08-04,11:30,Ortopedia,Amil,Portal,68,não,Cancelada,0
+LEG-00839,sistema-legado,2026-07-28,2026-08-04,08:30,Neurologia,Particular,Portal,77,sim,Não compareceu,350
+LEG-00840,sistema-legado,2026-07-28,2026-08-04,10:00,Pediatria,Particular,Portal,13,sim,Realizada,220
+LEG-00841,sistema-legado,2026-07-14,2026-08-04,13:00,Endocrinologia,Unimed,Recepção,72,não,Realizada,0
+LEG-00842,sistema-legado,2026-07-28,2026-08-04,14:00,Dermatologia,Particular,Portal,53,sim,Realizada,280
+LEG-00843,sistema-legado,2026-08-02,2026-08-04,10:00,Ortopedia,Particular,Recepção,81,sim,Realizada,300
+LEG-00844,sistema-legado,2026-07-14,2026-08-04,08:00,Endocrinologia,SulAmérica,Portal,72,sim,Realizada,0
+LEG-00845,sistema-legado,2026-07-05,2026-08-04,13:30,Pediatria,Unimed,Telefone,11,não,Realizada,0
+LEG-00846,sistema-legado,2026-07-25,2026-08-04,13:00,Endocrinologia,Particular,Portal,38,sim,Realizada,300
+LEG-00847,sistema-legado,2026-08-01,2026-08-04,17:30,Clínica geral,SulAmérica,Portal,25,sim,Realizada,0
+LEG-00848,sistema-legado,2026-08-03,2026-08-04,17:00,Oftalmologia,Bradesco Saúde,Recepção,31,sim,Realizada,0
+LEG-00849,sistema-legado,2026-07-25,2026-08-04,16:00,Clínica geral,Bradesco Saúde,Portal,50,não,falta,0
+LEG-00850,sistema-legado,2026-07-26,2026-08-05,09:30,Cardiologia,SulAmérica,Portal,84,sim,Realizada,0
+LEG-00851,sistema-legado,2026-07-29,2026-08-05,10:00,Neurologia,SulAmérica,Recepção,35,não,Realizada,0
+LEG-00852,sistema-legado,2026-07-22,2026-08-05,13:00,Clínica geral,SulAmérica,Recepção,24,não,Não compareceu,0
+LEG-00853,sistema-legado,2026-07-22,2026-08-05,11:00,Cardiologia,Bradesco Saúde,Recepção,71,não,Cancelada,0
+LEG-00854,sistema-legado,2026-08-03,2026-08-05,10:00,Urologia,Particular,Portal,83,não,Realizada,290
+LEG-00855,sistema-legado,2026-07-31,2026-08-05,08:00,Cardiologia,Amil,Telefone,59,não,Realizada,0
+LEG-00856,sistema-legado,2026-08-02,2026-08-05,09:30,Psiquiatria,Porto Saúde,Portal,61,sim,Realizada,0
+LEG-00857,sistema-legado,2026-07-15,2026-08-05,17:30,Endocrinologia,Amil,Recepção,32,não,Cancelada,0
+LEG-00858,sistema-legado,2026-08-03,2026-08-05,14:00,Cardiologia,Porto Saúde,Recepção,51,não,Realizada,0
+LEG-00859,sistema-legado,2026-08-05,2026-08-05,15:30,Pediatria,Hapvida,Recepção,12,sim,Realizada,0
+LEG-00860,sistema-legado,2026-08-04,2026-08-05,10:00,Pediatria,Particular,Portal,5,sim,Realizada,220
+LEG-00861,sistema-legado,2026-07-31,2026-08-05,08:00,Otorrinolaringologia,SulAmérica,Telefone,56,sim,Realizada,0
+LEG-00862,sistema-legado,2026-08-04,2026-08-05,10:30,Endocrinologia,Particular,Telefone,62,sim,Realizada,300
+LEG-00863,sistema-legado,2026-07-06,2026-08-05,16:30,Psiquiatria,Unimed,Telefone,75,não,Não compareceu,0
+LEG-00864,sistema-legado,2026-08-02,2026-08-05,11:30,Psiquiatria,Unimed,Portal,53,sim,Realizada,0
+LEG-00865,sistema-legado,2026-07-29,2026-08-05,15:30,Dermatologia,Amil,Recepção,46,não,Não compareceu,0
+LEG-00866,sistema-legado,2026-07-15,2026-08-05,15:00,Ortopedia,Unimed,Portal,45,não,Não compareceu,0
+LEG-00867,sistema-legado,2026-08-04,2026-08-05,16:30,Pediatria,SulAmérica,Recepção,,não,Realizada,0
+LEG-00868,sistema-legado,2026-08-03,2026-08-05,10:00,Cardiologia,Bradesco Saúde,Recepção,24,sim,Realizada,0
+LEG-00869,sistema-legado,2026-08-03,2026-08-05,13:30,Ortopedia,Bradesco Saúde,Portal,29,sim,Realizada,0
+LEG-00870,sistema-legado,2026-08-01,2026-08-06,10:30,Dermatologia,Bradesco Saúde,Recepção,53,sim,Realizada,0
+LEG-00871,sistema-legado,2026-08-03,2026-08-06,16:00,Clínica geral,Bradesco Saúde,Recepção,79,sim,Não compareceu,0
+LEG-00872,sistema-legado,2026-08-01,2026-08-06,16:00,Clínica geral,Bradesco Saúde,Recepção,61,sim,Realizada,0
+LEG-00873,sistema-legado,2026-08-04,2026-08-06,14:00,Cardiologia,Particular,Portal,55,sim,Realizada,320
+LEG-00874,sistema-legado,2026-08-06,2026-08-06,16:30,Dermatologia,Particular,Portal,34,não,Não compareceu,280
+LEG-00875,sistema-legado,2026-07-23,2026-08-06,11:00,Ginecologia,Unimed,Telefone,40,não,Cancelada,0
+LEG-00876,sistema-legado,2026-07-16,2026-08-06,15:00,Pediatria,Amil,Recepção,10,não,Cancelada,0
+LEG-00877,sistema-legado,2026-07-16,2026-08-06,08:00,Oftalmologia,Porto Saúde,Recepção,79,não,Realizada,0
+LEG-00878,sistema-legado,2026-08-03,2026-08-06,13:30,Pediatria,Particular,Recepção,9,sim,Realizada,220
+LEG-00879,sistema-legado,2026-08-06,2026-08-06,15:00,Ginecologia,Hapvida,Portal,84,sim,Realizada,0
+LEG-00880,sistema-legado,2026-07-16,2026-08-06,08:00,Clínica geral,Bradesco Saúde,Portal,24,não,Cancelada,0
+LEG-00881,sistema-legado,2026-07-27,2026-08-06,17:30,Endocrinologia,Unimed,Portal,51,não,Cancelada,0
+LEG-00882,sistema-legado,2026-08-01,2026-08-06,08:30,Pediatria,Unimed,Recepção,1,não,Cancelada,0
+LEG-00883,sistema-legado,2026-07-23,2026-08-06,13:30,Ortopedia,Unimed,Telefone,24,sim,Realizada,0
+LEG-00884,sistema-legado,2026-07-07,2026-08-06,16:00,Ginecologia,SulAmérica,Portal,50,sim,Realizada,0
+LEG-00885,sistema-legado,2026-08-05,2026-08-06,13:30,Pediatria,Amil,Portal,7,sim,Realizada,0
+LEG-00886,sistema-legado,2026-08-03,2026-08-06,09:00,Dermatologia,Particular,Portal,86,não,Realizada,280
+LEG-00887,sistema-legado,2026-08-05,2026-08-06,11:00,Ortopedia,Particular,Portal,44,sim,Realizada,300
+LEG-00888,sistema-legado,2026-08-01,2026-08-06,08:00,Clínica geral,Unimed,Telefone,46,não,Realizada,0
+LEG-00889,sistema-legado,2026-08-03,2026-08-06,15:30,Ortopedia,SulAmérica,Portal,68,não,Realizada,0
+LEG-00890,sistema-legado,2026-08-03,2026-08-06,17:30,Ginecologia,Amil,Telefone,58,sim,Realizada,0
+LEG-00891,sistema-legado,2026-08-05,2026-08-07,14:00,Endocrinologia,Particular,Recepção,78,sim,Realizada,300
+LEG-00892,sistema-legado,2026-08-07,2026-08-07,09:00,Dermatologia,Bradesco Saúde,Recepção,60,sim,Realizada,0
+LEG-00893,sistema-legado,2026-08-04,2026-08-07,14:30,Pediatria,Unimed,Portal,1,não,Cancelada,0
+LEG-00894,sistema-legado,2026-08-04,2026-08-07,17:30,Pediatria,Hapvida,Portal,,sim,Realizada,0
+LEG-00895,sistema-legado,2026-08-12,2026-08-07,14:00,Pediatria,Unimed,Recepção,1,sim,Realizada,0
+LEG-00896,sistema-legado,2026-08-05,2026-08-07,13:00,Dermatologia,Amil,Recepção,20,sim,Realizada,0
+LEG-00897,sistema-legado,2026-07-17,2026-08-07,09:30,Dermatologia,SulAmérica,Telefone,50,sim,Não compareceu,0
+LEG-00898,sistema-legado,2026-08-04,2026-08-07,16:00,Clínica geral,SulAmérica,Recepção,60,não,Realizada,0
+LEG-00899,sistema-legado,2026-07-17,2026-08-07,09:00,Pediatria,Particular,Telefone,8,não,Realizada,220
+LEG-00900,sistema-legado,2026-08-05,2026-08-07,13:30,Clínica geral,SulAmérica,Portal,48,não,Realizada,0
+LEG-00901,sistema-legado,2026-07-08,2026-08-07,08:00,Ginecologia,Particular,Portal,20,sim,Realizada,260
+LEG-00902,sistema-legado,2026-08-02,2026-08-07,11:30,Pediatria,Unimed,Recepção,14,sim,Não compareceu,0
+LEG-00903,sistema-legado,2026-08-07,2026-08-07,13:30,Endocrinologia,SulAmérica,recepção,49,não,Realizada,0
+LEG-00904,sistema-legado,2026-08-07,2026-08-07,17:00,Psiquiatria,Amil,Portal,48,não,Não compareceu,0
+LEG-00905,sistema-legado,2026-08-06,2026-08-07,17:00,Ginecologia,Bradesco Saúde,Portal,86,sim,Realizada,0
+LEG-00906,sistema-legado,2026-08-05,2026-08-07,17:30,Clínica geral,Particular,Portal,86,sim,Realizada,180
+LEG-00907,sistema-legado,2026-08-04,2026-08-07,17:00,Endocrinologia,SulAmérica,Recepção,66,sim,Realizada,0
+LEG-00908,sistema-legado,2026-08-02,2026-08-07,08:00,Clínica geral,SulAmérica,Portal,65,sim,Realizada,0
+LEG-00909,sistema-legado,2026-08-07,2026-08-07,16:00,Ortopedia,Hapvida,Recepção,33,sim,Realizada,0
+LEG-00910,sistema-legado,2026-11-20,2027-01-15,17:30,Clínica geral,Particular,Recepção,53,não,Realizada,180
+LEG-00911,sistema-legado,2026-07-28,2026-08-07,16:00,Pediatria,Particular,Recepção,12,sim,Realizada,220
+LEG-00912,sistema-legado,2026-07-28,2026-08-07,14:30,Endocrinologia,Unimed,Portal,36,sim,Realizada,0
+LEG-00913,sistema-legado,2026-07-31,2026-08-07,13:30,Dermatologia,Particular,Portal,31,sim,Realizada,280
+LEG-00914,sistema-legado,2026-07-31,2026-08-10,15:00,Otorrinolaringologia,Particular,Recepção,79,não,Realizada,270
+LEG-00915,sistema-legado,2026-07-31,2026-08-10,08:00,Ginecologia,Amil,Portal,36,não,Realizada,0
+LEG-00916,sistema-legado,2026-08-05,2026-08-10,11:00,Endocrinologia,Amil,Portal,86,não,Realizada,0
+LEG-00917,sistema-legado,2026-08-10,2026-08-10,11:30,Endocrinologia,Particular,Portal,71,não,Realizada,300
+LEG-00918,sistema-legado,2026-08-07,2026-08-10,09:30,Endocrinologia,SulAmérica,Recepção,32,não,Realizada,0
+LEG-00919,sistema-legado,2026-08-07,2026-08-10,13:30,Ortopedia,Unimed,Telefone,64,não,Cancelada,0
+LEG-00919,sistema-legado,2026-08-07,2026-08-10,13:30,Ortopedia,Unimed,Telefone,64,não,Cancelada,0
+LEG-00920,sistema-legado,2026-08-10,2026-08-10,08:00,Dermatologia,Porto Saúde,Portal,71,sim,Realizada,0
+LEG-00921,sistema-legado,2026-08-10,2026-08-10,13:30,Pediatria,Particular,Portal,7,sim,Realizada,220
+LEG-00922,sistema-legado,2026-08-08,2026-08-10,14:30,Endocrinologia,Particular,Recepção,83,sim,Realizada,300
+LEG-00923,sistema-legado,2026-08-09,2026-08-10,09:30,Pediatria,Unimed,Portal,3,sim,Realizada,0
+LEG-00923,sistema-legado,2026-08-09,2026-08-10,09:30,Pediatria,Unimed,Portal,3,sim,Realizada,0
+LEG-00924,sistema-legado,2026-08-07,2026-08-10,17:30,Endocrinologia,Particular,Telefone,54,sim,Não compareceu,300
+LEG-00925,sistema-legado,2026-07-20,2026-08-10,15:00,Clínica geral,SulAmérica,Recepção,39,não,Não compareceu,0
+LEG-00926,sistema-legado,2026-07-11,2026-08-10,13:30,Otorrinolaringologia,SulAmérica,Recepção,25,sim,Realizada,0
+LEG-00927,sistema-legado,2026-08-08,2026-08-10,09:30,Otorrinolaringologia,SulAmérica,Portal,74,não,Realizada,0
+LEG-00928,sistema-legado,2026-08-03,2026-08-10,16:00,Clínica geral,SulAmérica,Telefone,78,sim,Realizada,0
+LEG-00929,sistema-legado,2026-08-03,2026-08-10,13:00,Cardiologia,Particular,Recepção,46,não,Realizada,320
+LEG-00930,sistema-legado,2026-08-03,2026-08-10,16:30,Cardiologia,Hapvida,Recepção,57,sim,Não compareceu,0
+LEG-00931,sistema-legado,2026-08-07,2026-08-10,15:30,Odontologia,Porto Saúde,Recepção,42,não,Realizada,0
+LEG-00932,sistema-legado,2026-08-04,2026-08-11,11:30,Psiquiatria,SulAmérica,Telefone,29,sim,Não compareceu,0
+LEG-00933,sistema-legado,2026-07-12,2026-08-11,13:00,Dermatologia,Unimed,Recepção,63,não,Cancelada,0
+LEG-00934,sistema-legado,2026-08-04,2026-08-11,16:00,Psiquiatria,Particular,Recepção,55,sim,Realizada,380
+LEG-00935,sistema-legado,2026-08-09,2026-08-11,15:30,Clínica geral,Particular,Recepção,86,sim,Realizada,180
+LEG-00936,sistema-legado,2026-07-21,2026-08-11,13:30,Clínica geral,SulAmérica,Recepção,70,não,Cancelada,0
+LEG-00937,sistema-legado,2026-07-12,2026-08-11,08:30,Clínica geral,Particular,Portal,75,sim,Realizada,180
+LEG-00938,sistema-legado,2026-08-06,2026-08-11,16:30,Endocrinologia,Particular,Recepção,37,não,Realizada,300
+LEG-00939,sistema-legado,2026-08-06,2026-08-11,13:00,Clínica geral,Hapvida,Recepção,79,não,Cancelada,0
+LEG-00940,sistema-legado,2026-08-09,2026-08-11,14:00,Clínica geral,Bradesco Saúde,Portal,43,sim,Realizada,0
+LEG-00941,sistema-legado,2026-08-04,2026-08-11,17:30,Otorrinolaringologia,Amil,Recepção,68,sim,Não compareceu,0
+LEG-00942,sistema-legado,2026-08-01,2026-08-11,11:30,Neurologia,Amil,Recepção,23,não,Realizada,0
+LEG-00943,sistema-legado,2026-08-01,2026-08-11,08:00,Psiquiatria,Particular,Recepção,78,sim,Realizada,380
+LEG-00944,sistema-legado,2026-07-12,2026-08-11,09:00,Cardiologia,Particular,Telefone,45,sim,Realizada,320
+LEG-00945,sistema-legado,2026-07-12,2026-08-11,17:30,Urologia,SulAmérica,Portal,58,não,Realizada,0
+LEG-00946,sistema-legado,2026-07-12,2026-08-11,15:00,Clínica geral,Unimed,Telefone,85,não,Realizada,0
+LEG-00947,sistema-legado,2026-08-06,2026-08-11,13:00,Ginecologia,Hapvida,Portal,29,sim,Realizada,0
+LEG-00948,sistema-legado,2026-07-28,2026-08-11,10:30,Pediatria,Unimed,Portal,1,sim,Realizada,0
+LEG-00949,sistema-legado,2026-08-11,2026-08-11,08:30,Otorrinolaringologia,Amil,Recepção,56,sim,Realizada,0
+LEG-00950,sistema-legado,2026-08-04,2026-08-11,16:30,Oftalmologia,Unimed,Telefone,40,sim,Realizada,0
+LEG-00951,sistema-legado,2026-08-08,2026-08-11,09:00,Clínica geral,Unimed,Telefone,58,sim,Realizada,0
+LEG-00952,sistema-legado,2026-08-11,2026-08-11,17:00,Clínica geral,Unimed,Recepção,61,sim,Realizada,0
+LEG-00953,sistema-legado,2026-08-01,2026-08-11,11:00,Oftalmologia,Amil,Telefone,78,sim,Realizada,0
+LEG-00954,sistema-legado,2026-08-09,2026-08-11,16:30,Dermatologia,Particular,Portal,54,não,Não compareceu,280
+LEG-00955,sistema-legado,2026-08-09,2026-08-12,14:30,Clínica geral,Bradesco Saúde,Recepção,53,não,Realizada,0
+LEG-00956,sistema-legado,2026-08-02,2026-08-12,13:00,Clínica geral,Unimed,Portal,52,não,realizada,0
+LEG-00957,sistema-legado,2026-07-22,2026-08-12,15:00,Dermatologia,Amil,Telefone,64,sim,Realizada,0
+LEG-00958,sistema-legado,2026-08-11,2026-08-12,16:30,Urologia,Amil,Portal,49,não,Realizada,0
+LEG-00959,sistema-legado,2026-08-11,2026-08-12,09:30,Clínica geral,Amil,Recepção,77,sim,Realizada,0
+LEG-00960,sistema-legado,2026-08-11,2026-08-12,09:30,Otorrinolaringologia,Bradesco Saúde,Recepção,32,sim,Realizada,0
+LEG-00961,sistema-legado,2026-08-07,2026-08-12,08:00,Ortopedia,Particular,Portal,39,não,Realizada,300
+LEG-00962,sistema-legado,2026-07-22,2026-08-12,08:00,Clínica geral,Particular,Portal,50,sim,Não compareceu,180
+LEG-00963,sistema-legado,2026-08-10,2026-02-30,11:30,Clínica geral,Particular,Recepção,37,não,Realizada,180
+LEG-00964,sistema-legado,2026-08-12,2026-08-12,17:00,Otorrinolaringologia,Particular,Telefone,56,não,Realizada,270
+LEG-00965,sistema-legado,2026-08-02,2026-08-12,10:30,Clínica geral,Unimed,Portal,45,sim,Realizada,0
+LEG-00966,sistema-legado,2026-08-09,2026-08-12,16:30,Oftalmologia,Bradesco Saúde,Telefone,39,sim,Realizada,0
+LEG-00967,sistema-legado,2026-08-05,2026-08-12,08:30,Ortopedia,Unimed,Telefone,36,sim,Realizada,0
+LEG-00968,sistema-legado,2026-08-11,2026-08-12,09:30,Ginecologia,SulAmérica,Portal,62,sim,Realizada,0
+LEG-00969,sistema-legado,2026-08-05,2026-08-12,13:00,Urologia,SulAmérica,Recepção,19,não,Realizada,0
+LEG-00970,sistema-legado,2026-08-09,2026-08-12,08:30,Dermatologia,Unimed,Portal,43,sim,Realizada,0
+LEG-00971,sistema-legado,2026-08-12,2026-08-12,16:00,Pediatria,Amil,Telefone,7,sim,Realizada,0
+LEG-00972,sistema-legado,2026-08-10,2026-08-12,10:00,Otorrinolaringologia,Unimed,Portal,27,não,Cancelada,0
+LEG-00973,sistema-legado,2026-08-10,2026-08-12,14:30,Clínica geral,Bradesco Saúde,Telefone,24,não,Cancelada,0
+LEG-00974,sistema-legado,2026-08-12,2026-08-13,09:30,Oftalmologia,Particular,Portal,24,não,Não compareceu,250
+LEG-00975,sistema-legado,2026-07-23,2026-08-13,09:00,Pediatria,Unimed,Telefone,14,não,Realizada,0
+LEG-00976,sistema-legado,2026-08-06,2026-08-13,14:00,Clínica geral,Unimed,Recepção,30,não,cancelada,0
+LEG-00977,sistema-legado,2026-08-13,2026-08-13,13:30,Clínica geral,Particular,Portal,19,sim,Realizada,180
+LEG-00978,sistema-legado,2026-08-08,2026-08-13,13:00,Urologia,Hapvida,Telefone,42,sim,Realizada,0
+LEG-00979,sistema-legado,2026-08-03,2026-08-13,15:00,Dermatologia,Bradesco Saúde,Portal,78,não,Realizada,0
+LEG-00980,sistema-legado,2026-08-08,2026-08-13,11:00,Clínica geral,Particular,Telefone,66,sim,Realizada,180
+LEG-00981,sistema-legado,2026-07-23,2026-08-13,11:30,Cardiologia,Particular,Portal,21,sim,Realizada,320
+LEG-00982,sistema-legado,2026-08-10,2026-08-13,16:30,Neurologia,SulAmérica,Portal,,não,Realizada,0
+LEG-00983,sistema-legado,2026-08-11,2026-08-13,17:00,Urologia,Particular,Recepção,79,não,Não compareceu,290
+LEG-00984,sistema-legado,2026-08-03,2026-08-13,11:30,Neurologia,Particular,Telefone,35,sim,Realizada,350
+LEG-00985,sistema-legado,2026-08-03,2026-08-13,09:00,Cardiologia,Bradesco Saúde,Portal,41,não,Realizada,0
+LEG-00986,sistema-legado,2026-08-08,2026-08-13,10:00,Clínica geral,Hapvida,Portal,48,sim,Realizada,0
+LEG-00987,sistema-legado,2026-07-30,2026-08-13,08:30,Endocrinologia,Particular,Portal,85,sim,Realizada,300
+LEG-00988,sistema-legado,2026-07-30,2026-08-13,08:00,Cardiologia,Bradesco Saúde,Portal,51,sim,Realizada,0
+LEG-00989,sistema-legado,2026-08-10,2026-08-13,13:30,Oftalmologia,SulAmérica,Portal,65,não,Realizada,0
+LEG-00990,sistema-legado,2026-07-23,2026-08-13,09:30,Clínica geral,Particular,Telefone,69,não,Realizada,180
+LEG-00991,sistema-legado,2026-07-14,2026-08-13,09:30,Ortopedia,Particular,Recepção,65,sim,Realizada,300
+LEG-00992,sistema-legado,2026-08-13,2026-08-14,16:30,Cardiologia,Bradesco Saúde,Portal,32,não,Cancelada,0
+LEG-00993,sistema-legado,2026-08-09,2026-08-14,15:00,Oftalmologia,Particular,telefone,18,não,Não compareceu,250
+LEG-00994,sistema-legado,2026-07-15,2026-08-14,08:00,Clínica geral,SulAmérica,Portal,82,sim,Realizada,0
+LEG-00995,sistema-legado,2026-07-24,2026-08-14,16:00,Otorrinolaringologia,Particular,Portal,68,sim,Realizada,270
+LEG-00996,sistema-legado,2026-08-14,2026-08-14,10:30,Otorrinolaringologia,Amil,Portal,47,não,Cancelada,0
+LEG-00997,sistema-legado,2026-08-12,2026-08-14,09:30,Pediatria,Unimed,Portal,4,não,Cancelada,0
+LEG-00998,sistema-legado,2026-08-07,2026-08-14,09:00,Pediatria,Bradesco Saúde,Recepção,6,não,Realizada,0
+LEG-00999,sistema-legado,2026-07-31,2026-08-14,13:00,Ortopedia,Unimed,Telefone,59,sim,Realizada,0
+LEG-01000,sistema-legado,2026-07-31,2026-08-14,11:30,Ginecologia,Amil,Portal,61,não,Realizada,0
+LEG-01001,sistema-legado,2026-07-15,2026-08-14,17:30,Clínica geral,Hapvida,Telefone,80,sim,Realizada,0
+LEG-01002,sistema-legado,2026-07-24,2026-08-14,14:00,Ortopedia,Bradesco Saúde,Recepção,83,sim,Realizada,0
+LEG-01003,sistema-legado,2026-08-14,2026-08-14,09:00,Endocrinologia,Bradesco Saúde,Telefone,49,não,Realizada,0
+LEG-01004,sistema-legado,2026-08-07,2026-08-14,16:00,Clínica geral,SulAmérica,site,82,sim,Realizada,0
+LEG-01005,sistema-legado,2026-08-13,2026-08-14,09:00,Clínica geral,Bradesco Saúde,Recepção,42,não,Realizada,0
+LEG-01006,sistema-legado,2026-08-04,2026-08-14,11:30,Cardiologia,Bradesco Saúde,Recepção,54,sim,Realizada,0
+LEG-01007,sistema-legado,2026-08-07,2026-08-14,10:00,Otorrinolaringologia,Bradesco Saúde,Telefone,55,não,Realizada,0
+LEG-01008,sistema-legado,2026-08-11,2026-08-14,16:00,Clínica geral,Bradesco Saúde,Recepção,45,não,Realizada,0
+LEG-01009,sistema-legado,2026-08-07,2026-08-14,14:00,Ortopedia,Porto Saúde,Portal,86,sim,Realizada,0
+LEG-01010,sistema-legado,2026-08-09,2026-08-14,15:30,Pediatria,Particular,Recepção,10,não,Realizada,220
+LEG-01011,sistema-legado,2026-08-15,2026-08-17,16:00,Otorrinolaringologia,SulAmérica,Telefone,73,não,Realizada,0
+LEG-01012,sistema-legado,2026-08-03,2026-08-17,11:00,Otorrinolaringologia,Unimed,Recepção,74,sim,Realizada,0
+LEG-01013,sistema-legado,2026-08-10,2026-08-17,11:30,Dermatologia,Unimed,Portal,53,não,Realizada,0
+LEG-01014,sistema-legado,2026-08-12,2026-08-17,13:00,Dermatologia,SulAmérica,Portal,37,não,Realizada,0
+LEG-01015,sistema-legado,2026-07-18,2026-08-17,17:30,Pediatria,SulAmérica,Recepção,7,não,Realizada,0
+LEG-01016,sistema-legado,2026-08-16,2026-08-17,11:00,Ortopedia,SulAmérica,Portal,85,sim,Realizada,0
+LEG-01017,sistema-legado,2026-08-12,2026-08-17,11:30,Ginecologia,Bradesco Saúde,Recepção,58,sim,Realizada,0
+LEG-01018,sistema-legado,2026-08-15,2026-08-17,14:00,Otorrinolaringologia,Particular,Portal,43,sim,Realizada,270
+LEG-01019,sistema-legado,2026-08-07,2026-08-17,15:30,Clínica geral,SulAmérica,Recepção,60,não,Realizada,0
+LEG-01020,sistema-legado,2026-08-12,2026-08-17,17:00,Clínica geral,Particular,Recepção,19,sim,Realizada,180
+LEG-01021,sistema-legado,2026-08-03,2026-08-17,10:30,Ginecologia,Particular,Portal,64,não,Realizada,260
+LEG-01022,sistema-legado,2026-07-18,2026-08-17,08:00,Clínica geral,Unimed,Portal,44,sim,Realizada,0
+LEG-01023,sistema-legado,2026-08-15,2026-08-17,17:30,Pediatria,SulAmérica,Portal,16,sim,Realizada,0
+LEG-01024,sistema-legado,2026-08-14,2026-08-17,08:30,Ortopedia,Bradesco Saúde,Portal,59,não,Realizada,0
+LEG-01025,sistema-legado,2026-07-18,2026-08-17,11:30,Oftalmologia,SulAmérica,Recepção,23,não,Realizada,0
+LEG-01026,sistema-legado,2026-08-17,2026-08-17,09:30,Dermatologia,Unimed,Portal,41,sim,Realizada,0
+LEG-01027,sistema-legado,2026-08-03,2026-08-17,16:30,Clínica geral,Particular,Portal,33,sim,Realizada,180
+LEG-01028,sistema-legado,2026-08-14,2026-08-17,15:00,Clínica geral,Amil,Telefone,52,sim,Realizada,0
+LEG-01029,sistema-legado,2026-08-12,2026-08-17,11:00,Cardiologia,Particular,Telefone,29,sim,Realizada,320
+LEG-01030,sistema-legado,2026-08-07,2026-08-17,17:30,Urologia,Particular,Portal,48,não,Cancelada,290
+LEG-01031,sistema-legado,2026-08-15,2026-08-17,17:00,Ortopedia,Unimed,Portal,79,sim,Realizada,0
+LEG-01032,sistema-legado,2026-08-03,2026-08-17,14:00,Clínica geral,Amil,Recepção,77,sim,Realizada,0
+LEG-01033,sistema-legado,2026-08-07,2026-08-17,14:00,Ginecologia,Particular,Recepção,81,não,Não compareceu,260
+LEG-01034,sistema-legado,2026-08-15,2026-08-18,15:00,Clínica geral,Particular,Portal,28,não,Cancelada,180
+LEG-01035,sistema-legado,2026-07-19,2026-08-18,10:30,Psiquiatria,Particular,Telefone,44,não,Cancelada,380
+LEG-01036,sistema-legado,2026-08-17,2026-08-18,15:00,Endocrinologia,Bradesco Saúde,Portal,72,não,Realizada,0
+LEG-01037,sistema-legado,2026-08-13,2026-08-18,14:30,Dermatologia,Particular,Recepção,40,sim,Realizada,280
+LEG-01038,sistema-legado,2026-08-18,2026-08-18,13:30,Dermatologia,Amil,Portal,31,sim,Realizada,0
+LEG-01039,sistema-legado,2026-08-16,2026-08-18,15:00,Endocrinologia,Unimed,Portal,79,sim,Realizada,0
+LEG-01040,sistema-legado,2026-08-11,2026-08-18,13:00,Pediatria,Hapvida,Portal,3,não,Realizada,0
+LEG-01041,sistema-legado,2026-08-18,2026-08-18,15:00,Clínica geral,Unimed,Recepção,65,não,Realizada,0
+LEG-01042,sistema-legado,2026-08-11,2026-08-18,08:00,Neurologia,Particular,Telefone,33,sim,Realizada,350
+LEG-01043,sistema-legado,2026-08-04,2026-08-18,11:00,Oftalmologia,Amil,Recepção,55,sim,Realizada,0
+LEG-01044,sistema-legado,2026-07-19,2026-08-18,11:00,Cardiologia,Unimed,Recepção,84,não,Cancelada,0
+LEG-01045,sistema-legado,2026-08-04,2026-08-18,16:00,Neurologia,SulAmérica,Portal,46,sim,Realizada,0
+LEG-01046,sistema-legado,2026-08-08,2026-08-18,13:00,Cardiologia,SulAmérica,Portal,23,não,Não compareceu,0
+LEG-01047,sistema-legado,2026-08-08,2026-08-18,16:30,Ortopedia,SulAmérica,Portal,,sim,Realizada,0
+LEG-01048,sistema-legado,2026-08-18,2026-08-18,13:30,Oftalmologia,Hapvida,Recepção,57,sim,Realizada,0
+LEG-01049,sistema-legado,2026-08-13,2026-08-18,13:30,Pediatria,Bradesco Saúde,Portal,6,sim,Realizada,0
+LEG-01050,sistema-legado,2026-08-13,2026-08-18,08:30,Dermatologia,Porto Saúde,Recepção,,sim,Realizada,0
+LEG-01051,sistema-legado,2026-07-28,2026-08-18,17:00,Pediatria,Unimed,Recepção,11,sim,Realizada,0
+LEG-01052,sistema-legado,2026-08-19,2026-08-19,17:00,Pediatria,Hapvida,Recepção,3,sim,Realizada,0
+LEG-01053,sistema-legado,2026-08-16,2026-08-19,08:30,Ginecologia,Bradesco Saúde,Recepção,70,não,Realizada,0
+LEG-01054,sistema-legado,2026-07-29,2026-08-19,14:00,Cardiologia,Unimed,Telefone,43,não,Não compareceu,0
+LEG-01055,sistema-legado,2026-08-18,2026-08-19,17:00,Pediatria,Particular,Recepção,10,sim,Realizada,220
+LEG-01056,sistema-legado,2026-08-14,2026-08-19,16:30,Clínica geral,SulAmérica,Portal,21,sim,Realizada,0
+LEG-01057,sistema-legado,2026-08-14,2026-08-19,08:30,Clínica geral,Bradesco Saúde,Recepção,74,não,Realizada,0
+LEG-01058,sistema-legado,2026-08-14,2026-08-19,11:00,Cardiologia,Porto Saúde,Telefone,45,sim,Realizada,0
+LEG-01059,sistema-legado,2026-07-29,2026-08-19,16:00,Otorrinolaringologia,Porto Saúde,Recepção,39,sim,Realizada,0
+LEG-01060,sistema-legado,2026-08-09,2026-08-19,15:00,Dermatologia,Particular,Portal,59,sim,Realizada,280
+LEG-01061,sistema-legado,2026-08-09,2026-08-19,16:00,Cardiologia,Porto Saúde,Portal,80,sim,Realizada,0
+LEG-01062,sistema-legado,2026-07-20,2026-08-19,09:30,Clínica geral,Particular,Portal,28,não,Realizada,180
+LEG-01063,sistema-legado,2026-08-14,2026-08-19,16:00,Pediatria,Particular,Recepção,15,não,Realizada,220
+LEG-01064,sistema-legado,2026-07-29,2026-08-19,14:00,Cardiologia,Particular,Portal,28,sim,Realizada,320
+LEG-01065,sistema-legado,2026-08-05,2026-08-19,14:30,Clínica geral,Bradesco Saúde,Portal,81,sim,Não compareceu,0
+LEG-01066,sistema-legado,2026-07-29,2026-08-19,09:00,Endocrinologia,Porto Saúde,Portal,66,sim,Realizada,0
+LEG-01067,sistema-legado,2026-08-18,2026-08-19,15:30,Otorrinolaringologia,Unimed,Telefone,24,sim,Realizada,0
+LEG-01068,sistema-legado,2026-08-19,2026-08-19,10:00,Pediatria,Bradesco Saúde,Recepção,16,não,Realizada,0
+LEG-01069,sistema-legado,2026-08-17,2026-08-19,11:00,Clínica geral,SulAmérica,Portal,70,sim,Realizada,0
+LEG-01070,sistema-legado,2026-08-17,2026-08-19,13:00,Pediatria,SulAmérica,Portal,5,sim,Realizada,0
+LEG-01071,sistema-legado,2026-08-19,2026-08-19,15:30,Clínica geral,Particular,Portal,29,sim,Realizada,180
+LEG-01072,sistema-legado,2026-08-09,2026-08-19,08:00,Clínica geral,Amil,Portal,36,não,Realizada,0
+LEG-01073,sistema-legado,2026-07-21,2026-08-20,17:00,Ortopedia,Particular,Telefone,62,sim,Realizada,300
+LEG-01074,sistema-legado,2026-08-13,2026-08-20,17:30,Clínica geral,Bradesco Saúde,Recepção,81,sim,Realizada,0
+LEG-01075,sistema-legado,2026-08-15,2026-08-20,14:30,Clínica geral,SulAmérica,Recepção,67,sim,Realizada,0
+LEG-01076,sistema-legado,2026-07-21,2026-08-20,16:00,Oftalmologia,SulAmérica,Telefone,65,não,Realizada,0
+LEG-01077,sistema-legado,2026-08-13,2026-08-20,16:30,Clínica geral,Particular,Portal,66,não,Não compareceu,180
+LEG-01078,sistema-legado,2026-08-17,2026-08-20,14:30,Clínica geral,Unimed,Telefone,72,sim,Realizada,0
+LEG-01079,sistema-legado,2026-08-19,2026-08-20,15:00,Ginecologia,Particular,Telefone,62,não,Realizada,260
+LEG-01080,sistema-legado,2026-08-19,2026-08-20,09:30,Cardiologia,Particular,Recepção,53,não,Realizada,320
+LEG-01081,sistema-legado,2026-08-19,2026-08-20,17:30,Endocrinologia,SulAmérica,Recepção,59,não,Não compareceu,0
+LEG-01082,sistema-legado,2026-08-10,2026-08-20,14:30,Psiquiatria,Hapvida,Recepção,75,não,Realizada,0
+LEG-01082,sistema-legado,2026-08-10,2026-08-20,14:30,Psiquiatria,Hapvida,Recepção,75,não,Realizada,0
+LEG-01083,sistema-legado,2026-08-19,2026-08-20,10:30,Endocrinologia,Particular,Recepção,73,não,Realizada,300
+LEG-01084,sistema-legado,2026-08-06,2026-08-20,17:30,Endocrinologia,Hapvida,Recepção,20,não,Realizada,0
+LEG-01085,sistema-legado,2026-08-18,2026-08-20,09:00,Ortopedia,Unimed,Telefone,75,sim,Realizada,0
+LEG-01086,sistema-legado,2026-08-15,2026-08-20,08:00,Cardiologia,Unimed,Telefone,18,não,Realizada,0
+LEG-01087,sistema-legado,2026-08-15,2026-08-20,17:00,Cardiologia,Particular,Telefone,60,não,Realizada,320
+LEG-01088,sistema-legado,2026-08-19,2026-08-20,17:00,Clínica geral,SulAmérica,Portal,80,sim,Realizada,0
+LEG-01089,sistema-legado,2026-08-17,2026-08-20,08:00,Neurologia,Unimed,Portal,36,sim,Realizada,0
+LEG-01090,sistema-legado,2026-08-17,2026-08-20,09:00,Otorrinolaringologia,Hapvida,Portal,80,não,Cancelada,0
+LEG-01091,sistema-legado,2026-08-13,2026-08-20,14:00,Clínica geral,Unimed,Portal,20,não,Realizada,0
+LEG-01092,sistema-legado,2026-08-20,2026-08-20,13:00,Clínica geral,Hapvida,Recepção,81,não,Cancelada,0
+LEG-01093,sistema-legado,2026-08-20,2026-08-21,14:00,Psiquiatria,Bradesco Saúde,Recepção,46,sim,Realizada,0
+LEG-01094,sistema-legado,2026-08-14,2026-08-21,14:30,Ortopedia,Bradesco Saúde,Recepção,,sim,Realizada,0
+LEG-01095,sistema-legado,2026-08-14,2026-08-21,13:00,Cardiologia,Unimed,Recepção,75,sim,Realizada,0
+LEG-01096,sistema-legado,2026-08-19,2026-08-21,15:30,Endocrinologia,Particular,Telefone,74,sim,Realizada,300
+LEG-01097,sistema-legado,2026-08-11,2026-08-21,16:30,Clínica geral,Particular,Recepção,87,sim,Realizada,180
+LEG-01098,sistema-legado,2026-08-19,2026-08-21,08:00,Pediatria,Bradesco Saúde,Portal,6,sim,Realizada,0
+LEG-01099,sistema-legado,2026-08-07,2026-08-21,14:30,Oftalmologia,Particular,Recepção,51,sim,Realizada,250
+LEG-01100,sistema-legado,2026-08-21,2026-08-21,11:00,Oftalmologia,Particular,Portal,27,sim,Realizada,250
+LEG-01101,sistema-legado,2026-08-18,2026-08-21,09:30,Dermatologia,Unimed,Telefone,23,sim,Realizada,0
+LEG-01102,sistema-legado,2026-07-31,2026-08-21,11:00,Ortopedia,Hapvida,Recepção,79,não,Realizada,0
+LEG-01103,sistema-legado,2026-07-31,2026-08-21,09:00,Clínica geral,SulAmérica,Portal,28,sim,Realizada,0
+LEG-01104,sistema-legado,2026-08-11,2026-08-21,11:00,Oftalmologia,Unimed,Recepção,78,sim,Realizada,0
+LEG-01105,sistema-legado,2026-08-16,2026-08-21,08:00,Otorrinolaringologia,Amil,Portal,34,sim,Realizada,0
+LEG-01106,sistema-legado,2026-07-31,2026-08-21,11:00,Cardiologia,SulAmérica,Telefone,27,sim,Realizada,0
+LEG-01107,sistema-legado,2026-08-18,2026-08-21,17:00,Clínica geral,SulAmérica,Portal,,sim,Realizada,0
+LEG-01108,sistema-legado,2026-08-11,2026-08-21,13:30,Clínica geral,Bradesco Saúde,Portal,44,não,Realizada,0
+LEG-01109,sistema-legado,2026-08-07,2026-08-21,10:30,Pediatria,Particular,Portal,4,sim,Não compareceu,220
+LEG-01110,sistema-legado,2026-08-07,2026-08-21,09:30,Dermatologia,Particular,Telefone,73,sim,Realizada,280
+LEG-01111,sistema-legado,2026-08-21,2026-08-24,08:00,Psiquiatria,Amil,Telefone,42,sim,Realizada,0
+LEG-01112,sistema-legado,2026-08-19,2026-08-24,11:00,Psiquiatria,SulAmérica,Recepção,27,sim,Realizada,0
+LEG-01113,sistema-legado,2026-08-14,2026-08-24,14:30,Clínica geral,Amil,Telefone,79,sim,Realizada,0
+LEG-01114,sistema-legado,2026-08-24,2026-08-24,11:30,Ortopedia,Bradesco Saúde,Recepção,24,não,Cancelada,0
+LEG-01115,sistema-legado,2026-08-03,2026-08-24,17:30,Ginecologia,Unimed,Telefone,71,não,Realizada,0
+LEG-01116,sistema-legado,2026-08-17,2026-08-24,16:00,Ginecologia,Unimed,Telefone,44,sim,Realizada,0
+LEG-01117,sistema-legado,2026-08-14,2026-08-24,15:00,Urologia,Porto Saúde,Recepção,60,sim,Realizada,0
+LEG-01118,sistema-legado,2026-08-17,2026-08-24,14:00,Oftalmologia,Amil,Recepção,57,não,Realizada,0
+LEG-01119,sistema-legado,2026-08-03,2026-08-24,17:00,Pediatria,Unimed,Recepção,1,não,Não compareceu,0
+LEG-01120,sistema-legado,2026-08-23,2026-08-24,15:30,Endocrinologia,Amil,Recepção,61,sim,Realizada,0
+LEG-01121,sistema-legado,2026-08-24,2026-08-24,10:30,Ortopedia,Unimed,Recepção,46,sim,Realizada,0
+LEG-01122,sistema-legado,2026-08-22,2026-08-24,16:00,Cardiologia,SulAmérica,Portal,67,sim,Realizada,0
+LEG-01123,sistema-legado,2026-08-10,2026-08-24,13:00,Clínica geral,Bradesco Saúde,Portal,76,sim,Realizada,0
+LEG-01124,sistema-legado,2026-08-23,2026-08-24,10:00,Clínica geral,Particular,Portal,66,sim,Realizada,180
+LEG-01125,sistema-legado,2026-08-17,2026-08-24,08:00,Psiquiatria,SulAmérica,Portal,70,sim,Realizada,0
+LEG-01126,sistema-legado,2026-07-25,2026-08-24,11:30,Ortopedia,Porto Saúde,Recepção,55,não,Cancelada,0
+LEG-01127,sistema-legado,2026-08-10,2026-08-24,17:30,Oftalmologia,Porto Saúde,Telefone,40,sim,Realizada,0
+LEG-01128,sistema-legado,2026-08-22,2026-08-24,14:30,Otorrinolaringologia,Particular,Portal,53,sim,Realizada,270
+LEG-01129,sistema-legado,2026-08-21,2026-08-24,09:30,Endocrinologia,Particular,Portal,,não,Realizada,300
+LEG-01130,sistema-legado,2026-08-24,2026-08-24,17:30,Endocrinologia,Unimed,Recepção,29,não,Cancelada,0
+LEG-01131,sistema-legado,2026-08-21,2026-08-24,10:00,Ortopedia,Particular,Portal,30,sim,Realizada,300
+LEG-01132,sistema-legado,2026-07-25,2026-08-24,15:00,Oftalmologia,Particular,Recepção,33,sim,Realizada,250
+LEG-01133,sistema-legado,2026-08-23,2026-08-24,14:30,Dermatologia,Unimed,Recepção,75,não,Realizada,0
+LEG-01134,sistema-legado,2026-08-18,2026-08-25,15:30,Pediatria,Unimed,Recepção,0,não,Realizada,0
+LEG-01135,sistema-legado,2026-08-15,2026-08-25,09:30,Clínica geral,Particular,Recepção,65,não,Realizada,180
+LEG-01136,sistema-legado,2026-08-11,2026-08-25,15:00,Clínica geral,Unimed,Recepção,76,sim,Realizada,0
+LEG-01137,sistema-legado,2026-08-11,2026-08-25,16:30,Cardiologia,SulAmérica,Recepção,39,não,Realizada,0
+LEG-01138,sistema-legado,2026-07-26,2026-08-25,08:30,Cardiologia,Unimed,Telefone,79,não,Cancelada,0
+LEG-01139,sistema-legado,2026-07-26,2026-08-25,13:30,Clínica geral,Unimed,Portal,35,sim,Realizada,0
+LEG-01140,sistema-legado,2026-08-15,2026-08-25,10:00,Cardiologia,Bradesco Saúde,Portal,38,talvez,Não compareceu,0
+LEG-01141,sistema-legado,2026-08-04,2026-08-25,15:00,Pediatria,Amil,Telefone,4,sim,Realizada,0
+LEG-01142,sistema-legado,2026-08-25,2026-08-25,14:00,Urologia,Unimed,Portal,35,sim,Realizada,0
+LEG-01143,sistema-legado,2026-08-25,2026-08-25,17:30,Ortopedia,Unimed,Portal,53,não,Realizada,0
+LEG-01144,sistema-legado,2026-08-24,2026-08-25,15:00,Clínica geral,Particular,Portal,50,não,Realizada,180
+LEG-01145,sistema-legado,2026-08-20,2026-08-25,09:00,Ginecologia,Hapvida,Telefone,40,sim,Realizada,0
+LEG-01146,sistema-legado,2026-07-26,2026-08-25,08:30,Dermatologia,Amil,Recepção,,não,Não compareceu,0
+LEG-01147,sistema-legado,2026-08-22,2026-08-25,17:00,Otorrinolaringologia,Unimed,Recepção,83,sim,Realizada,0
+LEG-01148,sistema-legado,2026-08-22,2026-08-25,17:00,Pediatria,Unimed,Telefone,15,não,Não compareceu,0
+LEG-01149,sistema-legado,2026-08-24,2026-08-25,10:00,Psiquiatria,Unimed,Recepção,58,não,Realizada,0
+LEG-01150,sistema-legado,2026-08-04,2026-08-25,09:30,Clínica geral,SulAmérica,Recepção,87,sim,Realizada,0
+LEG-01151,sistema-legado,2026-07-26,2026-08-25,13:30,Dermatologia,Particular,Telefone,73,não,Não compareceu,280
+LEG-01152,sistema-legado,2026-08-12,2026-08-26,08:00,Clínica geral,SulAmérica,Recepção,63,não,Realizada,0
+LEG-01153,sistema-legado,2026-08-25,2026-08-26,11:00,Ortopedia,Unimed,Recepção,27,sim,Realizada,0
+LEG-01154,sistema-legado,2026-08-19,2026-08-26,15:30,Neurologia,Particular,Portal,38,sim,Realizada,350
+LEG-01155,sistema-legado,2026-08-24,2026-08-26,14:30,Neurologia,Particular,Recepção,44,sim,Realizada,350
+LEG-01156,sistema-legado,2026-08-19,2026-08-26,17:00,Pediatria,Hapvida,Portal,4,não,Realizada,0
+LEG-01157,sistema-legado,2026-07-27,2026-08-26,10:00,Oftalmologia,SulAmérica,Portal,57,não,Não compareceu,0
+LEG-01158,sistema-legado,2026-08-16,2026-08-26,17:00,Oftalmologia,Particular,Portal,39,sim,Realizada,250
+LEG-01159,sistema-legado,2026-08-16,2026-08-26,17:00,Clínica geral,SulAmérica,Portal,84,não,Realizada,0
+LEG-01160,sistema-legado,2026-08-25,2026-08-26,08:00,Pediatria,Particular,Portal,12,sim,Realizada,220
+LEG-01161,sistema-legado,2026-08-21,2026-08-26,16:30,Dermatologia,Particular,Recepção,68,sim,Realizada,280
+LEG-01162,sistema-legado,2026-08-19,2026-08-26,10:00,Dermatologia,SulAmérica,Recepção,37,sim,Realizada,0
+LEG-01163,sistema-legado,2026-08-24,2026-08-26,13:00,Oftalmologia,Hapvida,Portal,48,sim,Realizada,0
+LEG-01164,sistema-legado,2026-08-12,2026-08-26,10:00,Neurologia,Bradesco Saúde,Telefone,67,sim,Realizada,0
+LEG-01165,sistema-legado,2026-08-25,2026-08-26,08:30,Psiquiatria,Particular,Portal,78,sim,Realizada,380
+LEG-01166,sistema-legado,2026-08-05,2026-08-26,11:00,Ortopedia,SulAmérica,Recepção,77,sim,Realizada,0
+LEG-01167,sistema-legado,2026-08-16,2026-08-26,15:30,Ginecologia,Amil,Recepção,43,sim,Realizada,0
+LEG-01168,sistema-legado,2026-07-27,2026-08-26,08:30,Clínica geral,Bradesco Saúde,Recepção,28,sim,Não compareceu,0
+LEG-01169,sistema-legado,2026-08-19,2026-08-26,13:00,Clínica geral,Unimed,Portal,71,sim,Realizada,0
+LEG-01170,sistema-legado,2026-08-17,2026-08-27,15:30,Psiquiatria,Amil,Portal,87,sim,Realizada,0
+LEG-01171,sistema-legado,2026-08-25,2026-08-27,15:30,Pediatria,Bradesco Saúde,Recepção,6,não,Realizada,0
+LEG-01172,sistema-legado,2026-08-24,2026-08-27,13:30,Ginecologia,Particular,Recepção,29,sim,Realizada,260
+LEG-01173,sistema-legado,2026-08-24,2026-08-27,14:30,Oftalmologia,Unimed,Telefone,20,não,Não compareceu,0
+LEG-01174,sistema-legado,2026-08-25,2026-08-27,08:30,Oftalmologia,Unimed,Telefone,33,não,Realizada,0
+LEG-01175,sistema-legado,2026-08-26,2026-08-27,10:30,Urologia,Particular,Portal,86,não,Realizada,290
+LEG-01176,sistema-legado,2026-08-24,2026-08-27,09:00,Psiquiatria,SulAmérica,Recepção,55,não,Realizada,0
+LEG-01177,sistema-legado,2026-08-20,2026-08-27,11:00,Pediatria,Bradesco Saúde,Recepção,8,não,Realizada,0
+LEG-01178,sistema-legado,2026-08-13,2026-08-27,10:30,Ginecologia,Unimed,Portal,37,sim,Realizada,0
+LEG-01179,sistema-legado,2026-08-06,2026-08-27,15:00,Dermatologia,SulAmérica,Recepção,65,não,Realizada,0
+LEG-01180,sistema-legado,2026-08-25,2026-08-27,09:00,Otorrinolaringologia,Bradesco Saúde,Telefone,61,sim,Realizada,0
+LEG-01181,sistema-legado,2026-08-27,2026-08-27,14:30,Ginecologia,Unimed,Portal,78,não,Realizada,0
+LEG-01182,sistema-legado,2026-08-06,2026-08-27,10:30,Neurologia,Particular,Portal,,não,Cancelada,350
+LEG-01183,sistema-legado,2026-08-22,2026-08-27,13:00,Pediatria,SulAmérica,Portal,1,sim,Realizada,0
+LEG-01184,sistema-legado,2026-08-27,2026-08-27,15:30,Endocrinologia,Particular,Recepção,24,não,Realizada,300
+LEG-01185,sistema-legado,2026-07-28,2026-08-27,10:00,Endocrinologia,Unimed,Portal,67,não,Não compareceu,0
+LEG-01186,sistema-legado,2026-08-22,2026-08-27,16:00,Ginecologia,Bradesco Saúde,Portal,28,não,Realizada,0
+LEG-01187,sistema-legado,2026-08-24,2026-08-27,11:00,Clínica geral,Particular,Recepção,59,não,Cancelada,180
+LEG-01188,sistema-legado,2026-08-13,2026-08-27,15:30,Ortopedia,SulAmérica,Portal,65,sim,Realizada,0
+LEG-01189,sistema-legado,2026-11-20,2027-01-15,15:00,Dermatologia,Particular,Portal,21,sim,Realizada,280
+LEG-01190,sistema-legado,2026-08-17,2026-08-27,11:00,Otorrinolaringologia,SulAmérica,Recepção,52,não,Cancelada,0
+LEG-01191,sistema-legado,2026-08-20,2026-08-27,16:00,Pediatria,SulAmérica,Recepção,14,sim,Realizada,0
+LEG-01192,sistema-legado,2026-08-13,2026-08-27,10:00,Ginecologia,Hapvida,Telefone,60,sim,Realizada,0
+LEG-01193,sistema-legado,2026-08-27,2026-08-28,13:00,Urologia,Particular,Portal,,sim,realizada,290
+LEG-01194,sistema-legado,2026-08-27,2026-08-28,16:00,Neurologia,Particular,Portal,39,sim,Realizada,350
+LEG-01195,sistema-legado,2026-08-18,2026-08-28,15:00,Otorrinolaringologia,Particular,Portal,65,sim,Realizada,270
+LEG-01196,sistema-legado,2026-08-21,2026-08-28,14:30,Oftalmologia,SulAmérica,Telefone,23,sim,Realizada,0
+LEG-01197,sistema-legado,2026-08-23,2026-08-28,14:00,Oftalmologia,Amil,Recepção,54,não,Não compareceu,0
+LEG-01198,sistema-legado,2026-08-14,2026-08-28,13:30,Clínica geral,Porto Saúde,Telefone,27,não,Não compareceu,0
+LEG-01199,sistema-legado,2026-08-07,2026-08-28,11:00,Neurologia,Unimed,Recepção,38,sim,Realizada,0
+LEG-01200,sistema-legado,2026-08-25,2026-08-28,14:00,Cardiologia,Bradesco Saúde,Recepção,77,sim,Realizada,0
+LEG-01201,sistema-legado,2026-08-18,2026-08-28,10:00,Oftalmologia,Particular,Portal,26,não,Cancelada,250
+LEG-01202,sistema-legado,2026-07-29,2026-08-28,16:30,Pediatria,Unimed,Recepção,6,não,Cancelada,0
+LEG-01203,sistema-legado,2026-08-28,2026-08-28,09:30,Neurologia,Particular,Portal,78,sim,Realizada,350
+LEG-01204,sistema-legado,2026-08-18,2026-08-28,17:00,Ginecologia,Amil,site,47,não,Realizada,0
+LEG-01205,sistema-legado,2026-08-18,2026-08-28,09:00,Ortopedia,SulAmérica,Portal,61,sim,Realizada,0
+LEG-01206,sistema-legado,2026-08-28,2026-08-28,09:30,Pediatria,Particular,Telefone,16,sim,Realizada,220
+LEG-01207,sistema-legado,2026-08-28,2026-08-28,09:00,Ortopedia,Porto Saúde,Portal,21,sim,Realizada,0
+LEG-01208,sistema-legado,2026-08-27,2026-08-28,11:30,Urologia,Particular,Recepção,53,sim,Realizada,290
+LEG-01209,sistema-legado,2026-08-07,2026-08-28,16:30,Ortopedia,Particular,Portal,29,sim,Realizada,300
+LEG-01210,sistema-legado,2026-08-07,2026-08-28,09:00,Dermatologia,Bradesco Saúde,Portal,71,sim,Realizada,0
+LEG-01211,sistema-legado,2026-08-28,2026-08-28,15:00,Endocrinologia,Unimed,Recepção,22,não,Realizada,0
+LEG-01212,sistema-legado,2026-08-30,2026-08-31,15:00,Dermatologia,Particular,Portal,27,sim,Realizada,280
+LEG-01213,sistema-legado,2026-08-29,2026-08-31,17:00,Pediatria,Unimed,Recepção,11,sim,Realizada,0
+LEG-01214,sistema-legado,2026-08-17,2026-08-31,09:30,Clínica geral,Particular,Telefone,20,não,Não compareceu,180
+LEG-01215,sistema-legado,2026-08-24,2026-08-31,15:30,Cardiologia,Particular,Portal,83,sim,Realizada,320
+LEG-01216,sistema-legado,2026-08-26,2026-08-31,09:30,Clínica geral,Unimed,Recepção,23,sim,Realizada,0
+LEG-01217,sistema-legado,2026-08-21,2026-08-31,09:00,Pediatria,Bradesco Saúde,Telefone,5,sim,Realizada,0
+LEG-01218,sistema-legado,2026-08-29,2026-08-31,10:30,Clínica geral,Particular,Portal,48,não,Realizada,180
+LEG-01219,sistema-legado,2026-08-28,2026-08-31,15:00,Cardiologia,Unimed,Portal,18,sim,Realizada,0
+LEG-01220,sistema-legado,2026-08-24,2026-08-31,10:00,Ortopedia,Particular,Telefone,79,não,Realizada,300
+LEG-01221,sistema-legado,2026-08-28,2026-08-31,17:30,Neurologia,Particular,Portal,82,não,Realizada,350
+LEG-01222,sistema-legado,2026-08-30,2026-08-31,13:30,Ginecologia,Bradesco Saúde,Recepção,67,sim,Realizada,0
+LEG-01223,sistema-legado,2026-08-24,2026-08-31,08:30,Oftalmologia,Porto Saúde,Portal,80,sim,Realizada,0
+LEG-01224,sistema-legado,2026-08-01,2026-08-31,14:30,Ginecologia,Particular,Recepção,37,não,Não compareceu,260
+LEG-01225,sistema-legado,2026-08-21,2026-08-31,13:00,Pediatria,Particular,Recepção,8,sim,Realizada,220
+LEG-01226,sistema-legado,2026-08-31,2026-08-31,13:30,Dermatologia,Unimed,Portal,41,não,Realizada,0
+LEG-01227,sistema-legado,2026-08-31,2026-08-31,15:30,Clínica geral,Hapvida,Telefone,55,não,Realizada,-180
+LEG-01228,sistema-legado,2026-08-17,2026-08-31,16:30,Pediatria,Bradesco Saúde,Telefone,16,sim,Realizada,0
+LEG-01229,sistema-legado,2026-08-10,2026-08-31,15:00,Dermatologia,Unimed,Portal,34,não,Cancelada,0
+LEG-01230,sistema-legado,2026-08-24,2026-08-31,17:30,Clínica geral,Unimed,Recepção,82,sim,Não compareceu,0
+LEG-01231,sistema-legado,2026-08-10,2026-08-31,14:30,Neurologia,Amil,Telefone,35,não,Realizada,0
+LEG-01232,sistema-legado,2026-08-24,2026-08-31,13:00,Dermatologia,Unimed,Portal,30,não,Realizada,0
+LEG-01233,sistema-legado,2026-08-26,2026-08-31,17:00,Clínica geral,Unimed,Portal,78,sim,Realizada,0

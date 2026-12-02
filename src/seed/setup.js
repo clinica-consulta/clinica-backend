@@ -97,8 +97,10 @@ const garantirUsuario = async ({ pedirSenha, ...dados }, tipo, extras = {}) => {
 const mostrarAtualizacoes = (novas) => {
     for (const { descricao, resumo } of novas) {
         console.log(`Atualização aplicada: ${descricao}.`);
-        if (resumo.especialidades.length) console.log(`  Especialidades novas: ${resumo.especialidades.join(", ")}`);
-        if (resumo.medicos.length) console.log(`  Médicos novos (senha: ${SENHA_PADRAO()}):\n    ${resumo.medicos.join("\n    ")}`);
+        // Cada atualização devolve só o que criou (corpo clínico: especialidades e médicos; convênios: convenios).
+        if (resumo.especialidades?.length) console.log(`  Especialidades novas: ${resumo.especialidades.join(", ")}`);
+        if (resumo.medicos?.length) console.log(`  Médicos novos (senha: ${SENHA_PADRAO()}):\n    ${resumo.medicos.join("\n    ")}`);
+        if (resumo.convenios?.length) console.log(`  Convênios novos: ${resumo.convenios.join(", ")}`);
     }
 };
 

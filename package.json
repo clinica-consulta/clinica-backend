@@ -1,13 +1,21 @@
 {
   "name": "gestao-consultas-backend",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "description": "API REST da plataforma Gestão de Consultas (Node.js + Express + MongoDB)",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "setup": "node src/seed/setup.js",
-    "test": "node --test --test-concurrency=1"
+    "test": "node --test --test-concurrency=1",
+    "test:unit": "node --test tests/dados.test.js",
+    "test:coverage": "node --test --test-concurrency=1 --experimental-test-coverage --test-coverage-include=src/**",
+    "lint": "eslint .",
+    "dados:gerar": "node scripts/gerar-dados-sinteticos.js",
+    "dados:validar": "node scripts/dados.js validar data/sample/historico-sistema-legado.csv data/sample/historico-planilha-recepcao.csv",
+    "dados:importar": "node scripts/dados.js importar data/sample/historico-sistema-legado.csv data/sample/historico-planilha-recepcao.csv",
+    "sensores:simular": "node scripts/simulador-sensores.js",
+    "dados:analise-preparar": "node scripts/dados.js validar data/sample/historico-sistema-legado.csv data/sample/historico-planilha-recepcao.csv --saida analise/dados"
   },
   "keywords": [],
   "author": "",
@@ -16,14 +24,19 @@
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
+    "csv-parse": "^7.0.3",
     "dotenv": "^18.0.0",
     "express": "^5.2.1",
+    "express-rate-limit": "^8.7.5",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.10.1",
-    "nodemailer": "^7.0.13",
+    "nodemailer": "^10.6.2",
     "stripe": "^23.1.0"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
     "nodemon": "^3.1.14",
     "supertest": "^7.3.1"
   },
