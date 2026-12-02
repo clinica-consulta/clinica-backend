@@ -1,5 +1,8 @@
 const { Router } = require("express");
 
+const { autenticar, permitir } = require("../middlewares/auth");
+const saude = require("../controllers/saudeController");
+
 const rotas = Router();
 
 rotas.get("/", (_req, res) => {
@@ -19,5 +22,8 @@ rotas.use("/especialidades", require("./especialidadeRoutes"));
 rotas.use("/convenios", require("./convenioRoutes"));
 rotas.use("/configuracoes", require("./configuracaoRoutes"));
 rotas.use("/pagamentos", require("./pagamentoRoutes"));
+// Saúde e métricas (observabilidade).
+rotas.get("/health", saude.health);
+rotas.get("/metricas", autenticar, permitir("administrador"), saude.metricas);
 
 module.exports = rotas;
