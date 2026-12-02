@@ -1,10 +1,11 @@
 const express = require("express");
 const controller = require("../controllers/dadosController");
 const { autenticar, permitir, EQUIPE } = require("../middlewares/auth");
+const { limiteDados } = require("../middlewares/limite");
 
 const rotas = express.Router();
 
-rotas.use(autenticar);
+rotas.use(limiteDados, autenticar);
 
 // Só o administrador importa dados; a equipe consulta lotes, qualidade e exportação.
 rotas.post(

@@ -11,6 +11,8 @@ const { versaoAtual } = require("./observabilidade/versao");
 const app = express();
 
 app.disable("x-powered-by");
+// Render, Vercel e Docker ficam atrás de um proxy: confia no primeiro salto para ler o IP real (limite por IP).
+app.set("trust proxy", 1);
 // Request id, log estruturado e métricas de cada requisição.
 app.use(middlewareRequisicoes);
 
