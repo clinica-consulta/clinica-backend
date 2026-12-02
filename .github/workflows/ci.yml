@@ -26,8 +26,8 @@ jobs:
     name: Lint e dependências
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -41,7 +41,7 @@ jobs:
     name: Detecção de segredos
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Gitleaks em todo o histórico
@@ -60,8 +60,8 @@ jobs:
     env:
       MONGODB_URI_TESTE: mongodb://127.0.0.1:27017/gestao-consultas-teste
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -82,7 +82,7 @@ jobs:
             sed -n '/start of coverage report/,/end of coverage report/p' resultado-testes.txt | grep -E "all files|file  " || true
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: resultado-testes
@@ -92,8 +92,8 @@ jobs:
     name: Qualidade dos dados e análise
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
@@ -102,7 +102,7 @@ jobs:
         run: npm run dados:validar
       - name: Dados tratados para a análise
         run: npm run dados:analise-preparar
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -112,7 +112,7 @@ jobs:
         run: python analise/analise_atendimentos.py
       - name: Relatório no resumo do pipeline
         run: sed 's#](graficos/#](https://github.com/${{ github.repository }}/raw/${{ github.sha }}/analise/resultados/graficos/#g' analise/resultados/relatorio.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: analise-de-dados
           path: analise/resultados/
@@ -127,15 +127,15 @@ jobs:
     outputs:
       versao: ${{ steps.versao.outputs.versao }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Versão (package.json) e commit
         id: versao
         run: |
           echo "versao=$(node -p 'require("./package.json").version')" >> "$GITHUB_OUTPUT"
           echo "curto=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
-      - uses: docker/setup-buildx-action@v3
+      - uses: docker/setup-buildx-action@v4
       - name: Build
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           load: true
