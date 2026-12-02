@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.*
+!.env.example
+.git
+.github
+.impeccable
+coverage
+tests
+docs
+analise
+*.md
+*.log

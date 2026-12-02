@@ -5,10 +5,12 @@ services:
     runtime: node
     plan: free
     region: virginia
-    buildCommand: npm install
+    # npm ci instala exatamente o package-lock.json (build reproduzível), sem as ferramentas de desenvolvimento.
+    buildCommand: npm ci --omit=dev
     # O setup cria o que faltar (clínica, convênios, especialidades e logins iniciais) e não apaga nada.
     startCommand: npm run setup && npm start
-    healthCheckPath: /
+    # Health check com versão, commit e estado do banco. Se falhar, o Render não troca a versão no ar.
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_VERSION
         value: "22"
@@ -20,6 +22,11 @@ services:
         sync: false
       - key: JWT_SECRET
         generateValue: true
+      # Token dos sensores da clínica (telemetria). Gerado pelo Render, nunca fica no código.
+      - key: DISPOSITIVO_TOKEN
+        generateValue: true
+      - key: LOG_LEVEL
+        value: info
       - key: JWT_EXPIRES_IN
         value: 8h
       - key: SENHA_PADRAO
