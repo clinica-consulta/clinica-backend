@@ -198,13 +198,13 @@ const carregarRegistros = async ({ fonte = "todas", de, ate, especialidade } = {
     if (fonte === "historico" || fonte === "todas") {
         const filtro = {};
         if (de || ate) filtro.dataConsulta = filtroData;
-        if (especialidade) filtro.especialidade = especialidade;
+        if (especialidade) filtro.especialidade = { $eq: String(especialidade) };
         lista.push(...(await RegistroAtendimento.find(filtro).lean()));
     }
     if (fonte === "sistema" || fonte === "todas") {
         const filtro = {};
         if (de || ate) filtro.data = filtroData;
-        if (especialidade) filtro.especialidade = especialidade;
+        if (especialidade) filtro.especialidade = { $eq: String(especialidade) };
         lista.push(...(await registrosDoSistema(filtro)));
     }
     return lista;

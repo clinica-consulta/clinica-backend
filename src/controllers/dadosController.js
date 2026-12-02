@@ -72,8 +72,13 @@ const qualidade = async (_req, res) => {
     });
 };
 
+// Cada filtro precisa ser texto simples: ?especialidade[$ne]=x chegaria como objeto e viraria operador do MongoDB.
 const lerFiltros = (query) => {
-    const { de, ate, especialidade } = query;
+    for (const campo of ["de", "ate", "especialidade", "fonte"]) {
+        if (query[campo] !== undefined && typeof query[campo] !== "string") throw new AppError(`Filtro ${campo} inválido`, 400);
+    }
+    const { de, ate } = query;
+    const especialidade = query.especialidade?.trim().slice(0, 80);
     const fonte = query.fonte || "todas";
     if ((de && !DATA.test(de)) || (ate && !DATA.test(ate))) throw new AppError("Use as datas no formato AAAA-MM-DD", 400);
     if (de && ate && de > ate) throw new AppError("A data inicial deve ser anterior à final", 400);

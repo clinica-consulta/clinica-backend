@@ -175,6 +175,11 @@ describe("indicadores pela API", () => {
         assert.equal((await api().get("/api/indicadores?de=2026-08-01&ate=2026-07-01").set(como("admin"))).status, 400);
     });
 
+    it("recusa filtro que não é texto simples (proteção contra injeção NoSQL)", async () => {
+        assert.equal((await api().get("/api/indicadores?especialidade=Cardiologia&especialidade=Pediatria").set(como("admin"))).status, 400);
+        assert.equal((await api().get("/api/dados/atendimentos.csv?de=2026-01-01&de=2026-02-01").set(como("admin"))).status, 400);
+    });
+
     it("exporta os dados tratados em CSV", async () => {
         const resposta = await api().get("/api/dados/atendimentos.csv?fonte=historico&especialidade=Pediatria").set(como("admin"));
         assert.equal(resposta.status, 200);
