@@ -1,0 +1,70 @@
+# Monitoramento sintético: a cada 3 horas consulta o health check da API e a página do site.
+# Se falhar, abre uma issue "Incidente" (alerta para a equipe, que recebe e-mail do GitHub).
+# Quando volta ao normal, comenta e fecha a issue aberta.
+name: Monitoramento
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verificar:
+    name: Health check da produção
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consulta API e site (com espera pela inicialização do plano grátis)
+        id: verificacao
+        run: |
+          verificar() {
+            for tentativa in 1 2 3 4; do
+              CODIGO=$(curl -s -o resposta.txt -w '%{http_code}' --max-time 90 "$1" || echo 000)
+              if [ "$CODIGO" = "200" ]; then echo "ok"; return 0; fi
+              sleep 20
+            done
+            echo "$CODIGO"; return 1
+          }
+          API=$(verificar https://clinica-senai-api.onrender.com/api/health) || true
+          cp resposta.txt health.json 2>/dev/null || true
+          SITE=$(verificar https://gestao-consultas.vercel.app) || true
+          echo "api=$API" >> "$GITHUB_OUTPUT"
+          echo "site=$SITE" >> "$GITHUB_OUTPUT"
+          {
+            echo "| Serviço | Resultado |"
+            echo "|---|---|"
+            echo "| API /api/health | $API |"
+            echo "| Site | $SITE |"
+            echo ""
+            echo '```json'
+            cat health.json 2>/dev/null || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Abre ou fecha o incidente
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          API: ${{ steps.verificacao.outputs.api }}
+          SITE: ${{ steps.verificacao.outputs.site }}
+        run: |
+          ABERTA=$(gh issue list --state open --search "in:title Incidente: produção fora do ar" --json number -q '.[0].number')
+          if [ "$API" = "ok" ] && [ "$SITE" = "ok" ]; then
+            if [ -n "$ABERTA" ]; then
+              gh issue close "$ABERTA" --comment "Serviço normalizado em $(date -u +%FT%TZ). Execução: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            fi
+            exit 0
+          fi
+          CORPO="API: $API | Site: $SITE
+
+          Detectado em $(date -u +%FT%TZ) pelo monitoramento. Execução: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+
+          Siga o procedimento de diagnóstico em docs/operacao.md."
+          if [ -n "$ABERTA" ]; then
+            gh issue comment "$ABERTA" --body "$CORPO"
+          else
+            gh issue create --title "Incidente: produção fora do ar" --body "$CORPO"
+          fi
+          exit 1
