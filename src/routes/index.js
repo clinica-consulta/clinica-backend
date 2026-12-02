@@ -25,5 +25,7 @@ rotas.use("/pagamentos", require("./pagamentoRoutes"));
 // Saúde e métricas (observabilidade).
 rotas.get("/health", saude.health);
 rotas.get("/metricas", autenticar, permitir("administrador"), saude.metricas);
+// Sensores da clínica (extensão opcional de automação).
+rotas.use("/telemetria", require("./telemetriaRoutes"));
 
 module.exports = rotas;
