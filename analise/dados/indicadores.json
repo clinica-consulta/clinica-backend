@@ -1,0 +1,332 @@
+{
+  "periodo": {
+    "de": "2026-06-01",
+    "ate": "2026-11-30"
+  },
+  "totais": {
+    "total": 2779,
+    "realizadas": 2232,
+    "faltas": 333,
+    "canceladas": 214,
+    "absenteismo": 13,
+    "cancelamento": 7.7
+  },
+  "indicadores": [
+    {
+      "chave": "taxa_absenteismo",
+      "nome": "Taxa de absenteísmo (faltas)",
+      "valor": 13,
+      "unidade": "%",
+      "formula": "faltas ÷ (realizadas + faltas) × 100",
+      "numerador": 333,
+      "denominador": 2565,
+      "meta": "≤ 15%",
+      "interpretacao": "De cada 100 consultas encerradas, 13 pacientes faltaram: dentro da meta de 15%."
+    },
+    {
+      "chave": "taxa_cancelamento",
+      "nome": "Taxa de cancelamento",
+      "valor": 7.7,
+      "unidade": "%",
+      "formula": "canceladas ÷ total de consultas × 100",
+      "numerador": 214,
+      "denominador": 2779,
+      "interpretacao": "7.7% das consultas foram canceladas. Cancelamentos liberam horário para a lista de espera; faltas não."
+    },
+    {
+      "chave": "antecedencia_media",
+      "nome": "Antecedência média do agendamento",
+      "valor": 9.2,
+      "unidade": "dias",
+      "formula": "média(data da consulta − data do agendamento)",
+      "numerador": 25494,
+      "denominador": 2779,
+      "interpretacao": "Em média, o paciente marca 9.2 dias antes. Agendamentos muito antecipados tendem a ter mais faltas (ver tabela por antecedência)."
+    },
+    {
+      "chave": "efeito_confirmacao",
+      "nome": "Redução de faltas com a confirmação de presença",
+      "valor": 17.2,
+      "unidade": "p.p.",
+      "formula": "absenteísmo de quem não confirmou − absenteísmo de quem confirmou",
+      "numerador": 23.8,
+      "denominador": 6.6,
+      "interpretacao": "Quem confirmou faltou 6.6% das vezes; quem não confirmou, 23.8%. Diferença de 17.2 pontos percentuais a favor da confirmação."
+    },
+    {
+      "chave": "receita_perdida_faltas",
+      "nome": "Receita particular perdida com faltas",
+      "valor": 27660,
+      "unidade": "R$",
+      "formula": "soma do valor das consultas particulares com status Não compareceu",
+      "numerador": 27660,
+      "denominador": 210360,
+      "interpretacao": "Foram R$ 27660.00 que deixaram de entrar por faltas, contra R$ 182700.00 recebidos em consultas particulares realizadas."
+    }
+  ],
+  "porEspecialidade": [
+    {
+      "especialidade": "Psiquiatria",
+      "total": 170,
+      "realizadas": 127,
+      "faltas": 34,
+      "canceladas": 9,
+      "absenteismo": 21.1,
+      "cancelamento": 5.3
+    },
+    {
+      "especialidade": "Dermatologia",
+      "total": 253,
+      "realizadas": 194,
+      "faltas": 45,
+      "canceladas": 14,
+      "absenteismo": 18.8,
+      "cancelamento": 5.5
+    },
+    {
+      "especialidade": "Oftalmologia",
+      "total": 200,
+      "realizadas": 153,
+      "faltas": 33,
+      "canceladas": 14,
+      "absenteismo": 17.7,
+      "cancelamento": 7
+    },
+    {
+      "especialidade": "Endocrinologia",
+      "total": 149,
+      "realizadas": 115,
+      "faltas": 23,
+      "canceladas": 11,
+      "absenteismo": 16.7,
+      "cancelamento": 7.4
+    },
+    {
+      "especialidade": "Ortopedia",
+      "total": 218,
+      "realizadas": 171,
+      "faltas": 29,
+      "canceladas": 18,
+      "absenteismo": 14.5,
+      "cancelamento": 8.3
+    },
+    {
+      "especialidade": "Cardiologia",
+      "total": 300,
+      "realizadas": 243,
+      "faltas": 34,
+      "canceladas": 23,
+      "absenteismo": 12.3,
+      "cancelamento": 7.7
+    },
+    {
+      "especialidade": "Clínica geral",
+      "total": 613,
+      "realizadas": 500,
+      "faltas": 70,
+      "canceladas": 43,
+      "absenteismo": 12.3,
+      "cancelamento": 7
+    },
+    {
+      "especialidade": "Otorrinolaringologia",
+      "total": 117,
+      "realizadas": 94,
+      "faltas": 13,
+      "canceladas": 10,
+      "absenteismo": 12.1,
+      "cancelamento": 8.5
+    },
+    {
+      "especialidade": "Urologia",
+      "total": 94,
+      "realizadas": 74,
+      "faltas": 8,
+      "canceladas": 12,
+      "absenteismo": 9.8,
+      "cancelamento": 12.8
+    },
+    {
+      "especialidade": "Pediatria",
+      "total": 309,
+      "realizadas": 254,
+      "faltas": 21,
+      "canceladas": 34,
+      "absenteismo": 7.6,
+      "cancelamento": 11
+    },
+    {
+      "especialidade": "Neurologia",
+      "total": 118,
+      "realizadas": 98,
+      "faltas": 8,
+      "canceladas": 12,
+      "absenteismo": 7.5,
+      "cancelamento": 10.2
+    },
+    {
+      "especialidade": "Ginecologia",
+      "total": 238,
+      "realizadas": 209,
+      "faltas": 15,
+      "canceladas": 14,
+      "absenteismo": 6.7,
+      "cancelamento": 5.9
+    }
+  ],
+  "porMes": [
+    {
+      "mes": "2026-06",
+      "total": 369,
+      "realizadas": 296,
+      "faltas": 47,
+      "canceladas": 26,
+      "absenteismo": 13.7,
+      "cancelamento": 7
+    },
+    {
+      "mes": "2026-07",
+      "total": 425,
+      "realizadas": 330,
+      "faltas": 55,
+      "canceladas": 40,
+      "absenteismo": 14.3,
+      "cancelamento": 9.4
+    },
+    {
+      "mes": "2026-08",
+      "total": 414,
+      "realizadas": 332,
+      "faltas": 44,
+      "canceladas": 38,
+      "absenteismo": 11.7,
+      "cancelamento": 9.2
+    },
+    {
+      "mes": "2026-09",
+      "total": 486,
+      "realizadas": 385,
+      "faltas": 68,
+      "canceladas": 33,
+      "absenteismo": 15,
+      "cancelamento": 6.8
+    },
+    {
+      "mes": "2026-10",
+      "total": 539,
+      "realizadas": 439,
+      "faltas": 62,
+      "canceladas": 38,
+      "absenteismo": 12.4,
+      "cancelamento": 7.1
+    },
+    {
+      "mes": "2026-11",
+      "total": 546,
+      "realizadas": 450,
+      "faltas": 57,
+      "canceladas": 39,
+      "absenteismo": 11.2,
+      "cancelamento": 7.1
+    }
+  ],
+  "porDiaSemana": [
+    {
+      "dia": 1,
+      "nome": "Segunda",
+      "total": 577,
+      "realizadas": 467,
+      "faltas": 73,
+      "canceladas": 37,
+      "absenteismo": 13.5,
+      "cancelamento": 6.4
+    },
+    {
+      "dia": 2,
+      "nome": "Terça",
+      "total": 549,
+      "realizadas": 443,
+      "faltas": 60,
+      "canceladas": 46,
+      "absenteismo": 11.9,
+      "cancelamento": 8.4
+    },
+    {
+      "dia": 3,
+      "nome": "Quarta",
+      "total": 547,
+      "realizadas": 455,
+      "faltas": 51,
+      "canceladas": 41,
+      "absenteismo": 10.1,
+      "cancelamento": 7.5
+    },
+    {
+      "dia": 4,
+      "nome": "Quinta",
+      "total": 552,
+      "realizadas": 433,
+      "faltas": 70,
+      "canceladas": 49,
+      "absenteismo": 13.9,
+      "cancelamento": 8.9
+    },
+    {
+      "dia": 5,
+      "nome": "Sexta",
+      "total": 554,
+      "realizadas": 434,
+      "faltas": 79,
+      "canceladas": 41,
+      "absenteismo": 15.4,
+      "cancelamento": 7.4
+    }
+  ],
+  "porAntecedencia": [
+    {
+      "faixa": "0-2 dias",
+      "total": 799,
+      "realizadas": 697,
+      "faltas": 56,
+      "canceladas": 46,
+      "absenteismo": 7.4,
+      "cancelamento": 5.8
+    },
+    {
+      "faixa": "3-7 dias",
+      "total": 875,
+      "realizadas": 725,
+      "faltas": 91,
+      "canceladas": 59,
+      "absenteismo": 11.2,
+      "cancelamento": 6.7
+    },
+    {
+      "faixa": "8-14 dias",
+      "total": 571,
+      "realizadas": 465,
+      "faltas": 77,
+      "canceladas": 29,
+      "absenteismo": 14.2,
+      "cancelamento": 5.1
+    },
+    {
+      "faixa": "15+ dias",
+      "total": 534,
+      "realizadas": 345,
+      "faltas": 109,
+      "canceladas": 80,
+      "absenteismo": 24,
+      "cancelamento": 15
+    }
+  ],
+  "alertas": [
+    {
+      "tipo": "absenteismo_alto",
+      "especialidade": "Psiquiatria",
+      "valor": 21.1,
+      "limite": 20,
+      "mensagem": "Psiquiatria: 21.1% de faltas (limite 20%) em 161 consultas encerradas."
+    }
+  ]
+}
