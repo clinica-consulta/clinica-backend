@@ -1,0 +1,30 @@
+{
+  "registros_validos": 2779,
+  "linhas_rejeitadas": 76,
+  "taxa_rejeicao_%": 2.7,
+  "ausentes_%": {
+    "idadePaciente": 4.1,
+    "confirmouPresenca": 0.0
+  },
+  "absenteismo_%": 13.0,
+  "cancelamento_%": 7.7,
+  "p_valor_confirmacao": 1.1496035049286471e-35,
+  "p_valor_antecedencia": 1.2452472758215193e-15,
+  "modelo": {
+    "amostras_treino": 1795,
+    "amostras_teste": 770,
+    "auc_teste": 0.725,
+    "razoes_de_chance": {
+      "antecedencia_7_dias": 1.4,
+      "confirmou_presenca": 0.24,
+      "idade_10_anos": 0.86
+    }
+  },
+  "conferencia_api": {
+    "api_absenteismo": 13,
+    "python_absenteismo": 13.0,
+    "api_cancelamento": 7.7,
+    "python_cancelamento": 7.7,
+    "ok": true
+  }
+}

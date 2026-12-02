@@ -2,6 +2,7 @@ const { describe, it, before, after } = require("node:test");
 const assert = require("node:assert/strict");
 const request = require("supertest");
 
+process.env.NODE_ENV = process.env.NODE_ENV || "test";
 process.env.JWT_SECRET = process.env.JWT_SECRET || "segredo-dos-testes";
 process.env.SENHA_PADRAO = "123456";
 
@@ -647,7 +648,7 @@ describe("exclusão de paciente", () => {
         assert.equal(criado.status, 201, JSON.stringify(criado.body));
         const outra = await Consulta.findOne({ "pagamento.status": "Pago" }).lean();
         assert.ok(outra, "precisa de uma consulta paga nos testes anteriores");
-        const { _id, codigo, ...copia } = outra;
+        const { _id, codigo: _codigo, ...copia } = outra;
         await Consulta.create({ ...copia, codigo: `T${Date.now()}`, paciente: criado.body.id, data: "2020-01-01" });
 
         const resposta = await api().delete(`/api/pacientes/${criado.body.id}`).set(como("recepcao"));

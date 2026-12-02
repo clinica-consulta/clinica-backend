@@ -1,0 +1,1614 @@
+id_registro;origem;data_agendamento;data_consulta;hora;especialidade;convenio;canal;idade_paciente;confirmou_presenca;status;valor
+PLA-00001;planilha-recepcao;18/08/2026;01/09/2026;15:30;Oftalmologia;Unimed;Portal;53;não;Não compareceu;0
+PLA-00002;planilha-recepcao;02/08/2026;01/09/2026;10:00;Neurologia;Unimed;Recepção;49;não;Realizada;0
+PLA-00003;planilha-recepcao;31/08/2026;01/09/2026;15:00;Ginecologia;Particular;Telefone;63;não;Realizada;R$ 260,00
+PLA-00004;planilha-recepcao;27/08/2026;01/09/2026;13:30;Endocrinologia;Bradesco Saúde;Portal;38;sim;realizada;0
+PLA-00005;planilha-recepcao;30/08/2026;01/09/2026;09:30;Cardiologia;SulAmérica;Portal;30;não;Cancelada;0
+PLA-00006;planilha-recepcao;25/08/2026;01/09/2026;14:30;Oftalmologia;Unimed;Portal;57;sim;Realizada;0
+PLA-00007;planilha-recepcao;27/08/2026;01/09/2026;13:00;Pediatria;Bradesco Saúde;Portal;1;sim;Realizada;0
+PLA-00008;planilha-recepcao;29/08/2026;01/09/2026;17:30;Clínica geral;SulAmérica;Portal;;sim;Realizada;0
+PLA-00009;planilha-recepcao;29/08/2026;01/09/2026;14:30;Clínica geral;Amil;Recepção;41;não;Realizada;0
+PLA-00010;planilha-recepcao;18/08/2026;01/09/2026;08:00;Neurologia;SulAmérica;Recepção;61;sim;Realizada;0
+PLA-00011;planilha-recepcao;22/08/2026;01/09/2026;15:30;Pediatria;Particular;Portal;4;sim;Remarcada?;R$ 220,00
+PLA-00012;planilha-recepcao;29/08/2026;01/09/2026;08:30;Cardiologia;Particular;Recepção;73;sim;Realizada;R$ 320,00
+PLA-00013;planilha-recepcao;01/09/2026;01/09/2026;10:30;Pediatria;Bradesco Saúde;Portal;9;sim;Realizada;0
+PLA-00014;planilha-recepcao;25/08/2026;01/09/2026;13:00;Cardiologia;Hapvida;Portal;79;não;Realizada;0
+PLA-00015;planilha-recepcao;22/08/2026;01/09/2026;09:30;Endocrinologia;Unimed;Portal;54;sim;Realizada;0
+PLA-00016;planilha-recepcao;29/08/2026;01/09/2026;15:00;Pediatria;Unimed;Portal;0;sim;Realizada;0
+PLA-00017;planilha-recepcao;27/08/2026;01/09/2026;13:00;Pediatria;Bradesco Saúde;Portal;11;sim;Realizada;0
+PLA-00018;planilha-recepcao;30/08/2026;01/09/2026;14:30;Neurologia;Unimed;Telefone;51;sim;Realizada;0
+PLA-00019;planilha-recepcao;29/08/2026;01/09/2026;14:30;Ortopedia;Particular;Portal;26;não;Realizada;R$ 300,00
+PLA-00020;planilha-recepcao;30/08/2026;01/09/2026;15:00;Ginecologia;Amil;Portal;32;sim;Realizada;0
+PLA-00021;planilha-recepcao;25/08/2026;01/09/2026;17:00;Psiquiatria;Particular;Portal;46;sim;Realizada;R$ 380,00
+PLA-00022;planilha-recepcao;22/08/2026;01/09/2026;11:30;Oftalmologia;Particular;Portal;46;sim;Realizada;R$ 250,00
+PLA-00023;planilha-recepcao;26/08/2026;02/09/2026;10:00;Cardiologia;SulAmérica;Telefone;30;sim;Realizada;0
+PLA-00024;planilha-recepcao;12/08/2026;02/09/2026;09:00;Oftalmologia;Particular;Portal;52;não;Realizada;R$ 250,00
+PLA-00025;planilha-recepcao;03/08/2026;02/09/2026;16:30;Neurologia;Amil;Portal;;não;Cancelada;0
+PLA-00026;planilha-recepcao;28/08/2026;02/09/2026;16:00;Oftalmologia;SulAmérica;Telefone;62;não;Cancelada;0
+PLA-00027;planilha-recepcao;28/08/2026;02/09/2026;08:00;Clínica geral;Particular;Portal;66;sim;Realizada;R$ 180,00
+PLA-00028;planilha-recepcao;19/08/2026;02/09/2026;15:00;Endocrinologia;Particular;Portal;28;sim;Realizada;R$ 300,00
+PLA-00029;planilha-recepcao;01/09/2026;02/09/2026;13:30;Urologia;Unimed;Recepção;73;não;Realizada;0
+PLA-00030;planilha-recepcao;19/08/2026;02/09/2026;16:00;Endocrinologia;Unimed;Recepção;43;não;Realizada;0
+PLA-00031;planilha-recepcao;01/09/2026;02/09/2026;15:00;Neurologia;Particular;Telefone;31;sim;Realizada;R$ 350,00
+PLA-00032;planilha-recepcao;02/09/2026;02/09/2026;13:30;Ginecologia;Bradesco Saúde;Recepção;62;não;Realizada;0
+PLA-00033;planilha-recepcao;23/08/2026;02/09/2026;14:00;Oftalmologia;Unimed;Portal;30;não;Realizada;0
+PLA-00034;planilha-recepcao;03/08/2026;02/09/2026;14:00;Clínica geral;Porto Saúde;Recepção;;não;Realizada;0
+PLA-00035;planilha-recepcao;19/08/2026;02/09/2026;15:30;Ortopedia;Hapvida;Recepção;63;sim;Realizada;0
+PLA-00036;planilha-recepcao;19/08/2026;02/09/2026;09:30;Psiquiatria;Unimed;Telefone;80;sim;Realizada;0
+PLA-00037;planilha-recepcao;01/09/2026;02/09/2026;14:00;Cardiologia;Particular;Portal;84;sim;Realizada;R$ 320,00
+PLA-00038;planilha-recepcao;26/08/2026;02/09/2026;15:00;Ortopedia;SulAmérica;Portal;51;sim;Realizada;0
+PLA-00039;planilha-recepcao;23/08/2026;02/09/2026;14:00;Cardiologia;SulAmérica;Portal;40;não;Realizada;0
+PLA-00040;planilha-recepcao;02/09/2026;02/09/2026;08:30;Clínica geral;Particular;Telefone;21;sim;Realizada;R$ 180,00
+PLA-00041;planilha-recepcao;19/08/2026;02/09/2026;09:00;Urologia;Porto Saúde;Portal;61;não;Realizada;0
+PLA-00042;planilha-recepcao;01/09/2026;02/09/2026;11:30;Endocrinologia;Particular;Portal;45;sim;Realizada;R$ 300,00
+PLA-00043;planilha-recepcao;28/08/2026;02/09/2026;16:00;Pediatria;Unimed;Recepção;1;sim;Realizada;0
+PLA-00044;planilha-recepcao;03/08/2026;02/09/2026;15:30;Ortopedia;Amil;Portal;37;sim;Realizada;0
+PLA-00045;planilha-recepcao;19/08/2026;02/09/2026;15:00;Otorrinolaringologia;Particular;Recepção;24;sim;Realizada;R$ 270,00
+PLA-00046;planilha-recepcao;26/08/2026;02/09/2026;11:00;Clínica geral;Unimed;Recepção;18;não;Realizada;0
+PLA-00047;planilha-recepcao;01/09/2026;02/09/2026;14:30;Clínica geral;Particular;Portal;34;sim;Realizada;R$ 180,00
+PLA-00048;planilha-recepcao;29/08/2026;03/09/2026;11:30;Endocrinologia;Bradesco Saúde;Portal;78;não;Realizada;0
+PLA-00049;planilha-recepcao;01/09/2026;03/09/2026;13:00;Endocrinologia;Unimed;Recepção;36;sim;Realizada;0
+PLA-00050;planilha-recepcao;27/08/2026;03/09/2026;16:30;Cardiologia;Unimed;Telefone;82;sim;Realizada;0
+PLA-00051;planilha-recepcao;13/08/2026;03/09/2026;11:30;Pediatria;Bradesco Saúde;Recepção;;não;Realizada;0
+PLA-00052;planilha-recepcao;31/08/2026;03/09/2026;17:30;Psiquiatria;Particular;Recepção;55;sim;Realizada;R$ 380,00
+PLA-00053;planilha-recepcao;04/08/2026;03/09/2026;11:00;Dermatologia;Unimed;Portal;60;sim;Realizada;0
+PLA-00054;planilha-recepcao;31/08/2026;03/09/2026;11:00;Ortopedia;Amil;Recepção;79;não;Realizada;0
+PLA-00055;planilha-recepcao;24/08/2026;03/09/2026;08:30;Dermatologia;Particular;Portal;33;sim;Realizada;R$ 280,00
+PLA-00056;planilha-recepcao;04/08/2026;03/09/2026;11:30;Ortopedia;SulAmérica;Recepção;;não;Não compareceu;0
+PLA-00057;planilha-recepcao;03/09/2026;03/09/2026;08:00;Neurologia;SulAmérica;Recepção;54;sim;Realizada;0
+PLA-00058;planilha-recepcao;13/08/2026;03/09/2026;10:30;Psiquiatria;Particular;Telefone;38;não;Não compareceu;R$ 380,00
+PLA-00059;planilha-recepcao;04/08/2026;03/09/2026;14:00;Ortopedia;SulAmérica;Telefone;67;não;Não compareceu;0
+PLA-00060;planilha-recepcao;01/09/2026;03/09/2026;11:30;Clínica geral;Particular;Portal;20;não;Realizada;R$ 180,00
+PLA-00061;planilha-recepcao;08/09/2026;03/09/2026;17:30;Ginecologia;Particular;Recepção;35;não;Realizada;R$ 260,00
+PLA-00062;planilha-recepcao;27/08/2026;03/09/2026;09:00;Pediatria;Unimed;Portal;4;sim;Realizada;0
+PLA-00063;planilha-recepcao;27/08/2026;03/09/2026;08:00;Oftalmologia;Particular;Telefone;45;não;Não compareceu;R$ 250,00
+PLA-00064;planilha-recepcao;24/08/2026;03/09/2026;08:30;Pediatria;Unimed;Recepção;11;sim;Realizada;0
+PLA-00065;planilha-recepcao;29/08/2026;03/09/2026;15:00;Oftalmologia;Bradesco Saúde;Recepção;30;sim;Realizada;0
+PLA-00066;planilha-recepcao;29/08/2026;03/09/2026;11:30;Ortopedia;Unimed;Portal;82;sim;Realizada;0
+PLA-00067;planilha-recepcao;02/09/2026;03/09/2026;17:30;Urologia;Particular;site;74;não;Cancelada;R$ 290,00
+PLA-00068;planilha-recepcao;04/08/2026;03/09/2026;15:00;Clínica geral;SulAmérica;Recepção;65;não;Realizada;0
+PLA-00069;planilha-recepcao;20/08/2026;03/09/2026;13:00;Dermatologia;SulAmérica;Telefone;23;sim;Realizada;0
+PLA-00070;planilha-recepcao;24/08/2026;03/09/2026;14:00;Otorrinolaringologia;Unimed;telefone;65;sim;Realizada;0
+PLA-00071;planilha-recepcao;31/08/2026;03/09/2026;11:00;Cardiologia;Unimed;Portal;81;não;Realizada;0
+PLA-00072;planilha-recepcao;01/09/2026;03/09/2026;15:30;Cardiologia;Particular;Portal;33;sim;Realizada;R$ 320,00
+PLA-00073;planilha-recepcao;02/09/2026;04/09/2026;10:00;Dermatologia;Bradesco Saúde;Recepção;41;não;;0
+PLA-00074;planilha-recepcao;04/09/2026;04/09/2026;17:30;Cardiologia;Unimed;Recepção;85;não;Realizada;0
+PLA-00075;planilha-recepcao;28/08/2026;04/09/2026;13:00;Psiquiatria;Particular;Portal;47;não;Realizada;R$ 380,00
+PLA-00076;planilha-recepcao;25/08/2026;04/09/2026;14:30;Pediatria;Unimed;Portal;13;sim;Realizada;0
+PLA-00077;planilha-recepcao;14/08/2026;04/09/2026;14:00;Neurologia;Particular;Portal;51;sim;Realizada;R$ 350,00
+PLA-00078;planilha-recepcao;02/09/2026;04/09/2026;17:00;Pediatria;Unimed;Telefone;15;sim;Realizada;0
+PLA-00079;planilha-recepcao;14/08/2026;04/09/2026;08:30;Dermatologia;Unimed;Telefone;87;não;Não compareceu;0
+PLA-00080;planilha-recepcao;25/08/2026;04/09/2026;09:30;Oftalmologia;SulAmérica;Portal;26;sim;Realizada;0
+PLA-00081;planilha-recepcao;04/09/2026;04/09/2026;15:30;Otorrinolaringologia;Unimed;Portal;77;não;Realizada;0
+PLA-00082;planilha-recepcao;14/08/2026;04/09/2026;13:30;Clínica geral;Bradesco Saúde;Recepção;43;sim;realizada;0
+PLA-00083;planilha-recepcao;21/08/2026;04/09/2026;17:30;Psiquiatria;Bradesco Saúde;site;18;não;Não compareceu;0
+PLA-00084;planilha-recepcao;25/08/2026;04/09/2026;15:30;Dermatologia;Bradesco Saúde;Portal;45;não;Não compareceu;0
+PLA-00085;planilha-recepcao;28/08/2026;04/09/2026;08:30;Pediatria;Particular;Telefone;;sim;Realizada;R$ 220,00
+PLA-00086;planilha-recepcao;28/08/2026;04/09/2026;10:30;Psiquiatria;Amil;Recepção;45;não;Não compareceu;0
+PLA-00087;planilha-recepcao;28/08/2026;04/09/2026;11:00;Cardiologia;Particular;Portal;41;sim;Realizada;R$ 320,00
+PLA-00088;planilha-recepcao;02/09/2026;04/09/2026;10:30;Dermatologia;Bradesco Saúde;Portal;21;sim;Realizada;0
+PLA-00089;planilha-recepcao;25/08/2026;04/09/2026;15:00;Endocrinologia;Particular;Recepção;56;não;Cancelada;R$ 300,00
+PLA-00090;planilha-recepcao;25/08/2026;04/09/2026;08:30;Psiquiatria;Amil;Recepção;52;sim;Realizada;0
+PLA-00091;planilha-recepcao;01/09/2026;04/09/2026;15:30;Dermatologia;Bradesco Saúde;Portal;35;sim;Realizada;0
+PLA-00092;planilha-recepcao;14/08/2026;04/09/2026;17:00;Cardiologia;SulAmérica;Portal;68;não;Realizada;0
+PLA-00093;planilha-recepcao;04/09/2026;04/09/2026;13:00;Endocrinologia;Bradesco Saúde;Recepção;67;sim;Realizada;0
+PLA-00094;planilha-recepcao;28/08/2026;04/09/2026;08:00;Ginecologia;Amil;Recepção;79;sim;Realizada;0
+PLA-00095;planilha-recepcao;02/09/2026;04/09/2026;15:30;Pediatria;Unimed;Portal;11;sim;Realizada;0
+PLA-00096;planilha-recepcao;04/09/2026;04/09/2026;11:00;Urologia;SulAmérica;Recepção;55;sim;Realizada;0
+PLA-00097;planilha-recepcao;02/09/2026;04/09/2026;11:30;Clínica geral;Bradesco Saúde;Portal;43;sim;Realizada;0
+PLA-00098;planilha-recepcao;08/08/2026;07/09/2026;11:30;Psiquiatria;SulAmérica;Recepção;23;não;Não compareceu;0
+PLA-00099;planilha-recepcao;08/08/2026;07/09/2026;11:30;Clínica geral;Unimed;Portal;66;não;Realizada;0
+PLA-00100;planilha-recepcao;28/08/2026;07/09/2026;14:00;Clínica geral;Particular;Recepção;39;sim;Realizada;R$ 180,00
+PLA-00101;planilha-recepcao;05/09/2026;07/09/2026;10:00;Clínica geral;Amil;Portal;65;não;Realizada;0
+PLA-00102;planilha-recepcao;06/09/2026;07/09/2026;16:30;Pediatria;Particular;Portal;13;sim;Realizada;R$ 220,00
+PLA-00103;planilha-recepcao;24/08/2026;07/09/2026;16:30;Clínica geral;Particular;Portal;45;sim;Realizada;R$ 180,00
+PLA-00104;planilha-recepcao;31/08/2026;07/09/2026;16:30;Ginecologia;Bradesco Saúde;Portal;24;não;Cancelada;0
+PLA-00105;planilha-recepcao;02/09/2026;07/09/2026;17:00;Psiquiatria;Hapvida;Recepção;82;sim;Realizada;0
+PLA-00106;planilha-recepcao;07/09/2026;07/09/2026;09:00;Cardiologia;SulAmérica;Portal;76;sim;Realizada;0
+PLA-00107;planilha-recepcao;06/09/2026;07/09/2026;15:30;Clínica geral;Unimed;Telefone;28;sim;Realizada;0
+PLA-00108;planilha-recepcao;28/08/2026;07/09/2026;09:00;Clínica geral;Bradesco Saúde;Portal;86;sim;Realizada;0
+PLA-00109;planilha-recepcao;24/08/2026;07/09/2026;11:00;Pediatria;SulAmérica;Recepção;13;não;Cancelada;0
+PLA-00110;planilha-recepcao;05/09/2026;07/09/2026;13:30;Pediatria;Particular;Telefone;10;não;Realizada;R$ 220,00
+PLA-00111;planilha-recepcao;06/09/2026;07/09/2026;16:00;Clínica geral;Hapvida;Telefone;64;sim;Realizada;0
+PLA-00112;planilha-recepcao;28/08/2026;07/09/2026;17:00;Ortopedia;Particular;Portal;39;sim;Não compareceu;R$ 300,00
+PLA-00113;planilha-recepcao;05/09/2026;07/09/2026;11:30;Clínica geral;Particular;Portal;80;sim;Realizada;R$ 180,00
+PLA-00114;planilha-recepcao;04/09/2026;07/09/2026;09:00;Pediatria;Amil;Recepção;8;sim;Realizada;0
+PLA-00115;planilha-recepcao;04/09/2026;07/09/2026;15:30;Cardiologia;Particular;Recepção;32;não;Realizada;R$ 320,00
+PLA-00116;planilha-recepcao;28/08/2026;07/09/2026;08:30;Pediatria;SulAmérica;Telefone;16;não;Realizada;0
+PLA-00117;planilha-recepcao;08/08/2026;07/09/2026;08:00;Otorrinolaringologia;SulAmérica;Portal;;sim;Realizada;0
+PLA-00118;planilha-recepcao;06/09/2026;07/09/2026;16:30;Clínica geral;SulAmérica;Portal;26;sim;Realizada;0
+PLA-00119;planilha-recepcao;17/08/2026;07/09/2026;11:00;Ortopedia;Particular;Telefone;30;não;Realizada;R$ 300,00
+PLA-00120;planilha-recepcao;01/09/2026;08/09/2026;13:30;Oftalmologia;Porto Saúde;Portal;41;sim;Não compareceu;0
+PLA-00121;planilha-recepcao;18/08/2026;08/09/2026;11:30;Dermatologia;Particular;Telefone;72;não;Realizada;R$ 280,00
+PLA-00122;planilha-recepcao;01/09/2026;08/09/2026;08:00;Clínica geral;Bradesco Saúde;Portal;83;sim;Realizada;0
+PLA-00123;planilha-recepcao;09/08/2026;08/09/2026;11:30;Psiquiatria;Hapvida;Recepção;54;não;Não compareceu;0
+PLA-00124;planilha-recepcao;07/09/2026;08/09/2026;16:30;Psiquiatria;Hapvida;Portal;25;não;Não compareceu;0
+PLA-00125;planilha-recepcao;03/09/2026;08/09/2026;16:00;Pediatria;SulAmérica;Portal;7;não;Realizada;0
+PLA-00126;planilha-recepcao;18/08/2026;08/09/2026;10:30;Clínica geral;Unimed;Telefone;49;sim;Realizada;0
+PLA-00127;planilha-recepcao;18/08/2026;08/09/2026;11:00;Dermatologia;Porto Saúde;Portal;73;não;Realizada;0
+PLA-00128;planilha-recepcao;03/09/2026;08/09/2026;11:30;Clínica geral;Unimed;Portal;46;sim;Realizada;0
+PLA-00129;planilha-recepcao;06/09/2026;08/09/2026;16:00;Cardiologia;SulAmérica;Telefone;68;sim;Realizada;0
+PLA-00130;planilha-recepcao;06/09/2026;08/09/2026;10:30;Cardiologia;Particular;Portal;37;não;Não compareceu;R$ 320,00
+PLA-00131;planilha-recepcao;05/09/2026;08/09/2026;16:00;Psiquiatria;Amil;Portal;35;sim;Realizada;0
+PLA-00132;planilha-recepcao;06/09/2026;08/09/2026;11:30;Clínica geral;Bradesco Saúde;Telefone;57;sim;Realizada;0
+PLA-00133;planilha-recepcao;05/09/2026;08/09/2026;13:00;Pediatria;Amil;Recepção;13;não;Realizada;0
+PLA-00134;planilha-recepcao;29/08/2026;08/09/2026;17:00;Cardiologia;Bradesco Saúde;Portal;32;sim;Realizada;0
+PLA-00135;planilha-recepcao;01/09/2026;08/09/2026;11:00;Psiquiatria;Particular;Portal;40;sim;Realizada;R$ 380,00
+PLA-00136;planilha-recepcao;03/09/2026;08/09/2026;13:30;Psiquiatria;SulAmérica;Recepção;71;não;Cancelada;0
+PLA-00137;planilha-recepcao;18/08/2026;08/09/2026;17:30;Dermatologia;Particular;Recepção;24;não;Não compareceu;R$ 280,00
+PLA-00138;planilha-recepcao;08/09/2026;08/09/2026;16:30;Pediatria;Particular;Portal;2;sim;Realizada;R$ 220,00
+PLA-00139;planilha-recepcao;07/09/2026;08/09/2026;08:30;Ortopedia;Particular;Portal;20;não;Cancelada;R$ 300,00
+PLA-00140;planilha-recepcao;06/09/2026;08/09/2026;11:00;Pediatria;Unimed;Recepção;10;sim;Realizada;0
+PLA-00141;planilha-recepcao;06/09/2026;08/09/2026;08:30;Cardiologia;Bradesco Saúde;Telefone;40;não;Realizada;0
+PLA-00142;planilha-recepcao;18/08/2026;08/09/2026;17:00;Oftalmologia;Unimed;Telefone;33;sim;Realizada;0
+PLA-00143;planilha-recepcao;10/08/2026;09/09/2026;16:30;Otorrinolaringologia;Particular;Telefone;71;não;Realizada;R$ 270,00
+PLA-00144;planilha-recepcao;19/08/2026;09/09/2026;16:00;Clínica geral;Porto Saúde;Telefone;85;sim;Realizada;0
+PLA-00145;planilha-recepcao;04/09/2026;09/09/2026;13:30;Psiquiatria;Unimed;Recepção;74;sim;Realizada;0
+PLA-00146;planilha-recepcao;02/09/2026;09/09/2026;14:00;Pediatria;Particular;Portal;6;sim;Realizada;R$ 220,00
+PLA-00147;planilha-recepcao;04/09/2026;09/09/2026;13:00;Dermatologia;Porto Saúde;Telefone;60;sim;Realizada;0
+PLA-00148;planilha-recepcao;04/09/2026;09/09/2026;15:00;Urologia;Particular;Portal;39;sim;Realizada;R$ 290,00
+PLA-00149;planilha-recepcao;06/09/2026;09/09/2026;08:30;Urologia;Particular;Telefone;69;sim;Realizada;R$ 290,00
+PLA-00150;planilha-recepcao;19/08/2026;09/09/2026;17:30;Cardiologia;Unimed;Telefone;54;sim;Realizada;0
+PLA-00151;planilha-recepcao;06/09/2026;09/09/2026;15:00;Oftalmologia;Particular;Recepção;37;sim;Realizada;R$ 250,00
+PLA-00152;planilha-recepcao;09/09/2026;09/09/2026;13:00;Urologia;Particular;Recepção;78;não;Realizada;R$ 290,00
+PLA-00153;planilha-recepcao;04/09/2026;09/09/2026;09:30;Clínica geral;Particular;Telefone;78;sim;Realizada;R$ 180,00
+PLA-00154;planilha-recepcao;09/09/2026;09/09/2026;15:00;Dermatologia;Unimed;Portal;49;não;Realizada;0
+PLA-00155;planilha-recepcao;02/09/2026;09/09/2026;15:30;Ginecologia;Bradesco Saúde;Portal;70;sim;Realizada;0
+PLA-00156;planilha-recepcao;08/09/2026;09/09/2026;16:30;Neurologia;Amil;Recepção;53;sim;Realizada;0
+PLA-00157;planilha-recepcao;06/09/2026;09/09/2026;08:00;Ortopedia;Unimed;Portal;61;não;Não compareceu;0
+PLA-00158;planilha-recepcao;06/09/2026;09/09/2026;08:30;Oftalmologia;SulAmérica;Portal;82;sim;Realizada;0
+PLA-00159;planilha-recepcao;07/09/2026;09/09/2026;17:00;Clínica geral;Amil;Recepção;34;sim;Realizada;0
+PLA-00160;planilha-recepcao;06/09/2026;09/09/2026;17:30;Otorrinolaringologia;Porto Saúde;Recepção;57;não;Cancelada;0
+PLA-00161;planilha-recepcao;04/09/2026;09/09/2026;09:30;Neurologia;Particular;Telefone;84;não;Não compareceu;R$ 350,00
+PLA-00162;planilha-recepcao;02/09/2026;09/09/2026;09:00;Dermatologia;Unimed;Telefone;45;sim;Realizada;0
+PLA-00163;planilha-recepcao;04/09/2026;09/09/2026;17:00;Neurologia;Particular;Recepção;;não;Realizada;R$ 350,00
+PLA-00164;planilha-recepcao;06/09/2026;09/09/2026;10:30;Clínica geral;Particular;Recepção;38;não;Realizada;R$ 180,00
+PLA-00165;planilha-recepcao;30/08/2026;09/09/2026;10:30;Clínica geral;Bradesco Saúde;Portal;28;não;Cancelada;0
+PLA-00166;planilha-recepcao;04/09/2026;09/09/2026;17:00;Pediatria;Bradesco Saúde;Recepção;10;não;Não compareceu;0
+PLA-00167;planilha-recepcao;08/09/2026;09/09/2026;13:30;Urologia;Particular;Portal;64;sim;Realizada;R$ 290,00
+PLA-00168;planilha-recepcao;07/09/2026;10/09/2026;17:00;Cardiologia;SulAmérica;Portal;61;sim;Realizada;0
+PLA-00169;planilha-recepcao;05/09/2026;10/09/2026;14:00;Ortopedia;Hapvida;Recepção;61;não;Realizada;0
+PLA-00170;planilha-recepcao;05/09/2026;10/09/2026;08:00;Otorrinolaringologia;Bradesco Saúde;Telefone;20;não;Cancelada;0
+PLA-00171;planilha-recepcao;10/09/2026;10/09/2026;14:30;Psiquiatria;Unimed;Recepção;31;não;Realizada;0
+PLA-00172;planilha-recepcao;31/08/2026;10/09/2026;11:00;Dermatologia;Unimed;Recepção;61;não;Realizada;0
+PLA-00173;planilha-recepcao;20/08/2026;10/09/2026;10:00;Clínica geral;Porto Saúde;Telefone;23;sim;Realizada;0
+PLA-00174;planilha-recepcao;27/08/2026;10/09/2026;13:30;Psiquiatria;Particular;Telefone;82;sim;Realizada;R$ 380,00
+PLA-00175;planilha-recepcao;09/09/2026;10/09/2026;13:00;Endocrinologia;Bradesco Saúde;Recepção;34;sim;Realizada;0
+PLA-00176;planilha-recepcao;09/09/2026;10/09/2026;16:30;Oftalmologia;Unimed;Recepção;22;sim;Realizada;0
+PLA-00177;planilha-recepcao;07/09/2026;10/09/2026;08:30;Clínica geral;Particular;Recepção;18;sim;Realizada;R$ 180,00
+PLA-00178;planilha-recepcao;03/09/2026;10/09/2026;09:30;Clínica geral;Bradesco Saúde;Portal;35;sim;Realizada;0
+PLA-00179;planilha-recepcao;07/09/2026;10/09/2026;14:00;Neurologia;Amil;Portal;76;sim;Realizada;0
+PLA-00180;planilha-recepcao;09/09/2026;10/09/2026;08:00;Psiquiatria;Hapvida;Portal;47;sim;Realizada;0
+PLA-00181;planilha-recepcao;10/09/2026;10/09/2026;15:30;Clínica geral;Bradesco Saúde;Portal;81;sim;Realizada;0
+PLA-00182;planilha-recepcao;05/09/2026;10/09/2026;17:00;Urologia;Amil;Telefone;32;não;Realizada;0
+PLA-00183;planilha-recepcao;05/09/2026;10/09/2026;09:30;Clínica geral;Hapvida;Recepção;;não;Não compareceu;0
+PLA-00184;planilha-recepcao;03/09/2026;10/09/2026;11:00;Oftalmologia;Unimed;Portal;77;não;Realizada;0
+PLA-00185;planilha-recepcao;05/09/2026;10/09/2026;11:00;Otorrinolaringologia;Particular;Portal;33;sim;Realizada;R$ 270,00
+PLA-00186;planilha-recepcao;20/08/2026;10/09/2026;15:30;Ortopedia;Amil;Portal;86;sim;Não compareceu;0
+PLA-00187;planilha-recepcao;08/09/2026;10/09/2026;16:30;Clínica geral;Particular;Recepção;;não;Cancelada;R$ 180,00
+PLA-00188;planilha-recepcao;10/09/2026;10/09/2026;09:30;Oftalmologia;Unimed;Portal;;sim;Realizada;0
+PLA-00189;planilha-recepcao;20/08/2026;10/09/2026;13:00;Clínica geral;Bradesco Saúde;Portal;38;não;Realizada;0
+PLA-00190;planilha-recepcao;03/09/2026;10/09/2026;14:30;Oftalmologia;Unimed;Telefone;45;não;Cancelada;0
+PLA-00191;planilha-recepcao;31/08/2026;10/09/2026;13:30;Otorrinolaringologia;Unimed;Telefone;31;não;Realizada;0
+PLA-00192;planilha-recepcao;09/09/2026;11/09/2026;11:30;Ortopedia;Bradesco Saúde;Portal;79;sim;Realizada;0
+PLA-00193;planilha-recepcao;04/09/2026;11/09/2026;09:30;Oftalmologia;Unimed;Portal;22;sim;Realizada;0
+PLA-00194;planilha-recepcao;11/09/2026;11/09/2026;16:00;Clínica geral;Amil;Recepção;69;sim;Realizada;0
+PLA-00195;planilha-recepcao;10/09/2026;11/09/2026;03:15;Urologia;Particular;Portal;35;sim;Realizada;R$ 290,00
+PLA-00196;planilha-recepcao;04/09/2026;11/09/2026;17:30;Ortopedia;Unimed;Telefone;49;sim;Realizada;0
+PLA-00197;planilha-recepcao;11/09/2026;11/09/2026;15:30;Cardiologia;Hapvida;Telefone;75;sim;Realizada;0
+PLA-00198;planilha-recepcao;04/09/2026;11/09/2026;03:15;Pediatria;Bradesco Saúde;Recepção;10;sim;Realizada;0
+PLA-00199;planilha-recepcao;21/08/2026;11/09/2026;13:00;Ginecologia;Particular;Portal;27;não;Cancelada;R$ 260,00
+PLA-00200;planilha-recepcao;12/08/2026;11/09/2026;15:30;Endocrinologia;Bradesco Saúde;Telefone;74;não;Não compareceu;0
+PLA-00201;planilha-recepcao;10/09/2026;11/09/2026;08:00;Neurologia;Particular;Recepção;75;não;Realizada;R$ 350,00
+PLA-00202;planilha-recepcao;21/08/2026;11/09/2026;10:00;Clínica geral;Unimed;Telefone;31;não;Não compareceu;0
+PLA-00203;planilha-recepcao;28/08/2026;11/09/2026;09:00;Dermatologia;Bradesco Saúde;Portal;18;sim;Não compareceu;0
+PLA-00204;planilha-recepcao;06/09/2026;11/09/2026;14:00;Clínica geral;Particular;Portal;69;sim;Realizada;R$ 180,00
+PLA-00205;planilha-recepcao;21/08/2026;11/09/2026;14:30;Clínica geral;Bradesco Saúde;Telefone;32;sim;Realizada;0
+PLA-00206;planilha-recepcao;04/09/2026;11/09/2026;14:30;Ortopedia;SulAmérica;Recepção;24;sim;Não compareceu;0
+PLA-00207;planilha-recepcao;01/09/2026;11/09/2026;11:30;Clínica geral;Unimed;Telefone;73;não;Não compareceu;0
+PLA-00208;planilha-recepcao;21/08/2026;11/09/2026;13:00;Pediatria;Amil;site;4;sim;Realizada;0
+PLA-00209;planilha-recepcao;12/08/2026;11/09/2026;08:30;Oftalmologia;Bradesco Saúde;Telefone;31;não;Não compareceu;0
+PLA-00210;planilha-recepcao;21/08/2026;11/09/2026;09:00;Dermatologia;Bradesco Saúde;Portal;18;não;Não compareceu;0
+PLA-00211;planilha-recepcao;11/09/2026;11/09/2026;08:00;Ginecologia;Unimed;Portal;20;sim;Realizada;0
+PLA-00212;planilha-recepcao;31/08/2026;14/09/2026;10:00;Pediatria;SulAmérica;Telefone;;não;Realizada;0
+PLA-00213;planilha-recepcao;13/09/2026;14/09/2026;15:30;Pediatria;Bradesco Saúde;Recepção;0;não;Realizada;0
+PLA-00214;planilha-recepcao;13/09/2026;14/09/2026;15:00;Clínica geral;Bradesco Saúde;Recepção;73;não;Realizada;0
+PLA-00215;planilha-recepcao;12/09/2026;14/09/2026;15:30;Pediatria;Particular;Portal;13;não;Realizada;R$ 220,00
+PLA-00216;planilha-recepcao;07/09/2026;14/09/2026;11:30;Pediatria;Bradesco Saúde;Recepção;12;sim;Realizada;0
+PLA-00217;planilha-recepcao;12/09/2026;14/09/2026;15:30;Urologia;Particular;Portal;37;não;Realizada;R$ 290,00
+PLA-00218;planilha-recepcao;07/09/2026;14/09/2026;08:30;Neurologia;Bradesco Saúde;Portal;69;não;Realizada;0
+PLA-00219;planilha-recepcao;07/09/2026;14/09/2026;08:00;Clínica geral;Amil;Portal;50;sim;Realizada;0
+PLA-00220;planilha-recepcao;12/09/2026;14/09/2026;09:00;Dermatologia;Porto Saúde;Portal;82;sim;Realizada;0
+PLA-00221;planilha-recepcao;11/09/2026;14/09/2026;17:00;Clínica geral;Amil;Telefone;37;não;Realizada;0
+PLA-00222;planilha-recepcao;04/09/2026;14/09/2026;14:30;Dermatologia;Amil;Telefone;36;sim;Não compareceu;0
+PLA-00223;planilha-recepcao;14/09/2026;14/09/2026;11:00;Clínica geral;Bradesco Saúde;Recepção;72;não;Cancelada;0
+PLA-00224;planilha-recepcao;15/08/2026;14/09/2026;08:30;Clínica geral;Bradesco Saúde;Portal;56;sim;Realizada;0
+PLA-00225;planilha-recepcao;11/09/2026;14/09/2026;13:30;Pediatria;Particular;Telefone;15;não;Realizada;R$ 220,00
+PLA-00226;planilha-recepcao;14/09/2026;14/09/2026;08:30;Oftalmologia;Unimed;Portal;82;não;Não compareceu;0
+PLA-00227;planilha-recepcao;15/08/2026;14/09/2026;17:30;Dermatologia;Porto Saúde;Recepção;25;não;Realizada;0
+PLA-00228;planilha-recepcao;07/09/2026;14/09/2026;15:30;Oftalmologia;Bradesco Saúde;Recepção;40;sim;Realizada;0
+PLA-00229;planilha-recepcao;13/09/2026;14/09/2026;15:30;Clínica geral;Amil;Portal;71;sim;Não compareceu;0
+PLA-00230;planilha-recepcao;04/09/2026;14/09/2026;11:00;Psiquiatria;Particular;Portal;65;sim;Realizada;R$ 380,00
+PLA-00231;planilha-recepcao;31/08/2026;14/09/2026;16:00;Ortopedia;Particular;Portal;36;sim;Realizada;R$ 300,00
+PLA-00232;planilha-recepcao;01/09/2026;15/09/2026;17:30;Clínica geral;Particular;Portal;84;sim;Realizada;R$ 180,00
+PLA-00233;planilha-recepcao;08/09/2026;15/09/2026;15:00;Clínica geral;Particular;Portal;34;não;Realizada;R$ 180,00
+PLA-00234;planilha-recepcao;01/09/2026;15/09/2026;14:30;Oftalmologia;SulAmérica;Portal;82;sim;Realizada;0
+PLA-00235;planilha-recepcao;10/09/2026;15/09/2026;15:00;Endocrinologia;Porto Saúde;Recepção;25;não;Realizada;0
+PLA-00236;planilha-recepcao;08/09/2026;15/09/2026;14:00;Psiquiatria;Hapvida;Portal;78;não;Realizada;0
+PLA-00237;planilha-recepcao;15/09/2026;15/09/2026;09:00;Urologia;Amil;Portal;50;sim;Realizada;0
+PLA-00238;planilha-recepcao;08/09/2026;15/09/2026;15:00;Pediatria;Unimed;Portal;1;sim;Realizada;0
+PLA-00239;planilha-recepcao;10/09/2026;15/09/2026;08:30;Dermatologia;Unimed;Portal;65;sim;Realizada;0
+PLA-00240;planilha-recepcao;14/09/2026;15/09/2026;08:30;Oftalmologia;SulAmérica;Recepção;22;não;Não compareceu;0
+PLA-00241;planilha-recepcao;10/09/2026;15/09/2026;15:30;Cardiologia;Unimed;Recepção;40;sim;Realizada;0
+PLA-00242;planilha-recepcao;16/08/2026;15/09/2026;13:00;Pediatria;Amil;Telefone;12;não;Realizada;0
+PLA-00243;planilha-recepcao;13/09/2026;15/09/2026;08:30;Ginecologia;Amil;Telefone;21;não;Realizada;0
+PLA-00244;planilha-recepcao;05/09/2026;15/09/2026;10:00;Pediatria;Porto Saúde;Recepção;11;sim;Realizada;0
+PLA-00245;planilha-recepcao;10/09/2026;15/09/2026;11:00;Dermatologia;SulAmérica;Telefone;56;não;Realizada;0
+PLA-00246;planilha-recepcao;16/08/2026;15/09/2026;17:00;Endocrinologia;Porto Saúde;Telefone;34;não;Realizada;0
+PLA-00247;planilha-recepcao;13/09/2026;15/09/2026;09:30;Oftalmologia;Particular;Telefone;47;sim;Realizada;R$ 250,00
+PLA-00248;planilha-recepcao;10/09/2026;15/09/2026;09:30;Cardiologia;Unimed;Telefone;63;não;Remarcada?;0
+PLA-00249;planilha-recepcao;16/08/2026;15/09/2026;16:00;Clínica geral;Porto Saúde;Recepção;;não;Não compareceu;0
+PLA-00250;planilha-recepcao;10/09/2026;15/09/2026;16:00;Urologia;Bradesco Saúde;Recepção;69;não;Não compareceu;0
+PLA-00251;planilha-recepcao;08/09/2026;15/09/2026;08:00;Oftalmologia;Amil;Portal;76;não;Não compareceu;0
+PLA-00252;planilha-recepcao;16/08/2026;15/09/2026;17:00;Ortopedia;Particular;Recepção;150;não;Realizada;R$ 300,00
+PLA-00253;planilha-recepcao;16/08/2026;15/09/2026;11:00;Clínica geral;Bradesco Saúde;Telefone;71;sim;Realizada;0
+PLA-00254;planilha-recepcao;01/09/2026;15/09/2026;13:30;Clínica geral;Unimed;Portal;24;sim;Realizada;0
+PLA-00255;planilha-recepcao;20/09/2026;15/09/2026;15:30;Clínica geral;Hapvida;Telefone;77;não;Realizada;0
+PLA-00256;planilha-recepcao;08/09/2026;15/09/2026;08:30;Clínica geral;Particular;Recepção;18;não;Realizada;R$ 180,00
+PLA-00257;planilha-recepcao;13/09/2026;16/09/2026;08:30;Clínica geral;Amil;Telefone;26;sim;Realizada;0
+PLA-00258;planilha-recepcao;11/09/2026;16/09/2026;14:00;Oftalmologia;Unimed;Recepção;28;talvez;Realizada;0
+PLA-00259;planilha-recepcao;17/08/2026;16/09/2026;08:30;Oftalmologia;SulAmérica;Portal;19;sim;Realizada;0
+PLA-00260;planilha-recepcao;26/08/2026;16/09/2026;17:30;Clínica geral;Bradesco Saúde;Recepção;28;sim;Realizada;0
+PLA-00261;planilha-recepcao;15/09/2026;16/09/2026;08:30;Clínica geral;Particular;Recepção;87;não;Realizada;R$ 180,00
+PLA-00262;planilha-recepcao;16/09/2026;16/09/2026;15:00;Cardiologia;Bradesco Saúde;Recepção;19;sim;Realizada;0
+PLA-00263;planilha-recepcao;11/09/2026;16/09/2026;08:00;Psiquiatria;SulAmérica;Recepção;61;não;Realizada;0
+PLA-00264;planilha-recepcao;15/09/2026;16/09/2026;14:30;Endocrinologia;Particular;Portal;76;sim;Realizada;R$ 300,00
+PLA-00265;planilha-recepcao;09/09/2026;16/09/2026;08:00;Oftalmologia;SulAmérica;Portal;63;sim;Realizada;0
+PLA-00266;planilha-recepcao;09/09/2026;16/09/2026;14:30;Cardiologia;Unimed;Portal;45;sim;Realizada;0
+PLA-00267;planilha-recepcao;02/09/2026;16/09/2026;10:00;Ortopedia;Unimed;Portal;79;sim;Realizada;0
+PLA-00268;planilha-recepcao;26/08/2026;16/09/2026;17:00;Cardiologia;SulAmérica;Portal;47;sim;Realizada;0
+PLA-00269;planilha-recepcao;09/09/2026;16/09/2026;14:00;Oftalmologia;Hapvida;Portal;47;sim;Realizada;0
+PLA-00270;planilha-recepcao;15/09/2026;16/09/2026;10:30;Clínica geral;Amil;Portal;25;não;Realizada;0
+PLA-00271;planilha-recepcao;09/09/2026;16/09/2026;14:00;Pediatria;Amil;Telefone;;sim;Realizada;0
+PLA-00272;planilha-recepcao;14/09/2026;16/09/2026;17:00;Clínica geral;Particular;Recepção;49;sim;Realizada;R$ 180,00
+PLA-00273;planilha-recepcao;17/08/2026;16/09/2026;08:30;Oftalmologia;Particular;Portal;30;não;Realizada;R$ 250,00
+PLA-00274;planilha-recepcao;26/08/2026;16/09/2026;08:00;Oftalmologia;SulAmérica;Portal;32;não;Realizada;0
+PLA-00275;planilha-recepcao;17/08/2026;16/09/2026;15:30;Endocrinologia;SulAmérica;Recepção;24;não;Não compareceu;0
+PLA-00276;planilha-recepcao;09/09/2026;16/09/2026;10:00;Pediatria;Amil;Recepção;7;não;Realizada;0
+PLA-00277;planilha-recepcao;13/09/2026;16/09/2026;11:00;Otorrinolaringologia;Unimed;Telefone;73;não;Realizada;0
+PLA-00278;planilha-recepcao;13/09/2026;16/09/2026;13:30;Urologia;Unimed;Portal;37;não;Cancelada;0
+PLA-00279;planilha-recepcao;11/09/2026;16/09/2026;16:30;Oftalmologia;Particular;Portal;29;não;Realizada;R$ 250,00
+PLA-00280;planilha-recepcao;17/08/2026;16/09/2026;15:00;Cardiologia;Bradesco Saúde;Portal;71;sim;Realizada;0
+PLA-00281;planilha-recepcao;14/09/2026;16/09/2026;17:00;Clínica geral;Bradesco Saúde;Telefone;76;sim;Realizada;0
+PLA-00282;planilha-recepcao;27/08/2026;17/09/2026;11:30;Dermatologia;SulAmérica;Recepção;58;não;Não compareceu;0
+PLA-00283;planilha-recepcao;10/09/2026;17/09/2026;10:00;Pediatria;Hapvida;Recepção;2;não;Realizada;0
+PLA-00284;planilha-recepcao;14/09/2026;17/09/2026;14:00;Pediatria;Porto Saúde;site;8;sim;Realizada;0
+PLA-00285;planilha-recepcao;16/09/2026;17/09/2026;14:00;Psiquiatria;Particular;Portal;34;sim;Realizada;R$ 380,00
+PLA-00286;planilha-recepcao;07/09/2026;17/09/2026;15:30;Ortopedia;Particular;Telefone;66;talvez;Realizada;R$ 300,00
+PLA-00287;planilha-recepcao;12/09/2026;17/09/2026;10:00;Ginecologia;Amil;Recepção;43;sim;Realizada;0
+PLA-00288;planilha-recepcao;27/08/2026;17/09/2026;10:30;Clínica geral;Particular;Portal;75;não;Cancelada;R$ 180,00
+PLA-00289;planilha-recepcao;18/08/2026;17/09/2026;11:30;Clínica geral;Amil;Telefone;34;não;Realizada;0
+PLA-00290;planilha-recepcao;15/09/2026;17/09/2026;15:30;Clínica geral;Particular;Recepção;28;sim;Não compareceu;R$ 180,00
+PLA-00291;planilha-recepcao;07/09/2026;17/09/2026;17:30;Oftalmologia;SulAmérica;Portal;24;não;Não compareceu;0
+PLA-00292;planilha-recepcao;14/09/2026;17/09/2026;13:00;Ginecologia;Unimed;site;43;sim;Realizada;0
+PLA-00293;planilha-recepcao;12/09/2026;17/09/2026;09:30;Oftalmologia;Particular;Portal;30;sim;Realizada;R$ 250,00
+PLA-00294;planilha-recepcao;27/08/2026;17/09/2026;08:00;Cardiologia;Unimed;Telefone;49;não;Não compareceu;0
+PLA-00295;planilha-recepcao;10/09/2026;17/09/2026;15:30;Clínica geral;Unimed;Recepção;45;não;Cancelada;0
+PLA-00296;planilha-recepcao;18/08/2026;17/09/2026;08:00;Pediatria;Particular;Telefone;14;sim;Realizada;R$ 220,00
+PLA-00297;planilha-recepcao;03/09/2026;17/09/2026;15:30;Oftalmologia;Bradesco Saúde;Recepção;39;não;Realizada;0
+PLA-00298;planilha-recepcao;17/09/2026;17/09/2026;10:30;Cardiologia;Bradesco Saúde;Portal;60;não;Realizada;0
+PLA-00299;planilha-recepcao;18/08/2026;17/09/2026;16:00;Ginecologia;Particular;Portal;27;sim;;R$ 260,00
+PLA-00300;planilha-recepcao;27/08/2026;17/09/2026;14:30;Ortopedia;Hapvida;Portal;23;sim;Realizada;0
+PLA-00301;planilha-recepcao;17/09/2026;17/09/2026;10:00;Psiquiatria;Unimed;Portal;58;sim;Não compareceu;0
+PLA-00302;planilha-recepcao;14/09/2026;17/09/2026;09:00;Cardiologia;SulAmérica;Telefone;27;não;Não compareceu;0
+PLA-00303;planilha-recepcao;16/09/2026;17/09/2026;09:30;Dermatologia;SulAmérica;Portal;47;sim;Realizada;0
+PLA-00304;planilha-recepcao;07/09/2026;17/09/2026;13:30;Dermatologia;Unimed;Portal;46;sim;Não compareceu;0
+PLA-00305;planilha-recepcao;13/09/2026;18/09/2026;08:00;Dermatologia;Particular;Portal;43;não;Realizada;R$ 280,00
+PLA-00306;planilha-recepcao;11/09/2026;18/09/2026;17:00;Cardiologia;Unimed;Portal;72;não;Realizada;0
+PLA-00307;planilha-recepcao;11/09/2026;18/09/2026;10:30;Clínica geral;Bradesco Saúde;Recepção;49;sim;Realizada;0
+PLA-00308;planilha-recepcao;19/08/2026;18/09/2026;16:00;Oftalmologia;Bradesco Saúde;Recepção;55;não;Não compareceu;0
+PLA-00309;planilha-recepcao;13/09/2026;18/09/2026;09:30;Clínica geral;Particular;Portal;82;não;Realizada;R$ 180,00
+PLA-00310;planilha-recepcao;08/09/2026;18/09/2026;13:30;Ginecologia;Unimed;Recepção;68;não;Realizada;0
+PLA-00311;planilha-recepcao;15/09/2026;18/09/2026;13:30;Pediatria;Unimed;Telefone;2;não;Não compareceu;0
+PLA-00312;planilha-recepcao;11/09/2026;18/09/2026;16:00;Endocrinologia;Particular;Portal;57;sim;Realizada;R$ 300,00
+PLA-00313;planilha-recepcao;11/09/2026;18/09/2026;15:30;Pediatria;SulAmérica;Portal;8;não;Cancelada;0
+PLA-00314;planilha-recepcao;13/09/2026;18/09/2026;15:00;Dermatologia;Amil;Recepção;77;não;Realizada;0
+PLA-00315;planilha-recepcao;13/09/2026;18/09/2026;17:30;Clínica geral;Particular;Telefone;59;não;Realizada;R$ 180,00
+PLA-00316;planilha-recepcao;15/09/2026;18/09/2026;09:00;Cardiologia;Amil;Portal;39;sim;Realizada;0
+PLA-00317;planilha-recepcao;17/09/2026;18/09/2026;09:30;Dermatologia;Particular;Telefone;29;sim;Realizada;R$ 280,00
+PLA-00318;planilha-recepcao;08/09/2026;18/09/2026;08:00;Neurologia;Particular;Telefone;85;sim;Realizada;R$ 350,00
+PLA-00319;planilha-recepcao;17/09/2026;18/09/2026;14:00;Clínica geral;Particular;Recepção;78;sim;Realizada;R$ 180,00
+PLA-00320;planilha-recepcao;16/09/2026;18/09/2026;16:30;Clínica geral;Particular;Portal;23;sim;Realizada;R$ 180,00
+PLA-00321;planilha-recepcao;13/09/2026;18/09/2026;08:00;Ginecologia;Porto Saúde;Portal;35;sim;Realizada;0
+PLA-00322;planilha-recepcao;11/09/2026;18/09/2026;11:00;Otorrinolaringologia;Porto Saúde;Recepção;49;não;Realizada;0
+PLA-00323;planilha-recepcao;11/09/2026;18/09/2026;08:30;Clínica geral;Unimed;Telefone;81;sim;Realizada;0
+PLA-00324;planilha-recepcao;11/09/2026;18/09/2026;13:30;Pediatria;Porto Saúde;Telefone;9;sim;Realizada;0
+PLA-00325;planilha-recepcao;16/09/2026;18/09/2026;08:00;Endocrinologia;Particular;Recepção;56;sim;Não compareceu;R$ 300,00
+PLA-00326;planilha-recepcao;18/09/2026;18/09/2026;08:00;Dermatologia;Unimed;Recepção;72;sim;Realizada;0
+PLA-00327;planilha-recepcao;19/08/2026;18/09/2026;15:00;Cardiologia;Bradesco Saúde;Portal;68;sim;Realizada;0
+PLA-00328;planilha-recepcao;17/09/2026;18/09/2026;16:00;Dermatologia;Unimed;Recepção;86;não;Não compareceu;0
+PLA-00329;planilha-recepcao;20/09/2026;21/09/2026;11:30;Clínica geral;Unimed;Portal;44;sim;Realizada;0
+PLA-00330;planilha-recepcao;16/09/2026;21/09/2026;11:30;Clínica geral;SulAmérica;Telefone;32;não;Realizada;0
+PLA-00331;planilha-recepcao;31/08/2026;21/09/2026;10:30;Clínica geral;Unimed;Portal;75;sim;Realizada;0
+PLA-00332;planilha-recepcao;21/09/2026;21/09/2026;13:30;Cardiologia;Particular;Telefone;77;não;Realizada;R$ 320,00
+PLA-00333;planilha-recepcao;14/09/2026;21/09/2026;16:30;Otorrinolaringologia;Unimed;Recepção;;não;Realizada;0
+PLA-00334;planilha-recepcao;31/08/2026;21/09/2026;15:00;Dermatologia;Particular;Portal;42;sim;Realizada;R$ 280,00
+PLA-00335;planilha-recepcao;11/09/2026;21/09/2026;08:30;Clínica geral;Unimed;Recepção;48;sim;Realizada;0
+PLA-00336;planilha-recepcao;11/09/2026;21/09/2026;08:30;Cardiologia;Porto Saúde;Portal;29;não;Cancelada;0
+PLA-00337;planilha-recepcao;19/09/2026;21/09/2026;09:00;Psiquiatria;Amil;Recepção;36;sim;Realizada;0
+PLA-00338;planilha-recepcao;16/09/2026;21/09/2026;17:00;Ginecologia;Unimed;Portal;30;sim;Remarcada?;0
+PLA-00339;planilha-recepcao;07/09/2026;21/09/2026;15:00;Clínica geral;Particular;Portal;40;não;Cancelada;R$ 180,00
+PLA-00340;planilha-recepcao;20/09/2026;21/09/2026;11:00;Clínica geral;Amil;Portal;75;não;Não compareceu;0
+PLA-00341;planilha-recepcao;20/09/2026;21/09/2026;11:00;Clínica geral;Particular;Recepção;75;não;Realizada;R$ 180,00
+PLA-00342;planilha-recepcao;14/09/2026;21/09/2026;13:00;Clínica geral;Hapvida;Portal;66;sim;Realizada;0
+PLA-00343;planilha-recepcao;16/09/2026;21/09/2026;14:00;Clínica geral;Bradesco Saúde;Portal;51;sim;Realizada;0
+PLA-00344;planilha-recepcao;18/09/2026;21/09/2026;17:00;Pediatria;Particular;Telefone;12;sim;Realizada;R$ 220,00
+PLA-00345;planilha-recepcao;19/09/2026;21/09/2026;16:30;Neurologia;Unimed;Recepção;19;não;Realizada;0
+PLA-00346;planilha-recepcao;31/08/2026;21/09/2026;17:30;Dermatologia;Porto Saúde;Recepção;76;não;Cancelada;0
+PLA-00347;planilha-recepcao;16/09/2026;21/09/2026;08:30;Clínica geral;Hapvida;Telefone;63;não;Não compareceu;0
+PLA-00348;planilha-recepcao;07/09/2026;21/09/2026;15:00;Psiquiatria;Bradesco Saúde;Portal;59;sim;Realizada;0
+PLA-00349;planilha-recepcao;21/09/2026;22/09/2026;15:30;Endocrinologia;Particular;Recepção;23;não;Realizada;R$ 300,00
+PLA-00350;planilha-recepcao;15/09/2026;22/09/2026;11:00;Ortopedia;Bradesco Saúde;Portal;28;sim;Realizada;0
+PLA-00351;planilha-recepcao;19/09/2026;22/09/2026;11:00;Oftalmologia;Unimed;Recepção;;não;Realizada;0
+PLA-00352;planilha-recepcao;20/09/2026;22/09/2026;16:30;Oftalmologia;Amil;Telefone;58;não;Realizada;0
+PLA-00353;planilha-recepcao;01/09/2026;22/09/2026;11:00;Dermatologia;Particular;Portal;18;sim;Realizada;R$ 280,00
+PLA-00354;planilha-recepcao;15/09/2026;22/09/2026;10:30;Ginecologia;Unimed;Telefone;47;não;Realizada;0
+PLA-00355;planilha-recepcao;01/09/2026;22/09/2026;08:30;Cardiologia;Unimed;Recepção;51;sim;Realizada;0
+PLA-00356;planilha-recepcao;15/09/2026;22/09/2026;11:00;Ortopedia;Particular;Portal;87;sim;Realizada;R$ 300,00
+PLA-00357;planilha-recepcao;01/09/2026;22/09/2026;17:30;Cardiologia;Amil;Recepção;32;não;Não compareceu;0
+PLA-00358;planilha-recepcao;17/09/2026;22/09/2026;17:00;Psiquiatria;Particular;Recepção;75;não;Realizada;R$ 380,00
+PLA-00359;planilha-recepcao;19/09/2026;22/09/2026;08:30;Psiquiatria;Unimed;Recepção;53;sim;Realizada;0
+PLA-00360;planilha-recepcao;23/08/2026;22/09/2026;08:00;Cardiologia;Particular;Portal;49;sim;Realizada;R$ 320,00
+PLA-00361;planilha-recepcao;21/09/2026;22/09/2026;10:00;Endocrinologia;Particular;site;77;não;Realizada;R$ 300,00
+PLA-00362;planilha-recepcao;15/09/2026;22/09/2026;17:00;Otorrinolaringologia;Particular;Recepção;59;sim;Realizada;R$ 270,00
+PLA-00363;planilha-recepcao;15/09/2026;22/09/2026;17:00;Psiquiatria;Hapvida;Telefone;78;não;Não compareceu;0
+PLA-00364;planilha-recepcao;08/09/2026;22/09/2026;16:00;Clínica geral;SulAmérica;Portal;27;sim;Realizada;0
+PLA-00365;planilha-recepcao;21/09/2026;22/09/2026;08:00;Psiquiatria;Particular;Portal;27;sim;Realizada;R$ 380,00
+PLA-00366;planilha-recepcao;08/09/2026;22/09/2026;15:00;Ginecologia;Hapvida;Recepção;50;sim;Realizada;0
+PLA-00367;planilha-recepcao;17/09/2026;22/09/2026;10:30;Dermatologia;Unimed;Recepção;79;não;Realizada;0
+PLA-00368;planilha-recepcao;17/09/2026;22/09/2026;17:30;Ginecologia;SulAmérica;Recepção;68;sim;Realizada;0
+PLA-00369;planilha-recepcao;08/09/2026;22/09/2026;13:00;Dermatologia;Amil;Portal;63;não;Cancelada;0
+PLA-00370;planilha-recepcao;09/09/2026;23/09/2026;08:30;Clínica geral;Bradesco Saúde;Recepção;35;não;Realizada;0
+PLA-00371;planilha-recepcao;18/09/2026;23/09/2026;08:30;Urologia;Particular;Recepção;23;não;Realizada;R$ 290,00
+PLA-00372;planilha-recepcao;02/09/2026;23/09/2026;15:00;Psiquiatria;Amil;Telefone;27;não;Não compareceu;0
+PLA-00373;planilha-recepcao;13/09/2026;23/09/2026;13:30;Neurologia;Bradesco Saúde;Recepção;67;não;Cancelada;0
+PLA-00374;planilha-recepcao;16/09/2026;23/09/2026;16:00;Urologia;Bradesco Saúde;Portal;55;sim;Realizada;0
+PLA-00375;planilha-recepcao;18/09/2026;23/09/2026;17:00;Ortopedia;Particular;Portal;87;sim;Realizada;R$ 300,00
+PLA-00376;planilha-recepcao;16/09/2026;23/09/2026;08:00;Dermatologia;Bradesco Saúde;Portal;70;sim;Realizada;0
+PLA-00377;planilha-recepcao;21/09/2026;23/09/2026;09:00;Ortopedia;Amil;Portal;70;não;Realizada;0
+PLA-00378;planilha-recepcao;23/09/2026;23/09/2026;08:30;Dermatologia;Particular;Portal;74;não;Realizada;R$ 280,00
+PLA-00379;planilha-recepcao;22/09/2026;23/09/2026;16:30;Neurologia;Hapvida;Portal;65;não;Realizada;0
+PLA-00380;planilha-recepcao;02/09/2026;23/09/2026;10:00;Endocrinologia;Bradesco Saúde;Portal;29;não;Não compareceu;0
+PLA-00381;planilha-recepcao;18/09/2026;23/09/2026;10:30;Cardiologia;Particular;Portal;69;não;Realizada;R$ 320,00
+PLA-00382;planilha-recepcao;02/09/2026;23/09/2026;17:00;Pediatria;Particular;Portal;0;não;Cancelada;R$ 220,00
+PLA-00383;planilha-recepcao;22/09/2026;23/09/2026;17:30;Clínica geral;Amil;Portal;59;sim;Realizada;0
+PLA-00384;planilha-recepcao;20/09/2026;23/09/2026;13:30;Cardiologia;Unimed;Portal;76;não;Realizada;0
+PLA-00385;planilha-recepcao;13/09/2026;23/09/2026;11:30;Clínica geral;SulAmérica;Recepção;76;não;Realizada;0
+PLA-00386;planilha-recepcao;13/09/2026;23/09/2026;13:30;Ortopedia;Bradesco Saúde;Portal;77;não;Realizada;0
+PLA-00387;planilha-recepcao;02/09/2026;23/09/2026;16:30;Otorrinolaringologia;Particular;Telefone;75;não;Cancelada;R$ 270,00
+PLA-00388;planilha-recepcao;16/09/2026;23/09/2026;11:30;Ginecologia;Unimed;Portal;39;não;Realizada;0
+PLA-00389;planilha-recepcao;22/09/2026;23/09/2026;14:00;Psiquiatria;Particular;Recepção;;sim;Não compareceu;R$ 380,00
+PLA-00390;planilha-recepcao;02/09/2026;23/09/2026;13:30;Cardiologia;Porto Saúde;Portal;75;não;Cancelada;0
+PLA-00391;planilha-recepcao;22/09/2026;24/09/2026;08:00;Clínica geral;Bradesco Saúde;Portal;26;sim;Realizada;0
+PLA-00392;planilha-recepcao;17/09/2026;24/09/2026;16:00;Clínica geral;SulAmérica;Recepção;;não;Realizada;0
+PLA-00393;planilha-recepcao;03/09/2026;24/09/2026;14:00;Clínica geral;SulAmérica;Portal;82;sim;Realizada;0
+PLA-00394;planilha-recepcao;14/09/2026;24/09/2026;16:30;Dermatologia;Unimed;Portal;81;sim;Realizada;0
+PLA-00395;planilha-recepcao;19/09/2026;24/09/2026;17:00;Ginecologia;Particular;Recepção;58;sim;Realizada;R$ 260,00
+PLA-00396;planilha-recepcao;19/09/2026;24/09/2026;14:30;Clínica geral;Particular;Telefone;53;sim;Realizada;R$ 180,00
+PLA-00397;planilha-recepcao;21/09/2026;24/09/2026;10:00;Endocrinologia;Particular;Telefone;36;sim;Realizada;R$ 300,00
+PLA-00398;planilha-recepcao;23/09/2026;24/09/2026;17:30;Neurologia;Particular;Recepção;59;sim;Realizada;R$ 350,00
+PLA-00399;planilha-recepcao;21/09/2026;24/09/2026;13:30;Ginecologia;Unimed;Recepção;;sim;Realizada;0
+PLA-00400;planilha-recepcao;22/09/2026;24/09/2026;17:30;Clínica geral;Bradesco Saúde;Portal;42;não;Cancelada;0
+PLA-00401;planilha-recepcao;14/09/2026;24/09/2026;10:30;Pediatria;Porto Saúde;Portal;3;sim;Realizada;0
+PLA-00402;planilha-recepcao;14/09/2026;24/09/2026;15:00;Endocrinologia;Particular;Telefone;;não;Realizada;R$ 300,00
+PLA-00403;planilha-recepcao;17/09/2026;24/09/2026;17:30;Neurologia;SulAmérica;Portal;66;sim;Realizada;0
+PLA-00404;planilha-recepcao;03/09/2026;24/09/2026;14:00;Oftalmologia;SulAmérica;Telefone;35;não;Cancelada;0
+PLA-00405;planilha-recepcao;14/09/2026;24/09/2026;08:00;Clínica geral;Bradesco Saúde;Telefone;56;sim;Realizada;0
+PLA-00406;planilha-recepcao;03/09/2026;24/09/2026;14:00;Oftalmologia;Amil;Portal;79;sim;Realizada;0
+PLA-00407;planilha-recepcao;25/08/2026;24/09/2026;08:30;Dermatologia;SulAmérica;Telefone;27;sim;Não compareceu;0
+PLA-00408;planilha-recepcao;19/09/2026;24/09/2026;08:00;Pediatria;Unimed;Portal;3;não;Realizada;0
+PLA-00409;planilha-recepcao;19/09/2026;24/09/2026;16:30;Clínica geral;SulAmérica;Telefone;52;sim;Realizada;0
+PLA-00410;planilha-recepcao;14/09/2026;24/09/2026;08:30;Cardiologia;SulAmérica;Portal;70;sim;Realizada;0
+PLA-00411;planilha-recepcao;11/09/2026;25/09/2026;09:00;Pediatria;Bradesco Saúde;Recepção;13;sim;Não compareceu;0
+PLA-00412;planilha-recepcao;18/09/2026;25/09/2026;10:30;Clínica geral;Particular;Portal;81;sim;Realizada;R$ 180,00
+PLA-00413;planilha-recepcao;11/09/2026;25/09/2026;08:00;Neurologia;Particular;Recepção;;sim;Realizada;R$ 350,00
+PLA-00414;planilha-recepcao;15/09/2026;25/09/2026;10:00;Otorrinolaringologia;Unimed;Portal;;sim;Realizada;0
+PLA-00415;planilha-recepcao;26/08/2026;25/09/2026;10:00;Clínica geral;Particular;Recepção;69;não;Realizada;R$ 180,00
+PLA-00416;planilha-recepcao;23/09/2026;25/09/2026;17:00;Clínica geral;Hapvida;Portal;70;sim;Realizada;0
+PLA-00417;planilha-recepcao;15/09/2026;25/09/2026;08:00;Psiquiatria;Unimed;Telefone;45;não;Realizada;0
+PLA-00418;planilha-recepcao;22/09/2026;25/09/2026;13:30;Clínica geral;Particular;Portal;48;sim;Realizada;R$ 180,00
+PLA-00419;planilha-recepcao;20/09/2026;25/09/2026;08:00;Otorrinolaringologia;Unimed;Recepção;32;não;Realizada;0
+PLA-00420;planilha-recepcao;20/09/2026;25/09/2026;09:30;Cardiologia;Amil;Recepção;75;não;Realizada;0
+PLA-00421;planilha-recepcao;25/09/2026;25/09/2026;10:00;Clínica geral;Particular;Recepção;54;não;Realizada;R$ 180,00
+PLA-00422;planilha-recepcao;22/09/2026;25/09/2026;11:00;Otorrinolaringologia;Particular;Portal;49;sim;Não compareceu;R$ 270,00
+PLA-00423;planilha-recepcao;11/09/2026;25/09/2026;11:30;Otorrinolaringologia;Amil;Telefone;65;não;;0
+PLA-00424;planilha-recepcao;15/09/2026;25/09/2026;13:30;Ginecologia;Particular;Recepção;75;sim;Realizada;R$ 260,00
+PLA-00425;planilha-recepcao;22/09/2026;25/09/2026;14:00;Dermatologia;Unimed;Recepção;150;sim;Realizada;0
+PLA-00426;planilha-recepcao;26/08/2026;25/09/2026;16:00;Clínica geral;Unimed;Recepção;;sim;Realizada;0
+PLA-00427;planilha-recepcao;20/09/2026;25/09/2026;15:30;Oftalmologia;Particular;Recepção;31;sim;Realizada;R$ 250,00
+PLA-00428;planilha-recepcao;20/09/2026;25/09/2026;16:30;Dermatologia;Unimed;Portal;39;não;Realizada;0
+PLA-00429;planilha-recepcao;26/08/2026;25/09/2026;17:00;Dermatologia;Hapvida;Portal;65;sim;Não compareceu;0
+PLA-00430;planilha-recepcao;22/09/2026;25/09/2026;08:30;Cardiologia;SulAmérica;Recepção;24;não;Realizada;0
+PLA-00431;planilha-recepcao;25/09/2026;25/09/2026;15:30;Pediatria;Particular;Telefone;;não;Não compareceu;R$ 220,00
+PLA-00432;planilha-recepcao;21/09/2026;28/09/2026;08:00;Pediatria;Unimed;Recepção;3;sim;Realizada;0
+PLA-00433;planilha-recepcao;14/09/2026;28/09/2026;09:00;Oftalmologia;Particular;Recepção;31;sim;Realizada;R$ 250,00
+PLA-00434;planilha-recepcao;18/09/2026;28/09/2026;08:00;Dermatologia;Particular;Recepção;62;não;Realizada;R$ 280,00
+PLA-00435;planilha-recepcao;25/09/2026;28/09/2026;17:00;Pediatria;Particular;Portal;1;não;Cancelada;R$ 220,00
+PLA-00436;planilha-recepcao;28/09/2026;28/09/2026;10:30;Urologia;Particular;Telefone;30;sim;Realizada;R$ 290,00
+PLA-00437;planilha-recepcao;26/09/2026;28/09/2026;15:30;Pediatria;Particular;Recepção;10;sim;Realizada;R$ 220,00
+PLA-00438;planilha-recepcao;28/09/2026;28/09/2026;09:00;Ortopedia;Particular;Recepção;47;sim;Realizada;R$ 300,00
+PLA-00439;planilha-recepcao;28/09/2026;28/09/2026;15:30;Pediatria;Particular;Portal;12;não;Realizada;R$ 220,00
+PLA-00440;planilha-recepcao;14/09/2026;28/09/2026;10:00;Clínica geral;Bradesco Saúde;Portal;56;sim;Realizada;0
+PLA-00441;planilha-recepcao;28/09/2026;28/09/2026;08:00;Psiquiatria;Particular;Portal;79;não;Realizada;R$ 380,00
+PLA-00442;planilha-recepcao;18/09/2026;28/09/2026;09:00;Psiquiatria;Unimed;Portal;45;não;Realizada;0
+PLA-00443;planilha-recepcao;23/09/2026;28/09/2026;09:30;Ginecologia;Bradesco Saúde;Telefone;42;não;Realizada;0
+PLA-00444;planilha-recepcao;07/09/2026;28/09/2026;08:30;Endocrinologia;Unimed;Telefone;65;sim;Realizada;0
+PLA-00445;planilha-recepcao;29/08/2026;28/09/2026;17:00;Ortopedia;Porto Saúde;Recepção;;não;Não compareceu;0
+PLA-00446;planilha-recepcao;14/09/2026;28/09/2026;08:30;Oftalmologia;Particular;Telefone;72;sim;Realizada;R$ 250,00
+PLA-00447;planilha-recepcao;21/09/2026;28/09/2026;10:00;Pediatria;Particular;Recepção;5;sim;Realizada;R$ 220,00
+PLA-00448;planilha-recepcao;27/09/2026;28/09/2026;15:30;Dermatologia;Unimed;Portal;32;sim;Realizada;0
+PLA-00449;planilha-recepcao;23/09/2026;28/09/2026;13:30;Ginecologia;Particular;Recepção;52;sim;Realizada;R$ 260,00
+PLA-00450;planilha-recepcao;29/08/2026;28/09/2026;11:30;Dermatologia;Unimed;Portal;66;sim;Não compareceu;0
+PLA-00451;planilha-recepcao;29/08/2026;28/09/2026;09:30;Endocrinologia;SulAmérica;Portal;49;sim;Não compareceu;0
+PLA-00452;planilha-recepcao;29/08/2026;28/09/2026;16:30;Psiquiatria;SulAmérica;Recepção;33;não;Não compareceu;0
+PLA-00453;planilha-recepcao;20/11/2026;15/01/2027;14:00;Cardiologia;Unimed;Recepção;24;sim;Realizada;0
+PLA-00454;planilha-recepcao;29/08/2026;28/09/2026;08:00;Cardiologia;SulAmérica;Telefone;57;não;Realizada;0
+PLA-00455;planilha-recepcao;29/08/2026;28/09/2026;13:30;Neurologia;Particular;Portal;;não;Realizada;R$ 350,00
+PLA-00456;planilha-recepcao;21/09/2026;28/09/2026;17:00;Cardiologia;Unimed;Portal;20;não;Realizada;0
+PLA-00457;planilha-recepcao;27/09/2026;29/09/2026;16:00;Clínica geral;Hapvida;Telefone;86;não;Cancelada;0
+PLA-00458;planilha-recepcao;27/09/2026;29/09/2026;15:30;Ginecologia;Porto Saúde;Recepção;38;sim;Realizada;0
+PLA-00459;planilha-recepcao;22/09/2026;29/09/2026;09:30;Dermatologia;Amil;Portal;26;sim;Realizada;0
+PLA-00460;planilha-recepcao;22/09/2026;29/09/2026;15:00;Pediatria;Unimed;Recepção;0;não;Realizada;0
+PLA-00461;planilha-recepcao;15/09/2026;29/09/2026;13:30;Pediatria;Hapvida;Portal;8;sim;Realizada;0
+PLA-00462;planilha-recepcao;19/09/2026;29/09/2026;17:00;Clínica geral;SulAmérica;Recepção;80;sim;Realizada;0
+PLA-00463;planilha-recepcao;29/09/2026;29/09/2026;09:30;Clínica geral;Unimed;Telefone;35;não;Não compareceu;0
+PLA-00464;planilha-recepcao;24/09/2026;29/09/2026;15:30;Clínica geral;Unimed;Recepção;83;sim;Realizada;0
+PLA-00465;planilha-recepcao;24/09/2026;29/09/2026;08:30;Endocrinologia;Unimed;Telefone;55;não;Realizada;0
+PLA-00466;planilha-recepcao;22/09/2026;29/09/2026;08:30;Clínica geral;Hapvida;Portal;73;não;Cancelada;0
+PLA-00467;planilha-recepcao;27/09/2026;29/09/2026;08:00;Clínica geral;Unimed;Telefone;20;sim;Não compareceu;0
+PLA-00468;planilha-recepcao;19/09/2026;29/09/2026;17:00;Psiquiatria;Amil;Recepção;69;não;Realizada;0
+PLA-00469;planilha-recepcao;24/09/2026;29/09/2026;11:30;Oftalmologia;Bradesco Saúde;Recepção;19;não;Realizada;0
+PLA-00470;planilha-recepcao;28/09/2026;29/09/2026;11:30;Endocrinologia;Particular;Telefone;61;sim;Realizada;R$ 300,00
+PLA-00471;planilha-recepcao;28/09/2026;29/09/2026;16:30;Endocrinologia;Particular;Portal;52;sim;Realizada;R$ 300,00
+PLA-00472;planilha-recepcao;15/09/2026;29/09/2026;08:00;Oftalmologia;Particular;Recepção;38;sim;Realizada;R$ 250,00
+PLA-00473;planilha-recepcao;27/09/2026;29/09/2026;15:30;Clínica geral;Unimed;Portal;33;sim;Realizada;0
+PLA-00474;planilha-recepcao;22/09/2026;29/09/2026;08:00;Cardiologia;SulAmérica;Telefone;75;sim;Realizada;0
+PLA-00475;planilha-recepcao;26/09/2026;29/09/2026;08:30;Psiquiatria;Particular;Portal;40;não;Realizada;R$ 380,00
+PLA-00476;planilha-recepcao;08/09/2026;29/09/2026;17:30;Cardiologia;Particular;Telefone;18;não;Realizada;R$ 320,00
+PLA-00477;planilha-recepcao;15/09/2026;29/09/2026;16:30;Clínica geral;Bradesco Saúde;Portal;;não;Realizada;0
+PLA-00478;planilha-recepcao;29/09/2026;29/09/2026;09:30;Oftalmologia;Bradesco Saúde;Telefone;20;sim;Realizada;0
+PLA-00479;planilha-recepcao;28/09/2026;29/09/2026;10:30;Psiquiatria;Particular;Recepção;46;não;Realizada;R$ 380,00
+PLA-00480;planilha-recepcao;15/09/2026;29/09/2026;17:30;Endocrinologia;Unimed;Recepção;54;não;Não compareceu;0
+PLA-00481;planilha-recepcao;30/09/2026;30/09/2026;16:30;Dermatologia;Unimed;Telefone;65;sim;Realizada;0
+PLA-00482;planilha-recepcao;20/09/2026;30/09/2026;13:30;Clínica geral;Bradesco Saúde;Portal;18;sim;Realizada;0
+PLA-00483;planilha-recepcao;23/09/2026;30/09/2026;10:00;Cardiologia;Particular;Recepção;59;sim;Realizada;R$ 320,00
+PLA-00484;planilha-recepcao;29/09/2026;30/09/2026;14:30;Cardiologia;Particular;Recepção;24;não;Realizada;R$ 320,00
+PLA-00485;planilha-recepcao;27/09/2026;30/09/2026;14:00;Clínica geral;SulAmérica;Portal;31;sim;Realizada;0
+PLA-00486;planilha-recepcao;29/09/2026;30/09/2026;09:30;Oftalmologia;Particular;Telefone;61;sim;Realizada;R$ 250,00
+PLA-00487;planilha-recepcao;09/09/2026;30/09/2026;17:30;Clínica geral;Unimed;Portal;62;sim;Realizada;0
+PLA-00488;planilha-recepcao;30/09/2026;30/09/2026;16:30;Pediatria;Unimed;Portal;4;sim;Realizada;0
+PLA-00489;planilha-recepcao;29/09/2026;30/09/2026;10:00;Neurologia;Amil;Recepção;72;sim;Realizada;0
+PLA-00490;planilha-recepcao;25/09/2026;30/09/2026;13:00;Ortopedia;Amil;Recepção;25;não;Realizada;0
+PLA-00491;planilha-recepcao;16/09/2026;30/09/2026;14:30;Oftalmologia;Porto Saúde;Portal;59;sim;Realizada;0
+PLA-00492;planilha-recepcao;16/09/2026;30/09/2026;13:30;Oftalmologia;SulAmérica;Telefone;32;sim;Realizada;0
+PLA-00493;planilha-recepcao;29/09/2026;30/09/2026;08:30;Otorrinolaringologia;Unimed;Portal;70;não;Não compareceu;0
+PLA-00494;planilha-recepcao;29/09/2026;30/09/2026;11:30;Cardiologia;Amil;Telefone;82;sim;Realizada;0
+PLA-00495;planilha-recepcao;09/09/2026;30/09/2026;10:30;Cardiologia;Porto Saúde;Recepção;56;sim;Realizada;0
+PLA-00496;planilha-recepcao;28/09/2026;30/09/2026;09:30;Psiquiatria;Bradesco Saúde;Telefone;60;sim;Realizada;0
+PLA-00497;planilha-recepcao;30/09/2026;30/09/2026;17:00;Ginecologia;Hapvida;Portal;56;sim;Realizada;0
+PLA-00498;planilha-recepcao;31/08/2026;30/09/2026;13:30;Dermatologia;Unimed;Telefone;;não;Não compareceu;0
+PLA-00499;planilha-recepcao;31/08/2026;30/09/2026;17:00;Dermatologia;Porto Saúde;Recepção;55;não;Realizada;0
+PLA-00500;planilha-recepcao;30/09/2026;30/09/2026;08:30;Neurologia;Particular;Recepção;36;não;Realizada;R$ 350,00
+PLA-00501;planilha-recepcao;31/08/2026;30/09/2026;10:30;Neurologia;Amil;Portal;30;sim;Realizada;0
+PLA-00502;planilha-recepcao;29/09/2026;01/10/2026;11:30;Clínica geral;Unimed;Portal;26;sim;Realizada;0
+PLA-00503;planilha-recepcao;01/09/2026;01/10/2026;09:30;Clínica geral;Amil;Recepção;50;não;Não compareceu;0
+PLA-00504;planilha-recepcao;26/09/2026;01/10/2026;08:30;Pediatria;Particular;Recepção;8;sim;Realizada;R$ 220,00
+PLA-00505;planilha-recepcao;30/09/2026;01/10/2026;10:00;Dermatologia;Unimed;recepção;72;sim;Realizada;0
+PLA-00506;planilha-recepcao;10/09/2026;01/10/2026;15:00;Oftalmologia;Particular;Recepção;25;não;Cancelada;R$ 250,00
+PLA-00507;planilha-recepcao;24/09/2026;01/10/2026;10:30;Endocrinologia;SulAmérica;Recepção;28;não;Não compareceu;0
+PLA-00508;planilha-recepcao;29/09/2026;01/10/2026;15:30;Pediatria;Unimed;Portal;11;sim;Realizada;0
+PLA-00509;planilha-recepcao;26/09/2026;01/10/2026;11:30;Oftalmologia;Bradesco Saúde;Portal;34;não;Realizada;0
+PLA-00510;planilha-recepcao;21/09/2026;01/10/2026;08:30;Oftalmologia;Particular;Recepção;19;sim;Realizada;R$ 250,00
+PLA-00511;planilha-recepcao;01/10/2026;30/02/2026;09:30;Oftalmologia;Bradesco Saúde;Recepção;42;não;Realizada;0
+PLA-00512;planilha-recepcao;21/09/2026;01/10/2026;11:30;Clínica geral;Unimed;Portal;22;sim;Realizada;0
+PLA-00513;planilha-recepcao;28/09/2026;01/10/2026;17:30;Ginecologia;Particular;Portal;44;não;Realizada;R$ 260,00
+PLA-00514;planilha-recepcao;17/09/2026;01/10/2026;09:00;Dermatologia;Particular;Recepção;53;não;Realizada;R$ 280,00
+PLA-00515;planilha-recepcao;29/09/2026;01/10/2026;17:00;Clínica geral;Porto Saúde;Portal;78;não;Realizada;0
+PLA-00516;planilha-recepcao;10/09/2026;01/10/2026;14:00;Clínica geral;SulAmérica;Telefone;64;sim;Realizada;0
+PLA-00517;planilha-recepcao;21/09/2026;01/10/2026;14:00;Cardiologia;Particular;Telefone;31;sim;Realizada;R$ 320,00
+PLA-00518;planilha-recepcao;21/09/2026;01/10/2026;17:00;Cardiologia;Particular;Telefone;60;não;Realizada;R$ 320,00
+PLA-00519;planilha-recepcao;28/09/2026;01/10/2026;16:00;Oftalmologia;Unimed;Recepção;29;não;Realizada;0
+PLA-00520;planilha-recepcao;24/09/2026;01/10/2026;13:30;Pediatria;Amil;Portal;6;sim;Realizada;0
+PLA-00521;planilha-recepcao;26/09/2026;01/10/2026;15:00;Endocrinologia;Particular;Telefone;54;não;Não compareceu;R$ 300,00
+PLA-00522;planilha-recepcao;24/09/2026;01/10/2026;14:30;Clínica geral;Unimed;Recepção;46;sim;Realizada;0
+PLA-00523;planilha-recepcao;26/09/2026;01/10/2026;16:00;Dermatologia;Particular;Portal;54;sim;Realizada;R$ 280,00
+PLA-00524;planilha-recepcao;01/10/2026;01/10/2026;13:30;Pediatria;Particular;Recepção;9;sim;Realizada;R$ 220,00
+PLA-00525;planilha-recepcao;29/09/2026;02/10/2026;13:00;Clínica geral;Unimed;Portal;48;sim;Realizada;0
+PLA-00526;planilha-recepcao;25/09/2026;02/10/2026;16:00;Ortopedia;Particular;Portal;25;sim;Realizada;R$ 300,00
+PLA-00527;planilha-recepcao;18/09/2026;02/10/2026;16:30;Neurologia;Particular;Portal;19;sim;Realizada;R$ 350,00
+PLA-00528;planilha-recepcao;27/09/2026;02/10/2026;15:30;Ginecologia;SulAmérica;Telefone;34;não;Cancelada;0
+PLA-00529;planilha-recepcao;29/09/2026;02/10/2026;10:30;Neurologia;Unimed;Recepção;85;não;Realizada;0
+PLA-00530;planilha-recepcao;25/09/2026;02/10/2026;14:30;Pediatria;Particular;Portal;5;sim;Realizada;R$ 220,00
+PLA-00531;planilha-recepcao;02/09/2026;02/10/2026;17:00;Oftalmologia;Bradesco Saúde;Telefone;28;não;Não compareceu;0
+PLA-00532;planilha-recepcao;22/09/2026;02/10/2026;09:30;Dermatologia;Unimed;Portal;52;sim;Realizada;0
+PLA-00533;planilha-recepcao;30/09/2026;02/10/2026;09:00;Cardiologia;Unimed;Telefone;48;sim;Realizada;0
+PLA-00534;planilha-recepcao;29/09/2026;02/10/2026;08:30;Cardiologia;Bradesco Saúde;Portal;18;não;Não compareceu;0
+PLA-00535;planilha-recepcao;18/09/2026;02/10/2026;15:30;Clínica geral;Unimed;Telefone;57;sim;Não compareceu;0
+PLA-00536;planilha-recepcao;29/09/2026;02/10/2026;14:30;Ortopedia;Unimed;Portal;20;sim;Realizada;0
+PLA-00537;planilha-recepcao;02/09/2026;02/10/2026;09:00;Pediatria;Particular;Recepção;6;sim;Realizada;R$ 220,00
+PLA-00538;planilha-recepcao;25/09/2026;02/10/2026;17:30;Endocrinologia;Unimed;Telefone;42;sim;Realizada;0
+PLA-00539;planilha-recepcao;01/10/2026;02/10/2026;10:00;Pediatria;Bradesco Saúde;Recepção;2;sim;Realizada;0
+PLA-00540;planilha-recepcao;25/09/2026;02/10/2026;14:00;Dermatologia;Porto Saúde;Recepção;29;não;Realizada;0
+PLA-00541;planilha-recepcao;30/09/2026;02/10/2026;09:00;Oftalmologia;Unimed;Recepção;20;sim;Realizada;0
+PLA-00542;planilha-recepcao;02/10/2026;02/10/2026;08:30;Urologia;Particular;Recepção;;não;Cancelada;R$ 290,00
+PLA-00543;planilha-recepcao;27/09/2026;02/10/2026;16:00;Neurologia;Particular;Portal;86;não;Cancelada;R$ 350,00
+PLA-00544;planilha-recepcao;01/10/2026;02/10/2026;11:30;Ortopedia;Particular;Recepção;74;sim;Realizada;R$ 300,00
+PLA-00545;planilha-recepcao;29/09/2026;02/10/2026;17:00;Dermatologia;Bradesco Saúde;Portal;75;sim;Realizada;0
+PLA-00546;planilha-recepcao;30/09/2026;02/10/2026;13:00;Clínica geral;Bradesco Saúde;Recepção;76;não;Realizada;0
+PLA-00547;planilha-recepcao;27/09/2026;02/10/2026;14:30;Ginecologia;Amil;Portal;35;não;Realizada;0
+PLA-00548;planilha-recepcao;11/09/2026;02/10/2026;14:30;Endocrinologia;Amil;Recepção;30;não;Cancelada;0
+PLA-00549;planilha-recepcao;02/09/2026;02/10/2026;10:30;Clínica geral;Unimed;Recepção;86;não;Realizada;0
+PLA-00550;planilha-recepcao;21/09/2026;05/10/2026;15:00;Clínica geral;Bradesco Saúde;Portal;84;não;Realizada;0
+PLA-00551;planilha-recepcao;30/09/2026;05/10/2026;17:30;Pediatria;Particular;Recepção;2;não;Realizada;R$ 220,00
+PLA-00552;planilha-recepcao;05/10/2026;05/10/2026;09:30;Oftalmologia;Particular;Portal;32;sim;Realizada;R$ 250,00
+PLA-00553;planilha-recepcao;05/09/2026;05/10/2026;10:30;Dermatologia;Amil;Telefone;33;sim;Realizada;0
+PLA-00554;planilha-recepcao;25/09/2026;05/10/2026;17:00;Neurologia;Bradesco Saúde;Portal;26;sim;Realizada;0
+PLA-00555;planilha-recepcao;04/10/2026;05/10/2026;11:30;Cardiologia;Particular;Portal;87;não;Realizada;R$ 320,00
+PLA-00556;planilha-recepcao;30/09/2026;05/10/2026;08:00;Otorrinolaringologia;Porto Saúde;Recepção;68;sim;Realizada;0
+PLA-00557;planilha-recepcao;04/10/2026;05/10/2026;08:30;Dermatologia;SulAmérica;Portal;79;sim;Realizada;0
+PLA-00558;planilha-recepcao;30/09/2026;05/10/2026;15:00;Dermatologia;Unimed;Portal;80;não;Realizada;0
+PLA-00559;planilha-recepcao;30/09/2026;05/10/2026;08:30;Cardiologia;Bradesco Saúde;Recepção;83;não;Realizada;0
+PLA-00560;planilha-recepcao;05/10/2026;05/10/2026;17:00;Pediatria;Particular;Portal;5;sim;Realizada;R$ 220,00
+PLA-00561;planilha-recepcao;14/09/2026;05/10/2026;10:30;Ginecologia;Unimed;Recepção;67;sim;Realizada;0
+PLA-00562;planilha-recepcao;28/09/2026;05/10/2026;14:00;Clínica geral;SulAmérica;Portal;56;sim;Realizada;0
+PLA-00563;planilha-recepcao;03/10/2026;05/10/2026;11:00;Dermatologia;Porto Saúde;Portal;70;sim;Realizada;0
+PLA-00564;planilha-recepcao;03/10/2026;05/10/2026;09:30;Cardiologia;Particular;Portal;21;não;Realizada;R$ 320,00
+PLA-00565;planilha-recepcao;03/10/2026;05/10/2026;14:00;Dermatologia;Porto Saúde;Telefone;34;sim;Realizada;0
+PLA-00566;planilha-recepcao;28/09/2026;05/10/2026;08:30;Pediatria;Bradesco Saúde;Portal;2;sim;Realizada;0
+PLA-00567;planilha-recepcao;02/10/2026;05/10/2026;15:30;Clínica geral;Unimed;Recepção;72;não;Realizada;0
+PLA-00568;planilha-recepcao;30/09/2026;05/10/2026;11:30;Endocrinologia;Bradesco Saúde;Portal;34;sim;Realizada;0
+PLA-00569;planilha-recepcao;28/09/2026;05/10/2026;08:00;Ortopedia;Unimed;Portal;76;sim;Realizada;0
+PLA-00570;planilha-recepcao;25/09/2026;05/10/2026;13:30;Pediatria;SulAmérica;Telefone;2;sim;Realizada;0
+PLA-00571;planilha-recepcao;05/09/2026;05/10/2026;09:00;Clínica geral;Porto Saúde;Recepção;29;sim;Realizada;0
+PLA-00572;planilha-recepcao;26/09/2026;06/10/2026;13:00;Clínica geral;SulAmérica;Telefone;65;sim;Realizada;0
+PLA-00573;planilha-recepcao;29/09/2026;06/10/2026;13:00;Cardiologia;Amil;Portal;57;sim;Realizada;0
+PLA-00574;planilha-recepcao;03/10/2026;06/10/2026;08:30;Cardiologia;Particular;Telefone;66;não;Realizada;R$ 320,00
+PLA-00575;planilha-recepcao;05/10/2026;06/10/2026;16:00;Clínica geral;Unimed;Telefone;63;sim;Realizada;0
+PLA-00576;planilha-recepcao;15/09/2026;06/10/2026;15:00;Clínica geral;Particular;Portal;34;não;Realizada;R$ 180,00
+PLA-00577;planilha-recepcao;05/10/2026;06/10/2026;14:30;Oftalmologia;Particular;Recepção;39;não;Realizada;R$ 250,00
+PLA-00578;planilha-recepcao;15/09/2026;06/10/2026;08:00;Cardiologia;Bradesco Saúde;Telefone;60;não;Cancelada;0
+PLA-00579;planilha-recepcao;29/09/2026;06/10/2026;16:30;Clínica geral;Amil;Recepção;47;sim;Não compareceu;0
+PLA-00580;planilha-recepcao;26/09/2026;06/10/2026;10:30;Clínica geral;Unimed;Recepção;62;sim;Realizada;0
+PLA-00581;planilha-recepcao;26/09/2026;06/10/2026;08:00;Oftalmologia;Unimed;Recepção;60;não;Realizada;0
+PLA-00582;planilha-recepcao;26/09/2026;06/10/2026;15:30;Oftalmologia;Unimed;Portal;73;não;Realizada;0
+PLA-00583;planilha-recepcao;06/09/2026;06/10/2026;08:30;Endocrinologia;Particular;Recepção;56;não;Não compareceu;R$ 300,00
+PLA-00584;planilha-recepcao;05/10/2026;06/10/2026;11:00;Oftalmologia;SulAmérica;Recepção;80;sim;Realizada;0
+PLA-00585;planilha-recepcao;06/10/2026;06/10/2026;17:00;Pediatria;Unimed;Portal;6;não;Realizada;0
+PLA-00586;planilha-recepcao;04/10/2026;06/10/2026;17:30;Ginecologia;Porto Saúde;Portal;77;não;Realizada;0
+PLA-00587;planilha-recepcao;05/10/2026;06/10/2026;10:30;Clínica geral;Amil;Portal;56;sim;Realizada;0
+PLA-00588;planilha-recepcao;05/10/2026;06/10/2026;08:30;Clínica geral;Unimed;Recepção;40;não;Realizada;0
+PLA-00589;planilha-recepcao;04/10/2026;06/10/2026;16:30;Psiquiatria;Unimed;Portal;35;sim;Realizada;0
+PLA-00590;planilha-recepcao;15/09/2026;06/10/2026;17:00;Cardiologia;SulAmérica;Portal;76;sim;Realizada;0
+PLA-00591;planilha-recepcao;15/09/2026;06/10/2026;10:00;Clínica geral;Particular;Telefone;31;não;Realizada;R$ 180,00
+PLA-00592;planilha-recepcao;06/10/2026;06/10/2026;15:00;Clínica geral;Amil;Portal;18;não;Cancelada;0
+PLA-00593;planilha-recepcao;26/09/2026;06/10/2026;09:30;Clínica geral;Unimed;Telefone;28;sim;Não compareceu;0
+PLA-00594;planilha-recepcao;05/10/2026;06/10/2026;15:30;Oftalmologia;Particular;Recepção;42;não;Realizada;R$ 250,00
+PLA-00595;planilha-recepcao;15/09/2026;06/10/2026;15:30;Ginecologia;Particular;Recepção;78;não;Realizada;R$ 260,00
+PLA-00596;planilha-recepcao;26/09/2026;06/10/2026;14:30;Ginecologia;Unimed;Portal;56;não;Realizada;0
+PLA-00597;planilha-recepcao;05/10/2026;06/10/2026;17:30;Dermatologia;Unimed;Portal;45;sim;Não compareceu;0
+PLA-00598;planilha-recepcao;30/09/2026;07/10/2026;10:30;Cardiologia;Particular;Recepção;82;sim;Realizada;R$ 320,00
+PLA-00599;planilha-recepcao;16/09/2026;07/10/2026;13:00;Clínica geral;Hapvida;Recepção;23;não;Realizada;0
+PLA-00600;planilha-recepcao;27/09/2026;07/10/2026;16:00;Oftalmologia;Particular;Recepção;;sim;Realizada;R$ 250,00
+PLA-00601;planilha-recepcao;06/10/2026;07/10/2026;10:00;Psiquiatria;Particular;Telefone;45;não;Realizada;R$ 380,00
+PLA-00602;planilha-recepcao;05/10/2026;07/10/2026;11:00;Ginecologia;Bradesco Saúde;Recepção;80;sim;Realizada;0
+PLA-00603;planilha-recepcao;27/09/2026;07/10/2026;11:00;Clínica geral;Unimed;Recepção;68;sim;Realizada;0
+PLA-00604;planilha-recepcao;07/10/2026;07/10/2026;08:00;Pediatria;Hapvida;Portal;0;sim;Realizada;0
+PLA-00605;planilha-recepcao;04/10/2026;07/10/2026;14:00;Cardiologia;Particular;Portal;25;sim;Realizada;R$ 320,00
+PLA-00606;planilha-recepcao;07/10/2026;07/10/2026;14:30;Ginecologia;Bradesco Saúde;Portal;40;não;Realizada;0
+PLA-00607;planilha-recepcao;07/10/2026;07/10/2026;09:00;Dermatologia;Particular;Portal;85;não;Não compareceu;R$ 280,00
+PLA-00608;planilha-recepcao;04/10/2026;07/10/2026;13:30;Pediatria;SulAmérica;Recepção;4;não;Realizada;0
+PLA-00609;planilha-recepcao;16/09/2026;07/10/2026;13:00;Oftalmologia;Hapvida;Telefone;45;não;Realizada;0
+PLA-00610;planilha-recepcao;23/09/2026;07/10/2026;16:30;Ginecologia;SulAmérica;Recepção;28;sim;Realizada;0
+PLA-00611;planilha-recepcao;05/10/2026;07/10/2026;09:30;Endocrinologia;Particular;Portal;24;talvez;Realizada;R$ 300,00
+PLA-00612;planilha-recepcao;02/10/2026;07/10/2026;14:00;Ginecologia;Amil;Telefone;35;não;Realizada;0
+PLA-00613;planilha-recepcao;06/10/2026;07/10/2026;11:30;Clínica geral;Amil;Recepção;74;não;Cancelada;0
+PLA-00614;planilha-recepcao;16/09/2026;07/10/2026;17:30;Oftalmologia;Unimed;Portal;46;sim;Realizada;0
+PLA-00615;planilha-recepcao;07/09/2026;07/10/2026;09:30;Pediatria;Hapvida;Recepção;16;não;Cancelada;0
+PLA-00616;planilha-recepcao;30/09/2026;07/10/2026;11:30;Pediatria;Particular;Telefone;0;sim;Realizada;R$ 220,00
+PLA-00617;planilha-recepcao;07/10/2026;07/10/2026;15:00;Ortopedia;Unimed;Portal;;sim;Realizada;0
+PLA-00618;planilha-recepcao;07/10/2026;07/10/2026;15:30;Ortopedia;Unimed;Portal;63;sim;Realizada;0
+PLA-00619;planilha-recepcao;07/10/2026;07/10/2026;13:30;Clínica geral;Particular;Telefone;47;não;Realizada;R$ 180,00
+PLA-00620;planilha-recepcao;07/10/2026;07/10/2026;16:30;Pediatria;Hapvida;Portal;15;sim;Realizada;0
+PLA-00621;planilha-recepcao;23/09/2026;07/10/2026;09:00;Otorrinolaringologia;SulAmérica;Recepção;27;sim;Realizada;0
+PLA-00622;planilha-recepcao;05/10/2026;08/10/2026;14:00;Cardiologia;Bradesco Saúde;Portal;49;sim;Realizada;0
+PLA-00623;planilha-recepcao;06/10/2026;08/10/2026;11:00;Otorrinolaringologia;Unimed;Portal;;sim;Realizada;0
+PLA-00624;planilha-recepcao;06/10/2026;08/10/2026;16:30;Cardiologia;Particular;Telefone;34;sim;Realizada;R$ 320,00
+PLA-00625;planilha-recepcao;17/09/2026;08/10/2026;09:00;Psiquiatria;Unimed;Portal;69;não;Cancelada;0
+PLA-00626;planilha-recepcao;03/10/2026;08/10/2026;15:30;Clínica geral;Particular;Recepção;39;sim;Realizada;R$ 180,00
+PLA-00627;planilha-recepcao;08/10/2026;08/10/2026;08:30;Oftalmologia;Unimed;Telefone;43;não;Realizada;0
+PLA-00628;planilha-recepcao;28/09/2026;08/10/2026;14:00;Clínica geral;Particular;Recepção;38;sim;Não compareceu;R$ 180,00
+PLA-00629;planilha-recepcao;01/10/2026;08/10/2026;16:30;Ortopedia;Particular;Portal;22;sim;Realizada;R$ 300,00
+PLA-00630;planilha-recepcao;28/09/2026;08/10/2026;16:30;Clínica geral;Porto Saúde;Telefone;;não;Realizada;0
+PLA-00631;planilha-recepcao;03/10/2026;08/10/2026;11:00;Cardiologia;Bradesco Saúde;Portal;81;não;Realizada;0
+PLA-00632;planilha-recepcao;08/10/2026;08/10/2026;16:30;Dermatologia;Particular;Portal;64;sim;realizada;R$ 280,00
+PLA-00633;planilha-recepcao;01/10/2026;08/10/2026;14:00;Endocrinologia;Particular;Recepção;28;sim;Realizada;R$ 300,00
+PLA-00634;planilha-recepcao;03/10/2026;08/10/2026;08:30;Psiquiatria;SulAmérica;Portal;46;sim;Realizada;0
+PLA-00635;planilha-recepcao;28/09/2026;08/10/2026;16:00;Oftalmologia;SulAmérica;Recepção;77;não;Cancelada;0
+PLA-00636;planilha-recepcao;06/10/2026;08/10/2026;09:00;Ginecologia;Particular;Telefone;36;sim;Realizada;R$ 260,00
+PLA-00637;planilha-recepcao;01/10/2026;08/10/2026;14:00;Oftalmologia;Particular;Telefone;50;sim;Realizada;R$ 250,00
+PLA-00638;planilha-recepcao;03/10/2026;08/10/2026;08:30;Ortopedia;Particular;Portal;21;sim;Realizada;R$ 300,00
+PLA-00639;planilha-recepcao;08/09/2026;08/10/2026;17:30;Clínica geral;Hapvida;Telefone;84;não;Não compareceu;0
+PLA-00640;planilha-recepcao;28/09/2026;08/10/2026;11:00;Clínica geral;Particular;Recepção;29;sim;Realizada;R$ 180,00
+PLA-00641;planilha-recepcao;28/09/2026;08/10/2026;14:30;Neurologia;Bradesco Saúde;Portal;34;sim;Realizada;0
+PLA-00642;planilha-recepcao;08/09/2026;08/10/2026;13:30;Pediatria;Unimed;Telefone;10;sim;Realizada;0
+PLA-00643;planilha-recepcao;06/10/2026;08/10/2026;10:30;Clínica geral;Hapvida;Recepção;23;sim;Realizada;0
+PLA-00644;planilha-recepcao;08/09/2026;08/10/2026;15:30;Endocrinologia;Unimed;Portal;62;não;Realizada;0
+PLA-00645;planilha-recepcao;08/09/2026;08/10/2026;09:00;Clínica geral;Porto Saúde;Recepção;44;não;Cancelada;0
+PLA-00646;planilha-recepcao;07/10/2026;08/10/2026;15:30;Pediatria;SulAmérica;Recepção;0;sim;Realizada;0
+PLA-00647;planilha-recepcao;18/09/2026;09/10/2026;08:00;Neurologia;Particular;Recepção;60;não;Cancelada;R$ 350,00
+PLA-00648;planilha-recepcao;06/10/2026;09/10/2026;17:00;Pediatria;Particular;Portal;0;sim;Realizada;R$ 220,00
+PLA-00649;planilha-recepcao;09/09/2026;09/10/2026;17:00;Dermatologia;Particular;Portal;52;não;Não compareceu;R$ 280,00
+PLA-00650;planilha-recepcao;02/10/2026;09/10/2026;17:30;Cardiologia;Bradesco Saúde;Telefone;28;sim;Realizada;0
+PLA-00651;planilha-recepcao;08/10/2026;09/10/2026;17:30;Ortopedia;Particular;Telefone;29;não;Realizada;R$ 300,00
+PLA-00652;planilha-recepcao;07/10/2026;09/10/2026;14:30;Cardiologia;Unimed;Recepção;73;sim;Realizada;0
+PLA-00653;planilha-recepcao;08/10/2026;09/10/2026;09:00;Oftalmologia;Bradesco Saúde;Recepção;20;sim;Realizada;0
+PLA-00654;planilha-recepcao;09/09/2026;09/10/2026;16:30;Ginecologia;Unimed;Portal;55;sim;Realizada;0
+PLA-00655;planilha-recepcao;07/10/2026;09/10/2026;17:00;Dermatologia;Porto Saúde;Telefone;74;sim;Realizada;0
+PLA-00656;planilha-recepcao;09/09/2026;09/10/2026;11:00;Ginecologia;Particular;Recepção;50;não;Realizada;R$ 260,00
+PLA-00657;planilha-recepcao;06/10/2026;09/10/2026;11:00;Urologia;Unimed;Portal;51;sim;Realizada;0
+PLA-00658;planilha-recepcao;25/09/2026;09/10/2026;08:00;Cardiologia;SulAmérica;Portal;26;não;Realizada;0
+PLA-00659;planilha-recepcao;18/09/2026;09/10/2026;10:00;Dermatologia;Particular;Telefone;57;sim;Não compareceu;R$ 280,00
+PLA-00660;planilha-recepcao;06/10/2026;09/10/2026;09:30;Clínica geral;Particular;Recepção;63;sim;Realizada;R$ 180,00
+PLA-00661;planilha-recepcao;08/10/2026;09/10/2026;17:30;Clínica geral;Hapvida;Telefone;62;sim;Realizada;0
+PLA-00662;planilha-recepcao;09/10/2026;09/10/2026;15:30;Cardiologia;Amil;Portal;69;sim;Realizada;0
+PLA-00663;planilha-recepcao;09/09/2026;09/10/2026;17:00;Cardiologia;Particular;Portal;38;sim;Realizada;R$ 320,00
+PLA-00664;planilha-recepcao;04/10/2026;09/10/2026;13:30;Ginecologia;Bradesco Saúde;Portal;86;sim;Realizada;0
+PLA-00665;planilha-recepcao;09/10/2026;09/10/2026;11:30;Endocrinologia;Unimed;Recepção;24;sim;Realizada;0
+PLA-00666;planilha-recepcao;25/09/2026;09/10/2026;09:30;Otorrinolaringologia;Hapvida;Portal;67;não;Realizada;0
+PLA-00667;planilha-recepcao;07/10/2026;09/10/2026;08:00;Dermatologia;Unimed;Portal;49;não;Não compareceu;0
+PLA-00668;planilha-recepcao;18/09/2026;09/10/2026;17:00;Ginecologia;Particular;Portal;86;não;Cancelada;R$ 260,00
+PLA-00669;planilha-recepcao;04/10/2026;09/10/2026;14:30;Clínica geral;Particular;Recepção;76;não;Realizada;R$ 180,00
+PLA-00670;planilha-recepcao;29/09/2026;09/10/2026;09:30;Oftalmologia;Porto Saúde;Telefone;75;sim;Realizada;0
+PLA-00671;planilha-recepcao;06/10/2026;09/10/2026;17:30;Ginecologia;Amil;Recepção;77;sim;Realizada;0
+PLA-00672;planilha-recepcao;08/10/2026;09/10/2026;17:00;Endocrinologia;Unimed;Portal;41;sim;Realizada;0
+PLA-00673;planilha-recepcao;29/09/2026;09/10/2026;09:30;Oftalmologia;Unimed;Telefone;32;sim;Realizada;0
+PLA-00674;planilha-recepcao;02/10/2026;12/10/2026;13:30;Dermatologia;Bradesco Saúde;Telefone;34;sim;Realizada;0
+PLA-00675;planilha-recepcao;10/10/2026;12/10/2026;13:30;Cardiologia;Amil;Recepção;85;sim;Realizada;0
+PLA-00676;planilha-recepcao;11/10/2026;12/10/2026;10:00;Ortopedia;Unimed;Portal;64;sim;Realizada;0
+PLA-00677;planilha-recepcao;12/09/2026;12/10/2026;09:30;Endocrinologia;Amil;Portal;79;não;Realizada;0
+PLA-00678;planilha-recepcao;02/10/2026;12/10/2026;10:30;Clínica geral;Amil;Recepção;68;não;Realizada;0
+PLA-00679;planilha-recepcao;11/10/2026;12/10/2026;08:30;Odontologia;Unimed;Recepção;19;não;Cancelada;0
+PLA-00680;planilha-recepcao;02/10/2026;12/10/2026;13:30;Clínica geral;Particular;Portal;24;sim;Realizada;R$ 180,00
+PLA-00681;planilha-recepcao;02/10/2026;12/10/2026;08:00;Clínica geral;Particular;Portal;26;sim;Não compareceu;R$ 180,00
+PLA-00682;planilha-recepcao;11/10/2026;12/10/2026;10:30;Pediatria;Unimed;Portal;9;não;Realizada;0
+PLA-00683;planilha-recepcao;12/10/2026;12/10/2026;15:00;Ortopedia;Amil;Telefone;20;sim;Realizada;0
+PLA-00684;planilha-recepcao;05/10/2026;12/10/2026;14:30;Dermatologia;Particular;Portal;62;sim;Realizada;R$ 280,00
+PLA-00685;planilha-recepcao;21/09/2026;12/10/2026;15:00;Neurologia;Particular;Recepção;38;não;Realizada;R$ 350,00
+PLA-00686;planilha-recepcao;09/10/2026;12/10/2026;10:00;Cardiologia;Particular;Recepção;48;sim;Realizada;R$ 320,00
+PLA-00687;planilha-recepcao;05/10/2026;12/10/2026;10:30;Endocrinologia;Porto Saúde;Recepção;75;sim;Realizada;0
+PLA-00688;planilha-recepcao;21/09/2026;12/10/2026;15:30;Oftalmologia;Unimed;Recepção;72;sim;Realizada;0
+PLA-00689;planilha-recepcao;11/10/2026;12/10/2026;17:00;Clínica geral;Unimed;Portal;80;sim;Realizada;0
+PLA-00690;planilha-recepcao;12/09/2026;12/10/2026;08:30;Urologia;Particular;Recepção;73;não;Realizada;R$ 290,00
+PLA-00691;planilha-recepcao;07/10/2026;12/10/2026;09:00;Oftalmologia;Particular;Telefone;18;sim;Realizada;R$ 250,00
+PLA-00692;planilha-recepcao;11/10/2026;12/10/2026;16:00;Pediatria;Porto Saúde;Recepção;1;sim;Realizada;0
+PLA-00693;planilha-recepcao;11/10/2026;12/10/2026;15:30;Clínica geral;SulAmérica;Portal;44;não;Cancelada;0
+PLA-00694;planilha-recepcao;12/09/2026;12/10/2026;15:00;Urologia;Amil;Recepção;43;não;Realizada;0
+PLA-00695;planilha-recepcao;02/10/2026;12/10/2026;08:00;Ginecologia;SulAmérica;Portal;26;sim;Realizada;0
+PLA-00696;planilha-recepcao;03/10/2026;13/10/2026;14:30;Clínica geral;SulAmérica;Portal;;sim;Realizada;0
+PLA-00697;planilha-recepcao;03/10/2026;13/10/2026;10:00;Ortopedia;Amil;Portal;56;sim;Realizada;0
+PLA-00698;planilha-recepcao;13/10/2026;13/10/2026;11:30;Neurologia;Particular;Portal;63;sim;Realizada;R$ 350,00
+PLA-00699;planilha-recepcao;06/10/2026;13/10/2026;09:00;Psiquiatria;Bradesco Saúde;Recepção;54;não;Cancelada;0
+PLA-00700;planilha-recepcao;08/10/2026;13/10/2026;08:00;Clínica geral;Particular;Portal;30;sim;Realizada;R$ 180,00
+PLA-00701;planilha-recepcao;12/10/2026;13/10/2026;10:00;Ginecologia;Unimed;Recepção;31;sim;Realizada;0
+PLA-00702;planilha-recepcao;29/09/2026;13/10/2026;13:00;Ginecologia;Particular;Recepção;56;sim;Realizada;R$ 260,00
+PLA-00702;planilha-recepcao;29/09/2026;13/10/2026;13:00;Ginecologia;Particular;Recepção;56;sim;Realizada;R$ 260,00
+PLA-00703;planilha-recepcao;13/09/2026;13/10/2026;13:30;Urologia;Amil;Recepção;73;sim;Remarcada?;0
+PLA-00704;planilha-recepcao;11/10/2026;13/10/2026;13:00;Dermatologia;SulAmérica;Portal;32;não;Não compareceu;0
+PLA-00705;planilha-recepcao;12/10/2026;13/10/2026;11:00;Dermatologia;Amil;Portal;75;não;Realizada;0
+PLA-00706;planilha-recepcao;06/10/2026;13/10/2026;17:00;Dermatologia;SulAmérica;Telefone;72;não;Realizada;0
+PLA-00707;planilha-recepcao;10/10/2026;13/10/2026;17:00;Neurologia;Particular;Recepção;56;não;Realizada;R$ 350,00
+PLA-00708;planilha-recepcao;13/09/2026;13/10/2026;14:30;Dermatologia;Particular;Recepção;82;sim;Realizada;R$ 280,00
+PLA-00709;planilha-recepcao;10/10/2026;13/10/2026;17:30;Dermatologia;Amil;Telefone;49;sim;Realizada;0
+PLA-00710;planilha-recepcao;22/09/2026;13/10/2026;14:00;Clínica geral;Porto Saúde;Telefone;81;sim;Realizada;0
+PLA-00711;planilha-recepcao;12/10/2026;13/10/2026;10:00;Pediatria;Amil;Portal;11;sim;Realizada;0
+PLA-00712;planilha-recepcao;11/10/2026;13/10/2026;15:00;Cardiologia;Hapvida;Telefone;;não;Realizada;0
+PLA-00713;planilha-recepcao;11/10/2026;13/10/2026;08:30;Cardiologia;Particular;Portal;78;sim;Realizada;R$ 320,00
+PLA-00714;planilha-recepcao;08/10/2026;13/10/2026;10:30;Cardiologia;Unimed;Recepção;50;não;Realizada;0
+PLA-00715;planilha-recepcao;12/10/2026;13/10/2026;08:30;Ginecologia;Unimed;Telefone;20;sim;Realizada;0
+PLA-00716;planilha-recepcao;06/10/2026;13/10/2026;16:30;Clínica geral;Particular;Recepção;80;não;Realizada;R$ 180,00
+PLA-00717;planilha-recepcao;13/09/2026;13/10/2026;10:30;Neurologia;Particular;Recepção;52;não;Realizada;R$ 350,00
+PLA-00718;planilha-recepcao;12/10/2026;13/10/2026;11:00;Cardiologia;Amil;Recepção;30;sim;Realizada;0
+PLA-00719;planilha-recepcao;08/10/2026;13/10/2026;13:00;Pediatria;Unimed;Recepção;2;sim;Realizada;0
+PLA-00720;planilha-recepcao;03/10/2026;13/10/2026;13:30;Clínica geral;Particular;Recepção;55;sim;Realizada;R$ 180,00
+PLA-00721;planilha-recepcao;06/10/2026;13/10/2026;13:30;  CLÍNICA GERAL ;Porto Saúde;Portal;55;sim;Realizada;0
+PLA-00722;planilha-recepcao;13/09/2026;13/10/2026;09:30;Clínica geral;Unimed;Portal;24;sim;Realizada;0
+PLA-00723;planilha-recepcao;11/10/2026;14/10/2026;13:30;Clínica geral;Unimed;Telefone;19;não;Realizada;0
+PLA-00724;planilha-recepcao;30/09/2026;14/10/2026;10:30;Clínica geral;Unimed;Telefone;31;sim;Realizada;0
+PLA-00725;planilha-recepcao;12/10/2026;14/10/2026;11:00;Oftalmologia;Hapvida;Telefone;25;sim;Realizada;0
+PLA-00726;planilha-recepcao;04/10/2026;14/10/2026;17:30;Pediatria;Unimed;Recepção;4;sim;Realizada;0
+PLA-00727;planilha-recepcao;30/09/2026;14/10/2026;15:00;Endocrinologia;Particular;Recepção;21;sim;Não compareceu;R$ 300,00
+PLA-00728;planilha-recepcao;23/09/2026;14/10/2026;17:00;Cardiologia;Particular;Portal;52;não;Não compareceu;R$ 320,00
+PLA-00729;planilha-recepcao;14/09/2026;14/10/2026;09:30;Clínica geral;Particular;Portal;37;não;Realizada;R$ 180,00
+PLA-00730;planilha-recepcao;14/10/2026;14/10/2026;11:30;Clínica geral;Amil;Portal;43;não;Realizada;0
+PLA-00731;planilha-recepcao;12/10/2026;14/10/2026;11:30;Ortopedia;SulAmérica;Telefone;52;sim;Realizada;0
+PLA-00732;planilha-recepcao;09/10/2026;14/10/2026;14:00;Cardiologia;Unimed;Portal;;sim;Realizada;0
+PLA-00733;planilha-recepcao;04/10/2026;14/10/2026;11:30;Urologia;Porto Saúde;Telefone;82;sim;Realizada;0
+PLA-00734;planilha-recepcao;12/10/2026;14/10/2026;16:00;Dermatologia;Particular;Portal;29;não;Realizada;R$ 280,00
+PLA-00735;planilha-recepcao;07/10/2026;14/10/2026;09:30;Cardiologia;Unimed;Recepção;27;não;Cancelada;0
+PLA-00736;planilha-recepcao;09/10/2026;14/10/2026;11:00;Clínica geral;Amil;Portal;57;sim;Realizada;0
+PLA-00737;planilha-recepcao;09/10/2026;14/10/2026;14:00;Clínica geral;Amil;Portal;42;não;Realizada;0
+PLA-00738;planilha-recepcao;11/10/2026;14/10/2026;11:00;Dermatologia;Bradesco Saúde;Portal;18;sim;Realizada;0
+PLA-00739;planilha-recepcao;11/10/2026;14/10/2026;16:00;Clínica geral;Porto Saúde;Recepção;20;não;Cancelada;0
+PLA-00740;planilha-recepcao;23/09/2026;14/10/2026;09:30;Ortopedia;Unimed;Telefone;62;sim;Realizada;0
+PLA-00741;planilha-recepcao;30/09/2026;14/10/2026;15:30;Ortopedia;Unimed;Recepção;45;não;Realizada;0
+PLA-00742;planilha-recepcao;14/10/2026;14/10/2026;15:30;Clínica geral;Unimed;Portal;69;não;Realizada;0
+PLA-00743;planilha-recepcao;09/10/2026;14/10/2026;09:30;Pediatria;SulAmérica;Portal;13;não;Cancelada;0
+PLA-00744;planilha-recepcao;14/10/2026;14/10/2026;17:30;Cardiologia;Unimed;Portal;31;sim;Realizada;0
+PLA-00745;planilha-recepcao;12/10/2026;14/10/2026;11:00;Ginecologia;Hapvida;Telefone;86;não;Realizada;0
+PLA-00746;planilha-recepcao;07/10/2026;14/10/2026;16:30;Ortopedia;Particular;Recepção;48;não;Realizada;R$ 300,00
+PLA-00747;planilha-recepcao;14/09/2026;14/10/2026;13:30;Clínica geral;Bradesco Saúde;Portal;71;não;Realizada;0
+PLA-00748;planilha-recepcao;11/10/2026;14/10/2026;17:30;Cardiologia;Hapvida;Portal;70;sim;Realizada;0
+PLA-00749;planilha-recepcao;12/10/2026;14/10/2026;14:30;Urologia;Unimed;Telefone;65;não;Realizada;0
+PLA-00750;planilha-recepcao;08/10/2026;15/10/2026;16:00;Cardiologia;Bradesco Saúde;Recepção;32;sim;Realizada;0
+PLA-00751;planilha-recepcao;05/10/2026;15/10/2026;08:30;Oftalmologia;Bradesco Saúde;Portal;77;sim;Realizada;0
+PLA-00752;planilha-recepcao;01/10/2026;15/10/2026;09:00;Dermatologia;Bradesco Saúde;Telefone;49;não;Realizada;0
+PLA-00753;planilha-recepcao;15/09/2026;15/10/2026;08:30;Clínica geral;Amil;Telefone;78;sim;Realizada;0
+PLA-00754;planilha-recepcao;01/10/2026;15/10/2026;16:00;Clínica geral;Unimed;Portal;59;sim;Realizada;0
+PLA-00755;planilha-recepcao;01/10/2026;15/10/2026;09:30;Clínica geral;Amil;Portal;46;sim;Realizada;0
+PLA-00756;planilha-recepcao;01/10/2026;15/10/2026;08:00;Clínica geral;Particular;Portal;82;sim;Realizada;R$ 180,00
+PLA-00757;planilha-recepcao;24/09/2026;15/10/2026;11:30;Neurologia;Bradesco Saúde;Recepção;61;não;Realizada;0
+PLA-00758;planilha-recepcao;15/10/2026;15/10/2026;15:30;Ginecologia;Unimed;Telefone;48;sim;Realizada;0
+PLA-00759;planilha-recepcao;14/10/2026;15/10/2026;15:30;Clínica geral;Unimed;Portal;83;sim;Realizada;0
+PLA-00760;planilha-recepcao;14/10/2026;15/10/2026;13:30;Dermatologia;Unimed;Portal;75;sim;Realizada;0
+PLA-00761;planilha-recepcao;24/09/2026;15/10/2026;08:00;Cardiologia;Particular;Recepção;80;não;Realizada;R$ 320,00
+PLA-00762;planilha-recepcao;14/10/2026;15/10/2026;15:30;Ginecologia;Amil;Telefone;59;sim;Realizada;0
+PLA-00763;planilha-recepcao;14/10/2026;15/10/2026;15:00;Clínica geral;Particular;Recepção;58;sim;Realizada;R$ 180,00
+PLA-00764;planilha-recepcao;08/10/2026;15/10/2026;11:30;Ortopedia;Amil;Portal;51;não;Realizada;0
+PLA-00765;planilha-recepcao;24/09/2026;15/10/2026;11:30;Clínica geral;Particular;Portal;39;não;Realizada;R$ 180,00
+PLA-00766;planilha-recepcao;05/10/2026;15/10/2026;08:00;Clínica geral;Particular;Portal;75;não;Realizada;R$ 180,00
+PLA-00767;planilha-recepcao;14/10/2026;15/10/2026;11:00;Psiquiatria;Particular;Portal;83;sim;realizada;R$ 380,00
+PLA-00768;planilha-recepcao;05/10/2026;15/10/2026;09:00;Clínica geral;Unimed;Portal;87;não;Não compareceu;0
+PLA-00769;planilha-recepcao;13/10/2026;15/10/2026;16:00;Ortopedia;Particular;Recepção;50;sim;Realizada;R$ 300,00
+PLA-00770;planilha-recepcao;08/10/2026;15/10/2026;14:30;Ortopedia;Particular;Recepção;31;sim;Realizada;R$ 300,00
+PLA-00771;planilha-recepcao;10/10/2026;15/10/2026;08:30;Pediatria;Particular;Telefone;12;sim;Realizada;R$ 220,00
+PLA-00772;planilha-recepcao;08/10/2026;15/10/2026;16:00;Oftalmologia;Bradesco Saúde;Portal;49;não;Realizada;0
+PLA-00773;planilha-recepcao;12/10/2026;15/10/2026;11:30;Otorrinolaringologia;Unimed;Portal;51;sim;realizada;0
+PLA-00774;planilha-recepcao;25/09/2026;16/10/2026;15:30;Clínica geral;Bradesco Saúde;Portal;65;não;Realizada;0
+PLA-00775;planilha-recepcao;16/10/2026;16/10/2026;15:00;Otorrinolaringologia;Unimed;Telefone;28;sim;Realizada;0
+PLA-00776;planilha-recepcao;15/10/2026;16/10/2026;10:00;Clínica geral;Bradesco Saúde;Recepção;51;não;Cancelada;0
+PLA-00777;planilha-recepcao;02/10/2026;16/10/2026;10:30;Pediatria;SulAmérica;Recepção;0;sim;Realizada;0
+PLA-00778;planilha-recepcao;02/10/2026;16/10/2026;09:30;Dermatologia;Bradesco Saúde;Portal;30;sim;Realizada;0
+PLA-00779;planilha-recepcao;15/10/2026;16/10/2026;13:30;Ortopedia;Amil;Portal;21;sim;Realizada;0
+PLA-00780;planilha-recepcao;13/10/2026;16/10/2026;11:00;Endocrinologia;Particular;Telefone;61;não;Realizada;R$ 300,00
+PLA-00781;planilha-recepcao;14/10/2026;16/10/2026;17:00;Clínica geral;Unimed;Recepção;54;sim;Realizada;0
+PLA-00782;planilha-recepcao;16/09/2026;16/10/2026;08:30;Oftalmologia;Bradesco Saúde;Portal;70;não;Não compareceu;0
+PLA-00783;planilha-recepcao;16/10/2026;16/10/2026;14:00;Ortopedia;Particular;Recepção;51;sim;Realizada;R$ 300,00
+PLA-00784;planilha-recepcao;16/10/2026;16/10/2026;11:00;Pediatria;Unimed;Telefone;6;não;Realizada;0
+PLA-00785;planilha-recepcao;09/10/2026;16/10/2026;09:30;Endocrinologia;SulAmérica;Telefone;29;sim;Realizada;0
+PLA-00786;planilha-recepcao;15/10/2026;16/10/2026;11:30;Otorrinolaringologia;Unimed;Portal;39;não;Não compareceu;0
+PLA-00787;planilha-recepcao;14/10/2026;16/10/2026;16:00;Dermatologia;Unimed;Telefone;28;não;Realizada;0
+PLA-00788;planilha-recepcao;13/10/2026;16/10/2026;11:30;Endocrinologia;Bradesco Saúde;Telefone;46;não;Não compareceu;0
+PLA-00789;planilha-recepcao;14/10/2026;16/10/2026;15:00;Cardiologia;SulAmérica;Recepção;42;sim;Realizada;0
+PLA-00790;planilha-recepcao;25/09/2026;16/10/2026;10:00;Endocrinologia;Amil;Portal;86;não;Cancelada;0
+PLA-00791;planilha-recepcao;16/10/2026;16/10/2026;15:30;Cardiologia;Particular;Recepção;28;sim;Não compareceu;R$ 320,00
+PLA-00792;planilha-recepcao;15/10/2026;16/10/2026;15:00;Ortopedia;Bradesco Saúde;Portal;48;não;Realizada;0
+PLA-00793;planilha-recepcao;11/10/2026;16/10/2026;14:00;Cardiologia;Particular;Recepção;66;não;Realizada;R$ 320,00
+PLA-00794;planilha-recepcao;11/10/2026;16/10/2026;09:30;Ginecologia;SulAmérica;Telefone;62;não;Realizada;0
+PLA-00795;planilha-recepcao;09/10/2026;16/10/2026;14:00;Endocrinologia;Bradesco Saúde;Portal;72;não;Cancelada;0
+PLA-00796;planilha-recepcao;16/10/2026;16/10/2026;13:30;Ortopedia;Hapvida;Portal;21;sim;Realizada;0
+PLA-00797;planilha-recepcao;15/10/2026;16/10/2026;15:30;Psiquiatria;Unimed;Recepção;72;sim;Realizada;0
+PLA-00798;planilha-recepcao;02/10/2026;16/10/2026;10:00;Ortopedia;Hapvida;Portal;36;não;Não compareceu;0
+PLA-00799;planilha-recepcao;09/10/2026;16/10/2026;17:30;Oftalmologia;Particular;Recepção;19;não;Realizada;R$ 250,00
+PLA-00800;planilha-recepcao;16/10/2026;19/10/2026;09:30;Clínica geral;Amil;Recepção;26;sim;Realizada;0
+PLA-00801;planilha-recepcao;19/10/2026;19/10/2026;10:30;Ginecologia;Hapvida;Recepção;64;sim;Realizada;0
+PLA-00802;planilha-recepcao;09/10/2026;19/10/2026;10:30;Endocrinologia;Particular;Portal;34;não;Não compareceu;R$ 300,00
+PLA-00803;planilha-recepcao;12/10/2026;19/10/2026;16:00;Clínica geral;Hapvida;Recepção;;sim;Realizada;0
+PLA-00804;planilha-recepcao;12/10/2026;19/10/2026;15:00;Clínica geral;Amil;Portal;25;sim;Realizada;0
+PLA-00805;planilha-recepcao;12/10/2026;19/10/2026;16:30;Ortopedia;Unimed;Recepção;69;não;Não compareceu;0
+PLA-00806;planilha-recepcao;12/10/2026;19/10/2026;09:30;Endocrinologia;Bradesco Saúde;Portal;34;sim;Realizada;0
+PLA-00807;planilha-recepcao;12/10/2026;19/10/2026;15:30;Cardiologia;SulAmérica;Portal;26;não;Realizada;0
+PLA-00808;planilha-recepcao;17/10/2026;19/10/2026;10:30;Cardiologia;Hapvida;Portal;21;sim;Realizada;0
+PLA-00809;planilha-recepcao;05/10/2026;19/10/2026;15:30;Ginecologia;Bradesco Saúde;telefone;60;sim;Realizada;0
+PLA-00810;planilha-recepcao;19/09/2026;19/10/2026;13:00;Otorrinolaringologia;Particular;Telefone;26;não;Não compareceu;R$ 270,00
+PLA-00811;planilha-recepcao;18/10/2026;19/10/2026;11:00;Clínica geral;SulAmérica;Telefone;80;não;Realizada;0
+PLA-00812;planilha-recepcao;18/10/2026;19/10/2026;11:00;Ginecologia;Bradesco Saúde;Telefone;;sim;Realizada;0
+PLA-00813;planilha-recepcao;12/10/2026;19/10/2026;11:30;Ortopedia;Particular;Recepção;24;sim;Realizada;R$ 300,00
+PLA-00814;planilha-recepcao;16/10/2026;19/10/2026;14:00;Pediatria;Porto Saúde;Telefone;16;talvez;Cancelada;0
+PLA-00815;planilha-recepcao;09/10/2026;19/10/2026;09:00;Ortopedia;Amil;Portal;71;não;Realizada;0
+PLA-00816;planilha-recepcao;09/10/2026;19/10/2026;10:30;Clínica geral;Hapvida;Portal;78;não;Realizada;0
+PLA-00817;planilha-recepcao;28/09/2026;19/10/2026;10:00;Clínica geral;Particular;recepção;45;não;Não compareceu;R$ 180,00
+PLA-00818;planilha-recepcao;16/10/2026;19/10/2026;14:30;Pediatria;Porto Saúde;Telefone;3;sim;Realizada;0
+PLA-00819;planilha-recepcao;05/10/2026;19/10/2026;08:30;Pediatria;Unimed;Portal;9;sim;Realizada;0
+PLA-00820;planilha-recepcao;09/10/2026;19/10/2026;16:30;Cardiologia;Hapvida;Telefone;59;não;Não compareceu;0
+PLA-00821;planilha-recepcao;28/09/2026;19/10/2026;13:30;Ginecologia;Particular;Recepção;58;não;Não compareceu;R$ 260,00
+PLA-00822;planilha-recepcao;12/10/2026;19/10/2026;11:30;Clínica geral;Particular;Recepção;45;não;Realizada;R$ 180,00
+PLA-00823;planilha-recepcao;18/10/2026;19/10/2026;14:30;Clínica geral;SulAmérica;Portal;48;sim;Não compareceu;0
+PLA-00824;planilha-recepcao;16/10/2026;19/10/2026;16:30;Oftalmologia;SulAmérica;Recepção;75;sim;Realizada;0
+PLA-00825;planilha-recepcao;16/10/2026;19/10/2026;16:30;Ginecologia;Unimed;Recepção;77;não;Realizada;0
+PLA-00826;planilha-recepcao;12/10/2026;19/10/2026;15:30;Ortopedia;Bradesco Saúde;Portal;;sim;Não compareceu;0
+PLA-00827;planilha-recepcao;06/10/2026;20/10/2026;17:30;Urologia;Unimed;Telefone;45;não;Não compareceu;0
+PLA-00828;planilha-recepcao;13/10/2026;20/10/2026;09:30;Ortopedia;Particular;Recepção;73;não;Realizada;R$ 300,00
+PLA-00829;planilha-recepcao;29/09/2026;20/10/2026;10:00;Cardiologia;Particular;Portal;69;não;Realizada;R$ 320,00
+PLA-00830;planilha-recepcao;29/09/2026;20/10/2026;10:30;Ortopedia;Hapvida;Telefone;32;sim;Realizada;0
+PLA-00831;planilha-recepcao;10/10/2026;20/10/2026;17:30;Endocrinologia;Unimed;Portal;42;sim;Realizada;0
+PLA-00832;planilha-recepcao;10/10/2026;20/10/2026;17:30;Pediatria;Porto Saúde;Portal;3;sim;Realizada;0
+PLA-00833;planilha-recepcao;20/09/2026;20/10/2026;17:00;Cardiologia;Particular;Recepção;28;não;Realizada;R$ 320,00
+PLA-00834;planilha-recepcao;10/10/2026;20/10/2026;13:30;Clínica geral;Porto Saúde;Telefone;28;não;Realizada;0
+PLA-00835;planilha-recepcao;19/10/2026;20/10/2026;17:30;Cardiologia;Particular;Portal;31;sim;Realizada;R$ 320,00
+PLA-00836;planilha-recepcao;17/10/2026;20/10/2026;10:00;Clínica geral;SulAmérica;Portal;77;não;Realizada;0
+PLA-00837;planilha-recepcao;06/10/2026;20/10/2026;13:30;Urologia;Particular;Telefone;52;sim;Realizada;R$ 290,00
+PLA-00838;planilha-recepcao;13/10/2026;20/10/2026;10:30;Dermatologia;Particular;Portal;54;sim;Realizada;R$ 280,00
+PLA-00839;planilha-recepcao;15/10/2026;20/10/2026;09:30;Ortopedia;SulAmérica;Telefone;72;sim;Não compareceu;0
+PLA-00840;planilha-recepcao;20/10/2026;20/10/2026;15:00;Clínica geral;Unimed;Portal;34;sim;Realizada;0
+PLA-00841;planilha-recepcao;18/10/2026;20/10/2026;15:30;Oftalmologia;Unimed;Telefone;54;não;Realizada;0
+PLA-00842;planilha-recepcao;10/10/2026;20/10/2026;08:30;Clínica geral;Particular;Recepção;81;sim;Realizada;R$ 180,00
+PLA-00843;planilha-recepcao;20/09/2026;20/10/2026;13:30;Pediatria;Bradesco Saúde;Telefone;16;sim;Realizada;0
+PLA-00844;planilha-recepcao;10/10/2026;20/10/2026;11:00;Ortopedia;Bradesco Saúde;Recepção;79;não;Não compareceu;0
+PLA-00845;planilha-recepcao;17/10/2026;20/10/2026;17:30;Endocrinologia;Hapvida;Telefone;87;não;Cancelada;0
+PLA-00846;planilha-recepcao;10/10/2026;20/10/2026;15:30;Psiquiatria;Amil;Portal;62;sim;Realizada;0
+PLA-00847;planilha-recepcao;13/10/2026;20/10/2026;15:30;Ortopedia;Bradesco Saúde;Portal;53;sim;Realizada;0
+PLA-00848;planilha-recepcao;20/10/2026;20/10/2026;15:00;Dermatologia;Porto Saúde;Portal;79;sim;Realizada;0
+PLA-00849;planilha-recepcao;18/10/2026;20/10/2026;14:30;Urologia;Particular;Recepção;49;sim;Realizada;R$ 290,00
+PLA-00850;planilha-recepcao;29/09/2026;20/10/2026;10:00;Pediatria;Unimed;Portal;4;não;Cancelada;0
+PLA-00851;planilha-recepcao;18/10/2026;20/10/2026;15:00;Clínica geral;Particular;Telefone;30;sim;Realizada;R$ 180,00
+PLA-00852;planilha-recepcao;19/10/2026;21/10/2026;13:00;Endocrinologia;Particular;Recepção;76;sim;Realizada;R$ 300,00
+PLA-00853;planilha-recepcao;30/09/2026;21/10/2026;16:00;Dermatologia;Bradesco Saúde;Recepção;27;sim;Realizada;0
+PLA-00854;planilha-recepcao;11/10/2026;21/10/2026;16:30;Pediatria;SulAmérica;Portal;6;sim;Realizada;0
+PLA-00855;planilha-recepcao;19/10/2026;21/10/2026;17:00;Endocrinologia;Particular;Portal;28;sim;Realizada;R$ 300,00
+PLA-00856;planilha-recepcao;16/10/2026;21/10/2026;10:00;Ginecologia;Porto Saúde;Recepção;71;não;Realizada;0
+PLA-00857;planilha-recepcao;19/10/2026;21/10/2026;17:30;Clínica geral;Amil;Telefone;57;não;Realizada;0
+PLA-00858;planilha-recepcao;20/10/2026;21/10/2026;14:30;Clínica geral;Hapvida;Recepção;69;sim;Realizada;0
+PLA-00859;planilha-recepcao;16/10/2026;21/10/2026;10:30;Clínica geral;Amil;Portal;34;não;Não compareceu;0
+PLA-00860;planilha-recepcao;18/10/2026;21/10/2026;15:30;Clínica geral;Particular;Portal;87;sim;Não compareceu;R$ 180,00
+PLA-00861;planilha-recepcao;30/09/2026;21/10/2026;10:00;Cardiologia;Unimed;Portal;69;não;Realizada;0
+PLA-00862;planilha-recepcao;11/10/2026;21/10/2026;08:30;  PEDIATRIA ;Particular;Recepção;13;não;Não compareceu;R$ 220,00
+PLA-00863;planilha-recepcao;21/09/2026;21/10/2026;10:30;Psiquiatria;Unimed;Recepção;68;não;Não compareceu;0
+PLA-00864;planilha-recepcao;18/10/2026;21/10/2026;08:00;Clínica geral;Particular;Portal;72;sim;Realizada;R$ 180,00
+PLA-00865;planilha-recepcao;21/10/2026;21/10/2026;11:00;Cardiologia;Bradesco Saúde;Portal;31;sim;Realizada;0
+PLA-00866;planilha-recepcao;07/10/2026;21/10/2026;10:30;Endocrinologia;Hapvida;Telefone;;não;Realizada;0
+PLA-00867;planilha-recepcao;21/10/2026;21/10/2026;16:00;Otorrinolaringologia;Bradesco Saúde;Telefone;65;sim;Realizada;0
+PLA-00868;planilha-recepcao;11/10/2026;21/10/2026;16:30;Dermatologia;SulAmérica;Telefone;48;não;Não compareceu;0
+PLA-00869;planilha-recepcao;14/10/2026;21/10/2026;16:00;Oftalmologia;Porto Saúde;Telefone;28;não;Cancelada;0
+PLA-00870;planilha-recepcao;30/09/2026;21/10/2026;10:30;Clínica geral;Unimed;Recepção;52;sim;Realizada;0
+PLA-00871;planilha-recepcao;20/10/2026;21/10/2026;17:00;Clínica geral;Bradesco Saúde;Recepção;27;não;Realizada;0
+PLA-00872;planilha-recepcao;21/10/2026;21/10/2026;09:30;Clínica geral;Porto Saúde;Portal;77;não;Realizada;0
+PLA-00873;planilha-recepcao;11/10/2026;21/10/2026;13:00;Pediatria;Porto Saúde;Portal;1;sim;Realizada;0
+PLA-00874;planilha-recepcao;22/09/2026;22/10/2026;08:30;Otorrinolaringologia;Hapvida;site;81;não;Realizada;0
+PLA-00875;planilha-recepcao;21/10/2026;22/10/2026;08:00;Pediatria;SulAmérica;Telefone;10;sim;Realizada;0
+PLA-00876;planilha-recepcao;08/10/2026;22/10/2026;17:30;Urologia;SulAmérica;Portal;60;sim;Realizada;0
+PLA-00877;planilha-recepcao;12/10/2026;22/10/2026;16:30;Pediatria;Particular;Recepção;11;não;Realizada;R$ 220,00
+PLA-00878;planilha-recepcao;01/10/2026;22/10/2026;11:30;Ginecologia;Unimed;Recepção;34;não;Realizada;0
+PLA-00879;planilha-recepcao;21/10/2026;22/10/2026;09:00;Oftalmologia;Bradesco Saúde;Telefone;40;sim;Não compareceu;0
+PLA-00880;planilha-recepcao;20/10/2026;22/10/2026;17:00;Clínica geral;Unimed;Portal;29;sim;Realizada;0
+PLA-00881;planilha-recepcao;19/10/2026;22/10/2026;15:00;Clínica geral;Unimed;Recepção;43;não;Realizada;0
+PLA-00882;planilha-recepcao;12/10/2026;22/10/2026;10:00;Clínica geral;SulAmérica;Recepção;66;não;Realizada;0
+PLA-00883;planilha-recepcao;20/10/2026;22/10/2026;17:30;Dermatologia;Unimed;Portal;85;sim;Realizada;0
+PLA-00884;planilha-recepcao;08/10/2026;22/10/2026;13:30;Clínica geral;Unimed;Recepção;65;sim;Realizada;0
+PLA-00885;planilha-recepcao;21/10/2026;22/10/2026;10:30;Pediatria;Unimed;Recepção;6;sim;Realizada;0
+PLA-00886;planilha-recepcao;12/10/2026;22/10/2026;08:00;Ortopedia;Bradesco Saúde;Portal;69;sim;Realizada;0
+PLA-00887;planilha-recepcao;21/10/2026;22/10/2026;14:00;Clínica geral;Bradesco Saúde;Portal;67;sim;Realizada;0
+PLA-00888;planilha-recepcao;20/10/2026;22/10/2026;13:30;Cardiologia;SulAmérica;Recepção;;não;Não compareceu;0
+PLA-00889;planilha-recepcao;15/10/2026;22/10/2026;08:00;Urologia;Particular;Recepção;28;não;Realizada;R$ 290,00
+PLA-00890;planilha-recepcao;22/09/2026;22/10/2026;14:00;Otorrinolaringologia;Particular;Recepção;87;sim;Realizada;R$ 270,00
+PLA-00891;planilha-recepcao;08/10/2026;22/10/2026;16:00;Pediatria;SulAmérica;Recepção;14;não;Realizada;0
+PLA-00892;planilha-recepcao;20/10/2026;22/10/2026;10:00;Clínica geral;Particular;Portal;62;sim;Realizada;R$ 180,00
+PLA-00893;planilha-recepcao;01/10/2026;22/10/2026;15:30;Psiquiatria;Particular;Telefone;77;não;Realizada;R$ 380,00
+PLA-00894;planilha-recepcao;08/10/2026;22/10/2026;11:00;Cardiologia;SulAmérica;Portal;74;sim;Realizada;0
+PLA-00895;planilha-recepcao;01/10/2026;22/10/2026;08:00;Oftalmologia;Bradesco Saúde;Portal;31;sim;Realizada;0
+PLA-00896;planilha-recepcao;01/10/2026;22/10/2026;08:00;  PEDIATRIA ;Bradesco Saúde;Portal;10;sim;Realizada;0
+PLA-00897;planilha-recepcao;08/10/2026;22/10/2026;10:30;Endocrinologia;Particular;Portal;39;sim;Realizada;R$ 300,00
+PLA-00898;planilha-recepcao;20/10/2026;22/10/2026;11:00;Ortopedia;Unimed;Recepção;77;sim;Realizada;0
+PLA-00899;planilha-recepcao;22/09/2026;22/10/2026;15:00;Oftalmologia;Particular;Portal;;sim;Realizada;R$ 250,00
+PLA-00900;planilha-recepcao;15/10/2026;22/10/2026;08:30;Neurologia;Unimed;Portal;27;sim;Realizada;0
+PLA-00901;planilha-recepcao;16/10/2026;23/10/2026;13:30;Ginecologia;Unimed;Telefone;69;sim;Realizada;0
+PLA-00902;planilha-recepcao;23/10/2026;23/10/2026;10:30;Dermatologia;Hapvida;Portal;80;sim;Realizada;0
+PLA-00903;planilha-recepcao;20/11/2026;15/01/2027;09:00;Psiquiatria;Particular;Recepção;81;não;Realizada;R$ 380,00
+PLA-00904;planilha-recepcao;18/10/2026;23/10/2026;17:30;Neurologia;SulAmérica;Telefone;71;não;Cancelada;0
+PLA-00905;planilha-recepcao;23/09/2026;23/10/2026;17:30;Dermatologia;Hapvida;Portal;56;não;Cancelada;0
+PLA-00906;planilha-recepcao;23/09/2026;23/10/2026;13:00;Urologia;SulAmérica;Recepção;86;sim;Realizada;0
+PLA-00907;planilha-recepcao;20/10/2026;23/10/2026;13:30;Clínica geral;Amil;Portal;62;sim;Realizada;0
+PLA-00908;planilha-recepcao;09/10/2026;23/10/2026;09:00;Psiquiatria;SulAmérica;Recepção;49;não;Não compareceu;0
+PLA-00909;planilha-recepcao;16/10/2026;23/10/2026;15:00;Ginecologia;Particular;Recepção;33;sim;Realizada;R$ 260,00
+PLA-00910;planilha-recepcao;16/10/2026;23/10/2026;13:00;Ginecologia;Particular;Portal;46;sim;Realizada;R$ 260,00
+PLA-00911;planilha-recepcao;18/10/2026;23/10/2026;08:30;Psiquiatria;Amil;Telefone;26;sim;Realizada;0
+PLA-00912;planilha-recepcao;18/10/2026;23/10/2026;08:30;Cardiologia;Bradesco Saúde;Portal;78;sim;Não compareceu;0
+PLA-00913;planilha-recepcao;18/10/2026;23/10/2026;10:00;Clínica geral;Bradesco Saúde;Recepção;;sim;Realizada;0
+PLA-00914;planilha-recepcao;09/10/2026;23/10/2026;17:30;Clínica geral;Unimed;Telefone;75;não;Realizada;0
+PLA-00915;planilha-recepcao;13/10/2026;23/10/2026;15:00;Oftalmologia;Amil;Portal;28;sim;Realizada;0
+PLA-00916;planilha-recepcao;16/10/2026;23/10/2026;17:30;Otorrinolaringologia;Particular;Recepção;81;sim;Realizada;R$ 270,00
+PLA-00917;planilha-recepcao;23/09/2026;23/10/2026;11:30;Pediatria;Unimed;Recepção;15;não;Cancelada;0
+PLA-00918;planilha-recepcao;20/10/2026;23/10/2026;11:30;Otorrinolaringologia;Unimed;Recepção;33;sim;Realizada;0
+PLA-00919;planilha-recepcao;09/10/2026;23/10/2026;13:30;Otorrinolaringologia;Particular;Telefone;32;não;Não compareceu;R$ 270,00
+PLA-00920;planilha-recepcao;22/10/2026;23/10/2026;16:30;Ginecologia;Particular;Recepção;80;sim;Realizada;R$ 260,00
+PLA-00921;planilha-recepcao;23/09/2026;23/10/2026;10:00;Dermatologia;Hapvida;Recepção;20;não;Realizada;0
+PLA-00922;planilha-recepcao;16/10/2026;23/10/2026;17:30;Pediatria;Unimed;Recepção;11;sim;Realizada;0
+PLA-00923;planilha-recepcao;23/09/2026;23/10/2026;17:00;Pediatria;Particular;Recepção;9;não;Não compareceu;R$ 220,00
+PLA-00924;planilha-recepcao;18/10/2026;23/10/2026;11:00;Otorrinolaringologia;Particular;Portal;35;não;Realizada;R$ 270,00
+PLA-00925;planilha-recepcao;22/10/2026;23/10/2026;11:00;Clínica geral;SulAmérica;Recepção;70;não;Realizada;0
+PLA-00926;planilha-recepcao;02/10/2026;23/10/2026;09:00;Pediatria;Amil;Recepção;0;não;Cancelada;0
+PLA-00927;planilha-recepcao;21/10/2026;23/10/2026;17:30;Ortopedia;Bradesco Saúde;Recepção;28;não;Não compareceu;0
+PLA-00928;planilha-recepcao;24/10/2026;26/10/2026;13:30;Neurologia;SulAmérica;Telefone;81;sim;Realizada;0
+PLA-00929;planilha-recepcao;16/10/2026;26/10/2026;16:00;Clínica geral;Bradesco Saúde;Portal;75;não;Realizada;0
+PLA-00930;planilha-recepcao;16/10/2026;26/10/2026;09:30;Ginecologia;Bradesco Saúde;Portal;26;sim;Realizada;0
+PLA-00931;planilha-recepcao;19/10/2026;26/10/2026;11:00;Pediatria;Unimed;Recepção;10;sim;Realizada;0
+PLA-00932;planilha-recepcao;12/10/2026;26/10/2026;08:00;Dermatologia;Unimed;Recepção;29;não;Realizada;0
+PLA-00933;planilha-recepcao;19/10/2026;26/10/2026;15:30;Ginecologia;Particular;Portal;39;não;Não compareceu;R$ 260,00
+PLA-00934;planilha-recepcao;24/10/2026;26/10/2026;14:00;Psiquiatria;Bradesco Saúde;Portal;32;sim;Realizada;0
+PLA-00935;planilha-recepcao;26/09/2026;26/10/2026;09:30;Pediatria;Amil;Telefone;0;não;Não compareceu;0
+PLA-00936;planilha-recepcao;23/10/2026;26/10/2026;13:30;Urologia;Hapvida;Portal;66;sim;Realizada;0
+PLA-00937;planilha-recepcao;12/10/2026;26/10/2026;15:30;Urologia;Amil;Recepção;64;sim;Realizada;0
+PLA-00938;planilha-recepcao;24/10/2026;26/10/2026;08:30;Clínica geral;Bradesco Saúde;Telefone;23;não;Realizada;0
+PLA-00939;planilha-recepcao;26/10/2026;26/10/2026;17:00;Clínica geral;SulAmérica;Telefone;30;sim;Realizada;0
+PLA-00940;planilha-recepcao;26/10/2026;26/10/2026;14:30;Clínica geral;Particular;Portal;30;sim;Realizada;R$ 180,00
+PLA-00941;planilha-recepcao;05/10/2026;26/10/2026;15:00;Clínica geral;Unimed;Portal;71;sim;Realizada;0
+PLA-00942;planilha-recepcao;25/10/2026;26/10/2026;11:30;Pediatria;Particular;Portal;;não;Realizada;R$ 220,00
+PLA-00943;planilha-recepcao;12/10/2026;26/10/2026;14:00;Dermatologia;Porto Saúde;Portal;79;sim;Realizada;0
+PLA-00944;planilha-recepcao;24/10/2026;26/10/2026;16:30;Psiquiatria;Unimed;Portal;73;não;Realizada;0
+PLA-00945;planilha-recepcao;26/10/2026;26/10/2026;16:30;Ginecologia;Particular;Recepção;64;não;Realizada;R$ 260,00
+PLA-00946;planilha-recepcao;05/10/2026;26/10/2026;17:00;Otorrinolaringologia;Amil;Recepção;46;sim;Realizada;0
+PLA-00947;planilha-recepcao;19/10/2026;26/10/2026;17:00;Clínica geral;Hapvida;Portal;79;sim;Realizada;0
+PLA-00948;planilha-recepcao;05/10/2026;26/10/2026;17:30;Cardiologia;Particular;Recepção;21;não;Não compareceu;R$ 320,00
+PLA-00948;planilha-recepcao;05/10/2026;26/10/2026;17:30;Cardiologia;Particular;Recepção;21;não;Não compareceu;R$ 320,00
+PLA-00949;planilha-recepcao;12/10/2026;26/10/2026;10:00;Clínica geral;Particular;Portal;19;sim;Realizada;R$ 180,00
+PLA-00950;planilha-recepcao;25/10/2026;26/10/2026;16:30;Ortopedia;Amil;Portal;;sim;Realizada;0
+PLA-00951;planilha-recepcao;24/10/2026;27/10/2026;13:30;Cardiologia;Particular;Recepção;69;não;Cancelada;R$ 320,00
+PLA-00952;planilha-recepcao;27/09/2026;27/10/2026;08:00;Urologia;Particular;Telefone;34;não;Não compareceu;R$ 290,00
+PLA-00953;planilha-recepcao;20/10/2026;27/10/2026;14:30;Cardiologia;Unimed;Portal;85;não;Realizada;0
+PLA-00954;planilha-recepcao;20/10/2026;27/10/2026;16:30;Clínica geral;Unimed;Portal;86;não;Não compareceu;0
+PLA-00955;planilha-recepcao;25/10/2026;27/10/2026;14:30;Ortopedia;Unimed;Telefone;28;sim;Realizada;0
+PLA-00956;planilha-recepcao;24/10/2026;27/10/2026;16:00;Pediatria;Particular;Recepção;6;não;Realizada;R$ 220,00
+PLA-00957;planilha-recepcao;17/10/2026;27/10/2026;09:30;Clínica geral;SulAmérica;Telefone;23;não;Realizada;0
+PLA-00958;planilha-recepcao;26/10/2026;27/10/2026;14:30;Clínica geral;Amil;Portal;69;sim;Realizada;0
+PLA-00959;planilha-recepcao;17/10/2026;27/10/2026;09:00;Psiquiatria;Particular;Recepção;32;sim;Realizada;R$ 380,00
+PLA-00960;planilha-recepcao;22/10/2026;27/10/2026;09:30;Psiquiatria;SulAmérica;Recepção;24;não;Realizada;0
+PLA-00961;planilha-recepcao;25/10/2026;27/10/2026;09:00;Clínica geral;Bradesco Saúde;Recepção;19;não;Realizada;0
+PLA-00962;planilha-recepcao;13/10/2026;27/10/2026;11:00;Dermatologia;Amil;Portal;43;sim;Realizada;0
+PLA-00963;planilha-recepcao;25/10/2026;27/10/2026;10:30;Pediatria;Particular;Portal;8;sim;Realizada;R$ 220,00
+PLA-00964;planilha-recepcao;13/10/2026;27/10/2026;17:30;Ginecologia;SulAmérica;Telefone;69;sim;Realizada;0
+PLA-00965;planilha-recepcao;13/10/2026;27/10/2026;08:30;Clínica geral;SulAmérica;Recepção;65;sim;Realizada;0
+PLA-00966;planilha-recepcao;20/11/2026;15/01/2027;08:30;Cardiologia;Porto Saúde;Portal;37;não;Realizada;0
+PLA-00967;planilha-recepcao;17/10/2026;27/10/2026;11:00;Pediatria;Particular;Telefone;14;sim;Realizada;R$ 220,00
+PLA-00968;planilha-recepcao;22/10/2026;27/10/2026;14:30;Clínica geral;SulAmérica;Portal;59;sim;Realizada;0
+PLA-00969;planilha-recepcao;17/10/2026;27/10/2026;15:00;Cardiologia;Particular;Portal;48;não;Realizada;R$ 320,00
+PLA-00970;planilha-recepcao;25/10/2026;27/10/2026;16:30;Urologia;Particular;Recepção;34;não;Não compareceu;R$ 290,00
+PLA-00971;planilha-recepcao;17/10/2026;27/10/2026;09:00;Endocrinologia;Particular;Portal;19;sim;Realizada;R$ 300,00
+PLA-00972;planilha-recepcao;06/10/2026;27/10/2026;16:00;Neurologia;Bradesco Saúde;Recepção;63;não;Cancelada;0
+PLA-00973;planilha-recepcao;27/10/2026;27/10/2026;13:00;Endocrinologia;Unimed;Portal;48;sim;Realizada;0
+PLA-00974;planilha-recepcao;27/10/2026;27/10/2026;08:30;Ortopedia;Unimed;Portal;45;sim;Realizada;0
+PLA-00975;planilha-recepcao;22/10/2026;27/10/2026;15:00;Clínica geral;SulAmérica;Recepção;63;não;Realizada;0
+PLA-00976;planilha-recepcao;28/09/2026;28/10/2026;15:00;Pediatria;Particular;Portal;2;não;Cancelada;R$ 220,00
+PLA-00977;planilha-recepcao;14/10/2026;28/10/2026;13:30;Ortopedia;Particular;Telefone;78;sim;Realizada;R$ 300,00
+PLA-00978;planilha-recepcao;21/10/2026;30/02/2026;13:00;Clínica geral;SulAmérica;Portal;53;sim;Realizada;0
+PLA-00979;planilha-recepcao;07/10/2026;28/10/2026;08:30;Urologia;Porto Saúde;Portal;45;sim;Realizada;0
+PLA-00980;planilha-recepcao;23/10/2026;28/10/2026;11:00;  CLÍNICA GERAL ;Unimed;Portal;86;sim;Realizada;0
+PLA-00981;planilha-recepcao;14/10/2026;28/10/2026;11:00;Dermatologia;Unimed;Portal;82;sim;Realizada;0
+PLA-00982;planilha-recepcao;14/10/2026;28/10/2026;13:30;Ortopedia;Unimed;Portal;41;sim;Realizada;0
+PLA-00983;planilha-recepcao;21/10/2026;28/10/2026;15:30;Cardiologia;Amil;Portal;47;não;Realizada;0
+PLA-00984;planilha-recepcao;07/10/2026;28/10/2026;10:30;Clínica geral;Bradesco Saúde;Recepção;56;não;Cancelada;0
+PLA-00985;planilha-recepcao;21/10/2026;28/10/2026;15:00;Pediatria;Particular;Recepção;13;sim;Realizada;R$ 220,00
+PLA-00986;planilha-recepcao;18/10/2026;28/10/2026;17:00;Endocrinologia;Unimed;Portal;45;sim;Realizada;0
+PLA-00987;planilha-recepcao;28/10/2026;28/10/2026;09:00;Ortopedia;Particular;Portal;62;sim;Realizada;R$ 300,00
+PLA-00988;planilha-recepcao;28/10/2026;28/10/2026;08:30;Cardiologia;Particular;Recepção;38;sim;Realizada;R$ 320,00
+PLA-00989;planilha-recepcao;23/10/2026;28/10/2026;14:00;Clínica geral;Particular;Portal;23;não;Realizada;R$ 180,00
+PLA-00990;planilha-recepcao;27/10/2026;28/10/2026;15:00;Psiquiatria;Porto Saúde;Portal;53;sim;Não compareceu;0
+PLA-00991;planilha-recepcao;27/10/2026;28/10/2026;09:00;Cardiologia;Hapvida;Telefone;76;não;Realizada;0
+PLA-00992;planilha-recepcao;07/10/2026;28/10/2026;09:00;Dermatologia;Unimed;Recepção;71;não;Cancelada;0
+PLA-00993;planilha-recepcao;21/10/2026;28/10/2026;13:00;Dermatologia;Particular;Recepção;20;não;Realizada;R$ 280,00
+PLA-00994;planilha-recepcao;27/10/2026;28/10/2026;15:30;Endocrinologia;Unimed;Portal;75;sim;Realizada;0
+PLA-00995;planilha-recepcao;21/10/2026;28/10/2026;17:00;Clínica geral;Particular;Portal;72;sim;Realizada;R$ 180,00
+PLA-00996;planilha-recepcao;14/10/2026;28/10/2026;11:30;Clínica geral;Bradesco Saúde;Portal;19;sim;Realizada;0
+PLA-00997;planilha-recepcao;14/10/2026;28/10/2026;14:30;Ginecologia;SulAmérica;Portal;18;não;Realizada;0
+PLA-00998;planilha-recepcao;21/10/2026;28/10/2026;11:30;Clínica geral;Unimed;Recepção;73;sim;Realizada;0
+PLA-00999;planilha-recepcao;27/10/2026;28/10/2026;13:30;Psiquiatria;SulAmérica;Portal;34;sim;Realizada;0
+PLA-01000;planilha-recepcao;29/09/2026;29/10/2026;13:00;Cardiologia;Particular;Recepção;77;não;Cancelada;R$ 320,00
+PLA-01001;planilha-recepcao;24/10/2026;29/10/2026;08:30;Ginecologia;Particular;Telefone;82;não;Realizada;R$ 260,00
+PLA-01002;planilha-recepcao;22/10/2026;29/10/2026;17:00;Endocrinologia;Particular;Portal;63;sim;Realizada;R$ 300,00
+PLA-01003;planilha-recepcao;24/10/2026;29/10/2026;11:30;Clínica geral;SulAmérica;Telefone;25;sim;Não compareceu;0
+PLA-01004;planilha-recepcao;15/10/2026;29/10/2026;11:30;Ginecologia;Bradesco Saúde;Recepção;72;sim;Realizada;0
+PLA-01005;planilha-recepcao;19/10/2026;29/10/2026;11:00;Psiquiatria;SulAmérica;Recepção;54;não;Cancelada;0
+PLA-01006;planilha-recepcao;29/09/2026;29/10/2026;11:00;Ginecologia;Particular;Telefone;31;sim;Realizada;R$ 260,00
+PLA-01007;planilha-recepcao;27/10/2026;29/10/2026;09:00;Ginecologia;Bradesco Saúde;Portal;61;não;Realizada;0
+PLA-01008;planilha-recepcao;28/10/2026;29/10/2026;09:00;Cardiologia;Bradesco Saúde;Telefone;74;sim;Realizada;0
+PLA-01009;planilha-recepcao;28/10/2026;29/10/2026;08:00;Clínica geral;Bradesco Saúde;Portal;22;sim;Realizada;0
+PLA-01010;planilha-recepcao;29/10/2026;29/10/2026;14:00;Oftalmologia;Unimed;Portal;29;sim;Realizada;0
+PLA-01011;planilha-recepcao;27/10/2026;29/10/2026;11:30;Urologia;SulAmérica;Recepção;72;sim;Realizada;0
+PLA-01012;planilha-recepcao;24/10/2026;29/10/2026;10:30;Odontologia;Particular;Recepção;42;sim;Realizada;R$ 300,00
+PLA-01013;planilha-recepcao;27/10/2026;29/10/2026;10:30;Cardiologia;SulAmérica;Recepção;46;sim;Realizada;0
+PLA-01014;planilha-recepcao;29/09/2026;29/10/2026;17:00;Dermatologia;Particular;Portal;65;sim;Realizada;R$ 280,00
+PLA-01015;planilha-recepcao;22/10/2026;29/10/2026;09:00;Pediatria;Particular;Recepção;8;sim;Realizada;R$ 220,00
+PLA-01016;planilha-recepcao;19/10/2026;29/10/2026;09:30;Clínica geral;Particular;Portal;57;não;Realizada;R$ 180,00
+PLA-01017;planilha-recepcao;24/10/2026;29/10/2026;11:00;Clínica geral;Bradesco Saúde;Portal;80;sim;Realizada;0
+PLA-01018;planilha-recepcao;28/10/2026;29/10/2026;08:00;Ortopedia;Unimed;Portal;60;não;Realizada;0
+PLA-01019;planilha-recepcao;26/10/2026;29/10/2026;17:30;Psiquiatria;Particular;Portal;26;não;Não compareceu;R$ 380,00
+PLA-01020;planilha-recepcao;08/10/2026;29/10/2026;08:00;Pediatria;Particular;Recepção;3;não;Realizada;R$ 220,00
+PLA-01021;planilha-recepcao;28/10/2026;29/10/2026;14:00;Clínica geral;Bradesco Saúde;Recepção;51;sim;Realizada;0
+PLA-01022;planilha-recepcao;22/10/2026;29/10/2026;17:00;Endocrinologia;Unimed;Portal;28;sim;Realizada;0
+PLA-01023;planilha-recepcao;30/10/2026;30/10/2026;14:30;Ginecologia;Particular;Recepção;34;não;Realizada;R$ 260,00
+PLA-01024;planilha-recepcao;16/10/2026;30/10/2026;14:30;Clínica geral;Bradesco Saúde;Recepção;65;não;Realizada;0
+PLA-01025;planilha-recepcao;27/10/2026;30/10/2026;16:00;Endocrinologia;Particular;Portal;34;sim;Realizada;R$ 300,00
+PLA-01026;planilha-recepcao;30/09/2026;30/10/2026;14:00;Urologia;Unimed;Recepção;28;não;Cancelada;0
+PLA-01027;planilha-recepcao;20/10/2026;30/10/2026;09:00;Dermatologia;Amil;Telefone;81;sim;Não compareceu;0
+PLA-01028;planilha-recepcao;29/10/2026;30/10/2026;08:00;Dermatologia;Amil;Portal;60;não;Realizada;0
+PLA-01029;planilha-recepcao;25/10/2026;30/10/2026;17:00;Psiquiatria;Particular;site;63;sim;Realizada;R$ 380,00
+PLA-01030;planilha-recepcao;25/10/2026;30/10/2026;09:30;Ortopedia;Particular;Telefone;32;não;Realizada;R$ 300,00
+PLA-01031;planilha-recepcao;23/10/2026;30/10/2026;10:00;Dermatologia;Amil;Portal;79;sim;Realizada;0
+PLA-01032;planilha-recepcao;20/10/2026;30/10/2026;15:30;Cardiologia;Particular;Recepção;58;sim;Realizada;R$ 320,00
+PLA-01033;planilha-recepcao;20/10/2026;30/10/2026;13:30;Cardiologia;Bradesco Saúde;Telefone;76;sim;Realizada;0
+PLA-01034;planilha-recepcao;29/10/2026;30/10/2026;17:30;Cardiologia;Particular;Recepção;20;não;Realizada;R$ 320,00
+PLA-01035;planilha-recepcao;30/10/2026;30/10/2026;10:30;Dermatologia;Unimed;Telefone;27;não;Realizada;0
+PLA-01036;planilha-recepcao;30/10/2026;30/10/2026;13:00;Clínica geral;Bradesco Saúde;Telefone;81;sim;Realizada;0
+PLA-01037;planilha-recepcao;30/09/2026;30/10/2026;09:30;Oftalmologia;Bradesco Saúde;Recepção;31;não;Cancelada;0
+PLA-01038;planilha-recepcao;16/10/2026;30/10/2026;10:00;Psiquiatria;Unimed;Portal;27;não;Não compareceu;0
+PLA-01039;planilha-recepcao;09/10/2026;30/10/2026;17:30;Psiquiatria;Unimed;Portal;86;sim;Não compareceu;0
+PLA-01040;planilha-recepcao;30/09/2026;30/10/2026;16:30;Cardiologia;Particular;Portal;49;sim;Realizada;R$ 320,00
+PLA-01041;planilha-recepcao;29/10/2026;30/10/2026;08:00;Ginecologia;Unimed;Telefone;76;sim;Realizada;0
+PLA-01042;planilha-recepcao;23/10/2026;30/10/2026;16:30;Oftalmologia;Unimed;Telefone;25;sim;Realizada;0
+PLA-01043;planilha-recepcao;25/10/2026;30/10/2026;11:00;Ortopedia;Particular;Recepção;63;sim;Não compareceu;R$ 300,00
+PLA-01044;planilha-recepcao;28/10/2026;30/10/2026;14:00;Dermatologia;Bradesco Saúde;Recepção;42;não;Realizada;0
+PLA-01045;planilha-recepcao;20/10/2026;30/10/2026;15:30;Oftalmologia;Particular;Portal;29;sim;Realizada;R$ 250,00
+PLA-01046;planilha-recepcao;23/10/2026;30/10/2026;13:00;Urologia;Particular;Portal;66;sim;Realizada;R$ 290,00
+PLA-01047;planilha-recepcao;16/10/2026;30/10/2026;10:00;Clínica geral;Porto Saúde;Portal;40;sim;Realizada;0
+PLA-01048;planilha-recepcao;23/10/2026;30/10/2026;14:00;Clínica geral;SulAmérica;Recepção;46;sim;Realizada;0
+PLA-01049;planilha-recepcao;28/10/2026;30/10/2026;10:30;Urologia;Unimed;Portal;77;sim;Realizada;0
+PLA-01050;planilha-recepcao;19/10/2026;02/11/2026;13:30;Cardiologia;Porto Saúde;Portal;42;sim;Realizada;0
+PLA-01051;planilha-recepcao;02/11/2026;02/11/2026;16:30;Endocrinologia;Particular;Telefone;24;não;Não compareceu;R$ 300,00
+PLA-01052;planilha-recepcao;31/10/2026;02/11/2026;09:30;Psiquiatria;SulAmérica;Portal;82;sim;Realizada;0
+PLA-01053;planilha-recepcao;02/11/2026;02/11/2026;08:30;Clínica geral;Bradesco Saúde;Recepção;57;não;Realizada;0
+PLA-01054;planilha-recepcao;12/10/2026;02/11/2026;15:30;Clínica geral;Bradesco Saúde;Portal;35;sim;Realizada;0
+PLA-01055;planilha-recepcao;23/10/2026;02/11/2026;15:00;Ortopedia;Bradesco Saúde;Portal;82;sim;Não compareceu;0
+PLA-01056;planilha-recepcao;26/10/2026;02/11/2026;11:00;Pediatria;Unimed;Portal;9;não;Cancelada;0
+PLA-01057;planilha-recepcao;12/10/2026;02/11/2026;15:30;Clínica geral;Particular;Portal;28;não;Não compareceu;R$ 180,00
+PLA-01058;planilha-recepcao;03/10/2026;02/11/2026;17:30;Ortopedia;SulAmérica;Portal;;não;Cancelada;0
+PLA-01059;planilha-recepcao;28/10/2026;02/11/2026;09:30;Pediatria;Particular;Portal;6;sim;Realizada;R$ 220,00
+PLA-01060;planilha-recepcao;30/10/2026;02/11/2026;17:30;Clínica geral;Bradesco Saúde;Telefone;50;não;Realizada;0
+PLA-01061;planilha-recepcao;23/10/2026;02/11/2026;09:30;Cardiologia;Unimed;Portal;22;sim;Realizada;0
+PLA-01062;planilha-recepcao;23/10/2026;02/11/2026;08:00;Dermatologia;Amil;Recepção;35;não;Realizada;0
+PLA-01063;planilha-recepcao;19/10/2026;02/11/2026;13:00;Clínica geral;Particular;Recepção;87;sim;Realizada;R$ 180,00
+PLA-01064;planilha-recepcao;12/10/2026;02/11/2026;13:30;Dermatologia;Bradesco Saúde;Recepção;53;não;Cancelada;0
+PLA-01065;planilha-recepcao;12/10/2026;02/11/2026;14:30;Oftalmologia;Particular;Portal;65;não;Não compareceu;R$ 250,00
+PLA-01066;planilha-recepcao;23/10/2026;02/11/2026;09:00;Pediatria;Porto Saúde;Telefone;3;sim;falta;0
+PLA-01067;planilha-recepcao;19/10/2026;02/11/2026;15:30;Dermatologia;Particular;Portal;75;não;Realizada;R$ 280,00
+PLA-01068;planilha-recepcao;23/10/2026;02/11/2026;10:30;Neurologia;Unimed;Portal;47;sim;Realizada;0
+PLA-01069;planilha-recepcao;02/11/2026;02/11/2026;16:30;Endocrinologia;SulAmérica;Recepção;45;sim;Realizada;0
+PLA-01070;planilha-recepcao;03/10/2026;02/11/2026;14:30;Oftalmologia;Bradesco Saúde;Telefone;39;sim;Realizada;0
+PLA-01071;planilha-recepcao;23/10/2026;02/11/2026;10:00;Dermatologia;SulAmérica;Recepção;83;não;Realizada;0
+PLA-01072;planilha-recepcao;19/10/2026;02/11/2026;11:00;Dermatologia;Unimed;Portal;67;sim;Realizada;0
+PLA-01073;planilha-recepcao;01/11/2026;02/11/2026;09:30;Psiquiatria;Unimed;Portal;71;sim;Realizada;0
+PLA-01074;planilha-recepcao;26/10/2026;02/11/2026;10:30;Ortopedia;Particular;Portal;76;sim;Realizada;R$ 300,00
+PLA-01075;planilha-recepcao;24/10/2026;03/11/2026;16:30;Dermatologia;Bradesco Saúde;Recepção;73;sim;Realizada;0
+PLA-01076;planilha-recepcao;08/11/2026;03/11/2026;10:00;Ortopedia;Particular;Portal;58;não;Não compareceu;R$ 300,00
+PLA-01077;planilha-recepcao;04/10/2026;03/11/2026;17:30;Clínica geral;Unimed;Recepção;82;sim;Realizada;0
+PLA-01078;planilha-recepcao;24/10/2026;03/11/2026;16:30;Clínica geral;Porto Saúde;Telefone;86;não;Realizada;0
+PLA-01079;planilha-recepcao;01/11/2026;03/11/2026;13:00;Dermatologia;Bradesco Saúde;Telefone;38;sim;Realizada;0
+PLA-01080;planilha-recepcao;13/10/2026;03/11/2026;17:00;Ginecologia;Particular;Recepção;73;não;Realizada;R$ 260,00
+PLA-01081;planilha-recepcao;20/10/2026;03/11/2026;16:30;Otorrinolaringologia;Particular;Telefone;28;sim;Realizada;R$ 270,00
+PLA-01082;planilha-recepcao;04/10/2026;03/11/2026;17:00;Ortopedia;Particular;Telefone;40;sim;Não compareceu;R$ 300,00
+PLA-01083;planilha-recepcao;04/10/2026;03/11/2026;10:30;Cardiologia;Amil;Portal;28;sim;Realizada;0
+PLA-01084;planilha-recepcao;04/10/2026;03/11/2026;17:30;Endocrinologia;Bradesco Saúde;Portal;67;sim;Realizada;0
+PLA-01085;planilha-recepcao;04/10/2026;03/11/2026;11:00;Cardiologia;Hapvida;Recepção;36;não;Realizada;0
+PLA-01086;planilha-recepcao;31/10/2026;03/11/2026;17:30;Otorrinolaringologia;SulAmérica;Portal;75;sim;Realizada;0
+PLA-01087;planilha-recepcao;27/10/2026;03/11/2026;15:00;Clínica geral;Bradesco Saúde;Portal;68;sim;Realizada;0
+PLA-01088;planilha-recepcao;29/10/2026;03/11/2026;15:00;Clínica geral;Hapvida;Telefone;73;sim;Realizada;0
+PLA-01089;planilha-recepcao;27/10/2026;03/11/2026;13:30;Cardiologia;SulAmérica;Recepção;68;sim;Realizada;0
+PLA-01090;planilha-recepcao;03/11/2026;03/11/2026;15:30;Dermatologia;Unimed;Recepção;77;sim;Realizada;0
+PLA-01091;planilha-recepcao;01/11/2026;03/11/2026;09:30;Clínica geral;Unimed;Recepção;33;sim;Realizada;0
+PLA-01092;planilha-recepcao;24/10/2026;03/11/2026;10:30;Cardiologia;Amil;Telefone;18;sim;Realizada;0
+PLA-01093;planilha-recepcao;27/10/2026;03/11/2026;09:30;Clínica geral;SulAmérica;Telefone;55;sim;Realizada;0
+PLA-01094;planilha-recepcao;13/10/2026;03/11/2026;11:30;Dermatologia;Unimed;Recepção;32;não;Cancelada;0
+PLA-01095;planilha-recepcao;03/11/2026;03/11/2026;15:00;Clínica geral;Unimed;Telefone;53;sim;Realizada;0
+PLA-01096;planilha-recepcao;29/10/2026;03/11/2026;14:30;Psiquiatria;SulAmérica;Recepção;62;não;Realizada;0
+PLA-01097;planilha-recepcao;02/11/2026;03/11/2026;09:30;Oftalmologia;Amil;Telefone;67;sim;Realizada;0
+PLA-01098;planilha-recepcao;13/10/2026;03/11/2026;09:30;Dermatologia;Particular;Portal;62;sim;Realizada;R$ 280,00
+PLA-01099;planilha-recepcao;04/11/2026;04/11/2026;13:30;Urologia;Bradesco Saúde;Telefone;61;não;Realizada;0
+PLA-01100;planilha-recepcao;30/10/2026;04/11/2026;10:30;Clínica geral;Particular;Portal;87;não;Realizada;R$ 180,00
+PLA-01101;planilha-recepcao;01/11/2026;04/11/2026;15:30;Dermatologia;Unimed;Portal;19;sim;Realizada;0
+PLA-01102;planilha-recepcao;02/11/2026;04/11/2026;10:00;Clínica geral;Bradesco Saúde;Telefone;44;não;Realizada;0
+PLA-01103;planilha-recepcao;03/11/2026;04/11/2026;08:00;Clínica geral;Particular;Portal;54;não;Realizada;R$ 180,00
+PLA-01104;planilha-recepcao;05/10/2026;04/11/2026;09:30;Cardiologia;Bradesco Saúde;Recepção;25;não;Realizada;0
+PLA-01105;planilha-recepcao;30/10/2026;04/11/2026;10:00;Urologia;Hapvida;Recepção;33;sim;Realizada;0
+PLA-01106;planilha-recepcao;03/11/2026;04/11/2026;08:30;Endocrinologia;Amil;Telefone;69;sim;Realizada;0
+PLA-01107;planilha-recepcao;02/11/2026;04/11/2026;09:00;Cardiologia;Particular;Telefone;26;não;Realizada;R$ 320,00
+PLA-01108;planilha-recepcao;14/10/2026;04/11/2026;09:00;Urologia;Porto Saúde;Portal;62;sim;Realizada;0
+PLA-01109;planilha-recepcao;25/10/2026;04/11/2026;13:30;Dermatologia;Unimed;Portal;27;sim;Realizada;0
+PLA-01110;planilha-recepcao;04/11/2026;04/11/2026;09:30;Dermatologia;SulAmérica;Portal;70;sim;Realizada;0
+PLA-01111;planilha-recepcao;14/10/2026;04/11/2026;17:00;Clínica geral;Hapvida;Recepção;66;sim;Realizada;0
+PLA-01112;planilha-recepcao;01/11/2026;04/11/2026;11:30;Urologia;SulAmérica;Recepção;47;sim;Realizada;0
+PLA-01113;planilha-recepcao;28/10/2026;04/11/2026;15:00;Cardiologia;Bradesco Saúde;Telefone;49;não;Realizada;0
+PLA-01114;planilha-recepcao;30/10/2026;04/11/2026;11:00;Pediatria;Amil;Recepção;1;sim;Realizada;0
+PLA-01115;planilha-recepcao;05/10/2026;04/11/2026;13:00;Clínica geral;Unimed;Recepção;77;não;Cancelada;0
+PLA-01116;planilha-recepcao;30/10/2026;04/11/2026;13:30;Oftalmologia;Particular;Telefone;35;sim;Realizada;R$ 250,00
+PLA-01117;planilha-recepcao;14/10/2026;04/11/2026;11:00;  CLÍNICA GERAL ;Unimed;Portal;31;sim;Realizada;0
+PLA-01118;planilha-recepcao;01/11/2026;04/11/2026;17:00;Ginecologia;Bradesco Saúde;Portal;79;sim;realizada;0
+PLA-01119;planilha-recepcao;02/11/2026;04/11/2026;10:00;Pediatria;Particular;Recepção;5;não;Realizada;R$ 220,00
+PLA-01120;planilha-recepcao;03/11/2026;04/11/2026;11:30;Cardiologia;SulAmérica;Recepção;73;não;Não compareceu;0
+PLA-01121;planilha-recepcao;03/11/2026;04/11/2026;15:00;Dermatologia;Particular;Portal;31;sim;Realizada;R$ 280,00
+PLA-01122;planilha-recepcao;02/11/2026;04/11/2026;10:30;Oftalmologia;Particular;Recepção;28;sim;Realizada;R$ 250,00
+PLA-01123;planilha-recepcao;04/11/2026;05/11/2026;11:30;Clínica geral;SulAmérica;Portal;43;não;Realizada;0
+PLA-01124;planilha-recepcao;22/10/2026;05/11/2026;08:00;Psiquiatria;Particular;Telefone;48;não;Realizada;R$ 380,00
+PLA-01125;planilha-recepcao;15/10/2026;05/11/2026;15:30;Ginecologia;Particular;Recepção;49;não;Cancelada;R$ 260,00
+PLA-01126;planilha-recepcao;29/10/2026;05/11/2026;15:30;Oftalmologia;Bradesco Saúde;Portal;52;sim;realizada;0
+PLA-01127;planilha-recepcao;06/10/2026;05/11/2026;11:30;Oftalmologia;Particular;Telefone;34;não;Realizada;R$ 250,00
+PLA-01128;planilha-recepcao;03/11/2026;05/11/2026;14:30;Pediatria;Particular;Recepção;10;não;Realizada;R$ 220,00
+PLA-01129;planilha-recepcao;06/10/2026;05/11/2026;11:00;Clínica geral;Amil;Portal;84;não;Realizada;0
+PLA-01130;planilha-recepcao;02/11/2026;05/11/2026;13:30;Dermatologia;Unimed;Recepção;19;sim;Realizada;0
+PLA-01131;planilha-recepcao;03/11/2026;05/11/2026;15:30;Ortopedia;Bradesco Saúde;Telefone;29;não;Realizada;0
+PLA-01132;planilha-recepcao;05/11/2026;05/11/2026;15:00;Oftalmologia;Amil;Portal;67;sim;Realizada;0
+PLA-01133;planilha-recepcao;29/10/2026;05/11/2026;08:30;Dermatologia;Bradesco Saúde;Portal;32;não;Realizada;0
+PLA-01134;planilha-recepcao;06/10/2026;05/11/2026;08:30;Clínica geral;Amil;Recepção;34;não;Não compareceu;0
+PLA-01135;planilha-recepcao;02/11/2026;05/11/2026;09:30;Psiquiatria;Unimed;Portal;83;não;Não compareceu;0
+PLA-01136;planilha-recepcao;15/10/2026;05/11/2026;15:30;Endocrinologia;Amil;Portal;32;não;Não compareceu;0
+PLA-01137;planilha-recepcao;02/11/2026;05/11/2026;09:00;Ortopedia;Particular;Portal;44;sim;Realizada;R$ 300,00
+PLA-01138;planilha-recepcao;31/10/2026;05/11/2026;10:00;Cardiologia;Amil;Portal;47;não;Realizada;0
+PLA-01139;planilha-recepcao;03/11/2026;05/11/2026;11:00;Endocrinologia;Amil;Recepção;39;não;Realizada;0
+PLA-01140;planilha-recepcao;15/10/2026;05/11/2026;13:00;Ginecologia;SulAmérica;Portal;72;sim;Realizada;0
+PLA-01141;planilha-recepcao;04/11/2026;05/11/2026;16:30;Clínica geral;Bradesco Saúde;Recepção;87;sim;Realizada;0
+PLA-01142;planilha-recepcao;31/10/2026;05/11/2026;10:00;Pediatria;Porto Saúde;Portal;7;sim;Realizada;0
+PLA-01143;planilha-recepcao;04/11/2026;05/11/2026;16:00;Pediatria;Porto Saúde;Recepção;15;não;Realizada;0
+PLA-01144;planilha-recepcao;26/10/2026;05/11/2026;09:30;Oftalmologia;Particular;Portal;22;sim;Realizada;-180
+PLA-01145;planilha-recepcao;29/10/2026;05/11/2026;08:30;Endocrinologia;Hapvida;Portal;30;não;Realizada;0
+PLA-01146;planilha-recepcao;22/10/2026;05/11/2026;14:00;Psiquiatria;Particular;Recepção;86;sim;Realizada;R$ 380,00
+PLA-01147;planilha-recepcao;22/10/2026;05/11/2026;13:00;Otorrinolaringologia;SulAmérica;Portal;47;sim;Não compareceu;0
+PLA-01148;planilha-recepcao;05/11/2026;05/11/2026;14:00;Clínica geral;SulAmérica;Telefone;43;sim;Realizada;0
+PLA-01149;planilha-recepcao;31/10/2026;05/11/2026;11:00;Endocrinologia;SulAmérica;Telefone;21;sim;Realizada;0
+PLA-01150;planilha-recepcao;06/11/2026;06/11/2026;08:30;Ortopedia;Unimed;Portal;48;não;Realizada;0
+PLA-01151;planilha-recepcao;30/10/2026;06/11/2026;14:30;Dermatologia;Particular;Portal;27;sim;Não compareceu;R$ 280,00
+PLA-01152;planilha-recepcao;03/11/2026;06/11/2026;16:30;Otorrinolaringologia;Amil;Portal;64;sim;Realizada;0
+PLA-01153;planilha-recepcao;06/11/2026;06/11/2026;16:00;Oftalmologia;Particular;Recepção;24;não;Realizada;R$ 250,00
+PLA-01154;planilha-recepcao;16/10/2026;06/11/2026;16:30;Ginecologia;Particular;Telefone;;sim;Não compareceu;R$ 260,00
+PLA-01155;planilha-recepcao;30/10/2026;06/11/2026;15:00;Urologia;Particular;Recepção;72;não;Cancelada;R$ 290,00
+PLA-01156;planilha-recepcao;30/10/2026;06/11/2026;17:30;Pediatria;Bradesco Saúde;Recepção;9;não;Realizada;0
+PLA-01157;planilha-recepcao;04/11/2026;06/11/2026;09:00;Cardiologia;Particular;Recepção;71;não;Cancelada;R$ 320,00
+PLA-01158;planilha-recepcao;30/10/2026;06/11/2026;10:00;Clínica geral;Unimed;Portal;68;sim;Realizada;0
+PLA-01159;planilha-recepcao;30/10/2026;06/11/2026;08:30;Clínica geral;Particular;Portal;24;sim;Realizada;R$ 180,00
+PLA-01160;planilha-recepcao;30/10/2026;06/11/2026;08:00;Ortopedia;Particular;Recepção;68;não;Cancelada;R$ 300,00
+PLA-01161;planilha-recepcao;27/10/2026;06/11/2026;16:00;Cardiologia;Particular;Portal;34;não;Não compareceu;R$ 320,00
+PLA-01162;planilha-recepcao;05/11/2026;06/11/2026;11:30;Pediatria;SulAmérica;Portal;4;sim;Realizada;0
+PLA-01163;planilha-recepcao;16/10/2026;06/11/2026;09:30;Neurologia;Bradesco Saúde;Portal;;não;Realizada;0
+PLA-01164;planilha-recepcao;23/10/2026;06/11/2026;13:00;Ortopedia;Particular;Recepção;23;não;Não compareceu;R$ 300,00
+PLA-01165;planilha-recepcao;03/11/2026;06/11/2026;11:00;Ortopedia;Particular;Portal;53;sim;Realizada;R$ 300,00
+PLA-01166;planilha-recepcao;06/11/2026;06/11/2026;14:00;Oftalmologia;Particular;Portal;77;sim;Realizada;R$ 250,00
+PLA-01167;planilha-recepcao;06/11/2026;06/11/2026;13:00;Odontologia;Particular;Telefone;21;sim;Não compareceu;R$ 380,00
+PLA-01168;planilha-recepcao;01/11/2026;06/11/2026;16:30;Oftalmologia;Amil;Recepção;19;sim;Realizada;0
+PLA-01169;planilha-recepcao;23/10/2026;06/11/2026;16:00;Clínica geral;Particular;Recepção;;sim;Realizada;R$ 180,00
+PLA-01170;planilha-recepcao;05/11/2026;06/11/2026;15:30;Oftalmologia;Unimed;Portal;32;não;Não compareceu;0
+PLA-01171;planilha-recepcao;27/10/2026;06/11/2026;10:30;Oftalmologia;SulAmérica;Portal;75;não;Realizada;0
+PLA-01172;planilha-recepcao;27/10/2026;06/11/2026;15:00;Endocrinologia;SulAmérica;Portal;58;sim;Realizada;0
+PLA-01173;planilha-recepcao;05/11/2026;06/11/2026;16:00;Ginecologia;Particular;Portal;49;sim;Realizada;R$ 260,00
+PLA-01174;planilha-recepcao;07/10/2026;06/11/2026;09:30;Ortopedia;SulAmérica;Telefone;47;sim;Realizada;0
+PLA-01175;planilha-recepcao;04/11/2026;09/11/2026;14:30;Clínica geral;Unimed;Portal;46;sim;Realizada;0
+PLA-01176;planilha-recepcao;10/10/2026;09/11/2026;09:00;Ortopedia;Bradesco Saúde;Portal;34;sim;Realizada;0
+PLA-01177;planilha-recepcao;07/11/2026;09/11/2026;13:00;Ortopedia;Particular;Telefone;51;não;Realizada;R$ 300,00
+PLA-01178;planilha-recepcao;30/10/2026;09/11/2026;08:30;Neurologia;Porto Saúde;Portal;39;não;Realizada;0
+PLA-01179;planilha-recepcao;10/10/2026;09/11/2026;08:00;Pediatria;Unimed;Recepção;15;não;Realizada;0
+PLA-01180;planilha-recepcao;06/11/2026;09/11/2026;14:30;Neurologia;Amil;Telefone;27;não;Realizada;0
+PLA-01181;planilha-recepcao;30/10/2026;09/11/2026;16:00;Pediatria;Unimed;Portal;15;sim;Realizada;0
+PLA-01182;planilha-recepcao;19/10/2026;09/11/2026;15:00;Neurologia;Bradesco Saúde;Portal;49;sim;Realizada;0
+PLA-01183;planilha-recepcao;26/10/2026;09/11/2026;16:30;Dermatologia;SulAmérica;Portal;66;sim;Realizada;0
+PLA-01184;planilha-recepcao;26/10/2026;09/11/2026;16:00;Pediatria;Particular;Telefone;9;não;Realizada;R$ 220,00
+PLA-01185;planilha-recepcao;07/11/2026;09/11/2026;15:00;Ginecologia;Unimed;Telefone;61;não;Cancelada;0
+PLA-01186;planilha-recepcao;10/10/2026;09/11/2026;09:00;Dermatologia;Particular;Recepção;;sim;Realizada;R$ 280,00
+PLA-01187;planilha-recepcao;26/10/2026;09/11/2026;14:00;Clínica geral;Bradesco Saúde;Recepção;38;não;Realizada;0
+PLA-01188;planilha-recepcao;04/11/2026;09/11/2026;11:00;Psiquiatria;Particular;Portal;66;não;Realizada;R$ 380,00
+PLA-01189;planilha-recepcao;07/11/2026;09/11/2026;13:00;Dermatologia;Particular;Portal;81;sim;Realizada;R$ 280,00
+PLA-01190;planilha-recepcao;10/10/2026;09/11/2026;11:00;Ortopedia;Particular;Recepção;52;sim;Realizada;R$ 300,00
+PLA-01191;planilha-recepcao;26/10/2026;09/11/2026;15:30;Clínica geral;Unimed;Recepção;43;não;Realizada;0
+PLA-01192;planilha-recepcao;06/11/2026;09/11/2026;15:30;Cardiologia;Bradesco Saúde;Portal;46;não;Realizada;0
+PLA-01193;planilha-recepcao;10/10/2026;09/11/2026;08:30;Psiquiatria;SulAmérica;Recepção;64;sim;Realizada;0
+PLA-01194;planilha-recepcao;04/11/2026;09/11/2026;15:00;Cardiologia;Unimed;Telefone;73;sim;Realizada;0
+PLA-01195;planilha-recepcao;04/11/2026;09/11/2026;09:30;Ortopedia;Particular;Recepção;68;não;Realizada;R$ 300,00
+PLA-01196;planilha-recepcao;08/11/2026;09/11/2026;08:30;  CARDIOLOGIA ;Unimed;Recepção;78;não;Realizada;0
+PLA-01197;planilha-recepcao;07/11/2026;09/11/2026;08:00;Psiquiatria;Particular;Portal;69;sim;Realizada;R$ 380,00
+PLA-01198;planilha-recepcao;26/10/2026;09/11/2026;15:30;Ortopedia;Particular;Portal;50;sim;Realizada;R$ 300,00
+PLA-01199;planilha-recepcao;10/10/2026;09/11/2026;17:30;Dermatologia;Hapvida;Telefone;51;sim;Realizada;0
+PLA-01200;planilha-recepcao;19/10/2026;09/11/2026;09:30;Dermatologia;Particular;Portal;23;sim;Realizada;R$ 280,00
+PLA-01201;planilha-recepcao;30/10/2026;09/11/2026;08:30;Otorrinolaringologia;Bradesco Saúde;Recepção;58;sim;Realizada;0
+PLA-01202;planilha-recepcao;07/11/2026;09/11/2026;15:30;Pediatria;Particular;Portal;15;sim;Realizada;R$ 220,00
+PLA-01203;planilha-recepcao;08/11/2026;09/11/2026;08:00;Neurologia;Bradesco Saúde;Portal;82;não;Realizada;0
+PLA-01204;planilha-recepcao;09/11/2026;10/11/2026;11:00;Ginecologia;SulAmérica;Portal;38;não;Realizada;0
+PLA-01205;planilha-recepcao;07/11/2026;10/11/2026;17:00;Pediatria;Bradesco Saúde;Telefone;11;não;Cancelada;0
+PLA-01206;planilha-recepcao;08/11/2026;10/11/2026;15:30;Cardiologia;Particular;Recepção;47;não;Realizada;R$ 320,00
+PLA-01207;planilha-recepcao;10/11/2026;10/11/2026;08:00;Dermatologia;SulAmérica;Telefone;24;sim;Realizada;0
+PLA-01208;planilha-recepcao;05/11/2026;10/11/2026;11:00;Psiquiatria;Hapvida;Portal;36;sim;Realizada;0
+PLA-01209;planilha-recepcao;11/10/2026;10/11/2026;13:30;Neurologia;Unimed;Recepção;64;sim;Realizada;0
+PLA-01210;planilha-recepcao;20/10/2026;10/11/2026;13:00;Cardiologia;Bradesco Saúde;Recepção;62;não;Realizada;0
+PLA-01211;planilha-recepcao;31/10/2026;10/11/2026;13:00;Clínica geral;Unimed;Recepção;45;não;Realizada;0
+PLA-01212;planilha-recepcao;11/10/2026;10/11/2026;08:00;Clínica geral;SulAmérica;Portal;49;sim;Realizada;0
+PLA-01213;planilha-recepcao;31/10/2026;10/11/2026;16:30;Pediatria;Bradesco Saúde;Portal;10;sim;Realizada;0
+PLA-01214;planilha-recepcao;20/10/2026;10/11/2026;11:30;Dermatologia;Bradesco Saúde;Portal;79;não;Realizada;0
+PLA-01215;planilha-recepcao;03/11/2026;10/11/2026;14:00;Ginecologia;SulAmérica;Recepção;71;sim;Realizada;0
+PLA-01216;planilha-recepcao;10/11/2026;10/11/2026;11:30;Urologia;Bradesco Saúde;Recepção;65;sim;Realizada;0
+PLA-01217;planilha-recepcao;27/10/2026;10/11/2026;08:00;Psiquiatria;Particular;Recepção;62;não;Realizada;R$ 380,00
+PLA-01218;planilha-recepcao;08/11/2026;10/11/2026;11:00;Pediatria;Particular;Portal;0;sim;Realizada;R$ 220,00
+PLA-01219;planilha-recepcao;09/11/2026;10/11/2026;09:30;Ortopedia;Unimed;Portal;67;não;Cancelada;0
+PLA-01220;planilha-recepcao;31/10/2026;10/11/2026;13:30;  CARDIOLOGIA ;Amil;Recepção;35;não;Realizada;0
+PLA-01221;planilha-recepcao;27/10/2026;10/11/2026;08:30;Odontologia;Bradesco Saúde;Recepção;73;não;Realizada;0
+PLA-01222;planilha-recepcao;09/11/2026;10/11/2026;14:00;Clínica geral;Unimed;Recepção;70;sim;Realizada;0
+PLA-01223;planilha-recepcao;09/11/2026;10/11/2026;08:30;Endocrinologia;Particular;Telefone;87;sim;Realizada;R$ 300,00
+PLA-01224;planilha-recepcao;11/10/2026;10/11/2026;16:30;Ginecologia;SulAmérica;Portal;41;não;Cancelada;0
+PLA-01225;planilha-recepcao;10/11/2026;10/11/2026;14:30;Ginecologia;Amil;Telefone;79;sim;Realizada;0
+PLA-01226;planilha-recepcao;10/11/2026;10/11/2026;17:30;Ginecologia;Amil;Recepção;59;sim;Realizada;0
+PLA-01227;planilha-recepcao;08/11/2026;10/11/2026;13:30;Clínica geral;SulAmérica;Portal;70;não;Realizada;0
+PLA-01228;planilha-recepcao;08/11/2026;10/11/2026;09:30;Ginecologia;Amil;Portal;48;não;Realizada;0
+PLA-01229;planilha-recepcao;05/11/2026;10/11/2026;08:30;Neurologia;Unimed;Portal;56;não;Realizada;0
+PLA-01230;planilha-recepcao;04/11/2026;11/11/2026;15:30;Neurologia;Unimed;Portal;34;sim;Realizada;0
+PLA-01231;planilha-recepcao;01/11/2026;11/11/2026;10:30;Endocrinologia;Bradesco Saúde;Recepção;69;não;Realizada;0
+PLA-01232;planilha-recepcao;08/11/2026;11/11/2026;11:00;Ortopedia;Bradesco Saúde;recepção;67;sim;Realizada;0
+PLA-01233;planilha-recepcao;01/11/2026;11/11/2026;09:30;Pediatria;Amil;Recepção;10;sim;Realizada;0
+PLA-01234;planilha-recepcao;10/11/2026;11/11/2026;09:30;Oftalmologia;Particular;Recepção;32;não;Cancelada;R$ 250,00
+PLA-01235;planilha-recepcao;06/11/2026;11/11/2026;13:30;Clínica geral;Particular;Portal;54;não;Cancelada;R$ 180,00
+PLA-01236;planilha-recepcao;09/11/2026;11/11/2026;15:30;Urologia;Bradesco Saúde;Portal;42;sim;Realizada;0
+PLA-01237;planilha-recepcao;12/10/2026;11/11/2026;10:30;Clínica geral;SulAmérica;Telefone;26;não;Realizada;0
+PLA-01238;planilha-recepcao;21/10/2026;11/11/2026;09:30;Otorrinolaringologia;Porto Saúde;Recepção;34;sim;Realizada;0
+PLA-01239;planilha-recepcao;21/10/2026;11/11/2026;17:00;Neurologia;Unimed;Recepção;44;sim;Realizada;0
+PLA-01240;planilha-recepcao;21/10/2026;11/11/2026;17:30;Clínica geral;Bradesco Saúde;Telefone;38;sim;Realizada;0
+PLA-01241;planilha-recepcao;06/11/2026;11/11/2026;14:00;Cardiologia;Unimed;Recepção;54;sim;Realizada;0
+PLA-01242;planilha-recepcao;01/11/2026;11/11/2026;13:00;Pediatria;Bradesco Saúde;Portal;9;não;Não compareceu;0
+PLA-01243;planilha-recepcao;10/11/2026;11/11/2026;15:00;Dermatologia;Particular;Portal;50;sim;Realizada;R$ 280,00
+PLA-01244;planilha-recepcao;04/11/2026;11/11/2026;13:00;Pediatria;Particular;Recepção;14;sim;Realizada;R$ 220,00
+PLA-01245;planilha-recepcao;01/11/2026;11/11/2026;15:30;Otorrinolaringologia;Bradesco Saúde;Portal;24;sim;Realizada;0
+PLA-01246;planilha-recepcao;04/11/2026;11/11/2026;11:30;Pediatria;Porto Saúde;Portal;6;sim;Realizada;0
+PLA-01247;planilha-recepcao;10/11/2026;11/11/2026;09:30;Clínica geral;Particular;Portal;59;sim;Realizada;R$ 180,00
+PLA-01248;planilha-recepcao;08/11/2026;11/11/2026;14:30;Dermatologia;Hapvida;Portal;25;sim;Realizada;0
+PLA-01249;planilha-recepcao;16/11/2026;11/11/2026;09:30;Clínica geral;Bradesco Saúde;Recepção;20;sim;Realizada;0
+PLA-01250;planilha-recepcao;11/11/2026;11/11/2026;17:00;Dermatologia;Particular;Portal;54;sim;Realizada;R$ 280,00
+PLA-01251;planilha-recepcao;09/11/2026;11/11/2026;09:00;Oftalmologia;Amil;Portal;20;sim;Realizada;0
+PLA-01252;planilha-recepcao;11/11/2026;11/11/2026;08:30;Clínica geral;Bradesco Saúde;Portal;47;não;Realizada;0
+PLA-01253;planilha-recepcao;09/11/2026;11/11/2026;10:00;Otorrinolaringologia;Hapvida;Telefone;52;sim;Realizada;0
+PLA-01254;planilha-recepcao;08/11/2026;11/11/2026;08:00;Ortopedia;Particular;Telefone;23;sim;Realizada;R$ 300,00
+PLA-01255;planilha-recepcao;29/10/2026;12/11/2026;10:30;Ginecologia;Unimed;Recepção;18;sim;Realizada;0
+PLA-01256;planilha-recepcao;05/11/2026;12/11/2026;17:30;Clínica geral;Particular;Recepção;54;não;Realizada;R$ 180,00
+PLA-01257;planilha-recepcao;07/11/2026;12/11/2026;09:00;Endocrinologia;Unimed;Portal;82;sim;Realizada;0
+PLA-01258;planilha-recepcao;02/11/2026;12/11/2026;08:30;Dermatologia;Bradesco Saúde;Telefone;84;sim;Realizada;0
+PLA-01259;planilha-recepcao;13/10/2026;12/11/2026;14:30;Endocrinologia;Hapvida;Portal;35;sim;Realizada;0
+PLA-01260;planilha-recepcao;22/10/2026;12/11/2026;15:30;Pediatria;Particular;Portal;7;sim;Realizada;R$ 220,00
+PLA-01261;planilha-recepcao;13/10/2026;12/11/2026;15:00;Ginecologia;Porto Saúde;Telefone;82;sim;Realizada;0
+PLA-01262;planilha-recepcao;05/11/2026;12/11/2026;15:30;Clínica geral;Unimed;Telefone;68;não;Realizada;0
+PLA-01263;planilha-recepcao;13/10/2026;12/11/2026;15:30;Ginecologia;Particular;Recepção;69;sim;;R$ 260,00
+PLA-01264;planilha-recepcao;22/10/2026;12/11/2026;09:30;Clínica geral;Unimed;Recepção;83;sim;Realizada;0
+PLA-01265;planilha-recepcao;07/11/2026;12/11/2026;15:30;Ginecologia;Particular;Portal;28;sim;Realizada;R$ 260,00
+PLA-01266;planilha-recepcao;05/11/2026;12/11/2026;16:30;Ortopedia;Particular;Recepção;73;não;Realizada;R$ 300,00
+PLA-01267;planilha-recepcao;22/10/2026;12/11/2026;13:00;Ginecologia;Particular;Portal;57;sim;Realizada;R$ 260,00
+PLA-01268;planilha-recepcao;02/11/2026;12/11/2026;17:00;Endocrinologia;Porto Saúde;Portal;32;sim;Realizada;0
+PLA-01269;planilha-recepcao;09/11/2026;12/11/2026;17:30;Ginecologia;Unimed;Recepção;54;não;Realizada;0
+PLA-01270;planilha-recepcao;11/11/2026;12/11/2026;16:00;Ginecologia;Particular;Recepção;30;sim;Não compareceu;R$ 260,00
+PLA-01271;planilha-recepcao;11/11/2026;12/11/2026;13:00;Pediatria;Unimed;Portal;16;não;Realizada;0
+PLA-01272;planilha-recepcao;10/11/2026;12/11/2026;14:00;Clínica geral;SulAmérica;Portal;70;sim;Realizada;0
+PLA-01273;planilha-recepcao;11/11/2026;12/11/2026;08:00;Ortopedia;Unimed;Recepção;21;não;Realizada;0
+PLA-01274;planilha-recepcao;05/11/2026;12/11/2026;08:00;Oftalmologia;Unimed;Telefone;22;não;Não compareceu;0
+PLA-01275;planilha-recepcao;22/10/2026;12/11/2026;16:00;Clínica geral;Unimed;Telefone;72;não;Realizada;0
+PLA-01276;planilha-recepcao;11/11/2026;30/02/2026;08:30;Otorrinolaringologia;Unimed;Recepção;23;não;Não compareceu;0
+PLA-01277;planilha-recepcao;22/10/2026;12/11/2026;09:30;Urologia;Bradesco Saúde;Recepção;78;não;Cancelada;0
+PLA-01278;planilha-recepcao;10/11/2026;12/11/2026;09:30;Oftalmologia;Bradesco Saúde;Portal;23;sim;Realizada;0
+PLA-01279;planilha-recepcao;29/10/2026;12/11/2026;17:30;Cardiologia;Bradesco Saúde;Telefone;21;sim;Realizada;0
+PLA-01280;planilha-recepcao;30/10/2026;13/11/2026;14:00;Dermatologia;Particular;Telefone;87;não;Realizada;R$ 280,00
+PLA-01281;planilha-recepcao;10/11/2026;13/11/2026;16:00;Oftalmologia;Amil;Telefone;62;não;Realizada;0
+PLA-01282;planilha-recepcao;06/11/2026;13/11/2026;08:30;Ginecologia;Particular;Recepção;57;sim;Realizada;R$ 260,00
+PLA-01283;planilha-recepcao;06/11/2026;13/11/2026;15:00;Ortopedia;Bradesco Saúde;Telefone;65;sim;Realizada;0
+PLA-01284;planilha-recepcao;13/11/2026;13/11/2026;15:00;Ginecologia;Bradesco Saúde;Portal;55;sim;Realizada;0
+PLA-01285;planilha-recepcao;06/11/2026;13/11/2026;14:00;  PSIQUIATRIA ;Bradesco Saúde;Portal;81;sim;Realizada;0
+PLA-01286;planilha-recepcao;08/11/2026;13/11/2026;10:00;Pediatria;Amil;Recepção;14;não;Realizada;0
+PLA-01287;planilha-recepcao;13/11/2026;13/11/2026;14:30;Pediatria;Particular;Portal;8;não;Cancelada;R$ 220,00
+PLA-01288;planilha-recepcao;11/11/2026;13/11/2026;14:30;Clínica geral;Unimed;Portal;72;não;Realizada;0
+PLA-01289;planilha-recepcao;30/10/2026;13/11/2026;11:00;Clínica geral;Particular;Telefone;53;sim;Realizada;R$ 180,00
+PLA-01290;planilha-recepcao;13/11/2026;13/11/2026;14:00;Ginecologia;Unimed;Recepção;68;não;Realizada;0
+PLA-01291;planilha-recepcao;30/10/2026;13/11/2026;13:00;Oftalmologia;Hapvida;Portal;57;sim;Não compareceu;0
+PLA-01292;planilha-recepcao;11/11/2026;13/11/2026;14:00;Ginecologia;Bradesco Saúde;Portal;44;não;Realizada;0
+PLA-01293;planilha-recepcao;10/11/2026;13/11/2026;14:30;Odontologia;SulAmérica;Portal;68;sim;Realizada;0
+PLA-01294;planilha-recepcao;03/11/2026;13/11/2026;16:30;Clínica geral;Particular;Recepção;87;sim;Realizada;R$ 180,00
+PLA-01295;planilha-recepcao;10/11/2026;13/11/2026;17:00;Cardiologia;Unimed;Telefone;58;não;Realizada;0
+PLA-01296;planilha-recepcao;23/10/2026;13/11/2026;09:00;Clínica geral;Unimed;Recepção;70;não;Realizada;0
+PLA-01297;planilha-recepcao;11/11/2026;13/11/2026;14:30;Clínica geral;Unimed;Recepção;43;sim;Realizada;0
+PLA-01298;planilha-recepcao;12/11/2026;13/11/2026;14:30;Ortopedia;Amil;Recepção;25;não;Cancelada;0
+PLA-01299;planilha-recepcao;06/11/2026;13/11/2026;13:00;Neurologia;Hapvida;Telefone;20;não;Realizada;0
+PLA-01300;planilha-recepcao;10/11/2026;13/11/2026;10:30;Endocrinologia;Unimed;Recepção;33;sim;Realizada;0
+PLA-01301;planilha-recepcao;30/10/2026;13/11/2026;13:30;Urologia;Particular;Portal;;sim;Realizada;R$ 290,00
+PLA-01302;planilha-recepcao;03/11/2026;13/11/2026;11:00;Otorrinolaringologia;Particular;Telefone;68;sim;Realizada;R$ 270,00
+PLA-01303;planilha-recepcao;08/11/2026;13/11/2026;13:30;Ginecologia;Porto Saúde;Portal;75;não;Realizada;0
+PLA-01304;planilha-recepcao;03/11/2026;13/11/2026;11:00;Pediatria;Particular;Portal;7;sim;Realizada;R$ 220,00
+PLA-01305;planilha-recepcao;08/11/2026;13/11/2026;10:30;Urologia;Porto Saúde;Portal;64;não;Realizada;0
+PLA-01306;planilha-recepcao;09/11/2026;16/11/2026;15:00;Ortopedia;Bradesco Saúde;Recepção;84;não;Realizada;0
+PLA-01307;planilha-recepcao;02/11/2026;16/11/2026;15:30;Cardiologia;Bradesco Saúde;Telefone;;sim;Realizada;0
+PLA-01308;planilha-recepcao;02/11/2026;16/11/2026;08:00;Dermatologia;Porto Saúde;Recepção;80;sim;Realizada;0
+PLA-01309;planilha-recepcao;16/11/2026;16/11/2026;11:30;Cardiologia;Porto Saúde;Portal;54;não;Realizada;0
+PLA-01310;planilha-recepcao;11/11/2026;16/11/2026;10:00;Clínica geral;SulAmérica;Recepção;87;não;Não compareceu;0
+PLA-01311;planilha-recepcao;11/11/2026;16/11/2026;10:30;Oftalmologia;Unimed;Telefone;32;não;Cancelada;0
+PLA-01312;planilha-recepcao;11/11/2026;16/11/2026;16:00;Ginecologia;Hapvida;Recepção;;não;Realizada;0
+PLA-01313;planilha-recepcao;15/11/2026;16/11/2026;14:00;Cardiologia;Hapvida;Recepção;20;sim;Não compareceu;0
+PLA-01314;planilha-recepcao;17/10/2026;16/11/2026;13:00;Clínica geral;Unimed;Recepção;46;sim;Realizada;0
+PLA-01315;planilha-recepcao;06/11/2026;16/11/2026;08:00;Clínica geral;Unimed;Portal;40;sim;Realizada;0
+PLA-01316;planilha-recepcao;06/11/2026;16/11/2026;17:00;Clínica geral;Bradesco Saúde;Recepção;29;sim;Realizada;0
+PLA-01317;planilha-recepcao;14/11/2026;16/11/2026;10:30;Clínica geral;Unimed;Portal;38;não;Cancelada;0
+PLA-01318;planilha-recepcao;02/11/2026;16/11/2026;11:30;Urologia;Particular;Recepção;29;não;Realizada;R$ 290,00
+PLA-01319;planilha-recepcao;15/11/2026;16/11/2026;14:00;Dermatologia;Unimed;Portal;51;não;Não compareceu;0
+PLA-01320;planilha-recepcao;11/11/2026;16/11/2026;16:30;Oftalmologia;Unimed;Telefone;45;sim;Realizada;0
+PLA-01321;planilha-recepcao;11/11/2026;16/11/2026;08:00;Otorrinolaringologia;Unimed;Recepção;22;sim;Realizada;0
+PLA-01322;planilha-recepcao;06/11/2026;16/11/2026;15:00;Clínica geral;Bradesco Saúde;Telefone;76;sim;Realizada;0
+PLA-01323;planilha-recepcao;02/11/2026;16/11/2026;10:30;Ginecologia;Particular;Recepção;37;não;Cancelada;R$ 260,00
+PLA-01324;planilha-recepcao;26/10/2026;16/11/2026;09:00;Ortopedia;Bradesco Saúde;Telefone;46;sim;Realizada;0
+PLA-01325;planilha-recepcao;15/11/2026;16/11/2026;08:30;Ortopedia;Amil;Telefone;66;não;Realizada;0
+PLA-01326;planilha-recepcao;16/11/2026;16/11/2026;14:30;Cardiologia;Hapvida;Portal;35;sim;Realizada;0
+PLA-01327;planilha-recepcao;15/11/2026;16/11/2026;14:00;Endocrinologia;Particular;Portal;85;sim;Realizada;R$ 300,00
+PLA-01328;planilha-recepcao;14/11/2026;16/11/2026;15:30;Clínica geral;Particular;Portal;71;sim;Realizada;R$ 180,00
+PLA-01329;planilha-recepcao;09/11/2026;16/11/2026;08:00;Ortopedia;Unimed;Portal;58;sim;Realizada;0
+PLA-01330;planilha-recepcao;17/10/2026;16/11/2026;09:30;Psiquiatria;Hapvida;Portal;75;não;Realizada;0
+PLA-01331;planilha-recepcao;15/11/2026;16/11/2026;11:00;Oftalmologia;Particular;Recepção;22;sim;Realizada;R$ 250,00
+PLA-01332;planilha-recepcao;02/11/2026;16/11/2026;15:00;Pediatria;Unimed;Portal;4;sim;Realizada;0
+PLA-01333;planilha-recepcao;13/11/2026;16/11/2026;17:30;Cardiologia;Particular;Portal;86;sim;Realizada;R$ 320,00
+PLA-01334;planilha-recepcao;17/11/2026;17/11/2026;13:00;Pediatria;Particular;Portal;3;sim;Realizada;R$ 220,00
+PLA-01335;planilha-recepcao;10/11/2026;17/11/2026;09:00;Otorrinolaringologia;Hapvida;Recepção;40;sim;Realizada;0
+PLA-01336;planilha-recepcao;16/11/2026;17/11/2026;15:00;Oftalmologia;Unimed;Recepção;28;sim;Realizada;0
+PLA-01337;planilha-recepcao;17/11/2026;17/11/2026;08:30;Otorrinolaringologia;Unimed;Telefone;30;sim;Realizada;0
+PLA-01338;planilha-recepcao;12/11/2026;17/11/2026;17:00;Ginecologia;Unimed;Portal;73;sim;Realizada;0
+PLA-01339;planilha-recepcao;16/11/2026;17/11/2026;13:00;Pediatria;Hapvida;Recepção;4;sim;Realizada;0
+PLA-01340;planilha-recepcao;27/10/2026;17/11/2026;08:00;Endocrinologia;Hapvida;Portal;23;não;Cancelada;0
+PLA-01341;planilha-recepcao;14/11/2026;17/11/2026;08:30;Dermatologia;Unimed;Portal;19;não;Realizada;0
+PLA-01342;planilha-recepcao;03/11/2026;17/11/2026;09:00;Cardiologia;Particular;Portal;59;sim;Realizada;R$ 320,00
+PLA-01343;planilha-recepcao;12/11/2026;17/11/2026;16:30;Cardiologia;Particular;Recepção;25;sim;Realizada;R$ 320,00
+PLA-01344;planilha-recepcao;14/11/2026;17/11/2026;08:30;Dermatologia;Amil;Portal;65;sim;Não compareceu;0
+PLA-01345;planilha-recepcao;03/11/2026;17/11/2026;14:00;Ortopedia;Unimed;Portal;52;sim;Realizada;0
+PLA-01346;planilha-recepcao;10/11/2026;17/11/2026;14:00;Oftalmologia;Unimed;Portal;70;sim;Realizada;0
+PLA-01347;planilha-recepcao;03/11/2026;17/11/2026;14:30;Otorrinolaringologia;Particular;Recepção;72;sim;Realizada;R$ 270,00
+PLA-01348;planilha-recepcao;07/11/2026;17/11/2026;13:00;Ginecologia;Particular;Portal;78;sim;Realizada;R$ 260,00
+PLA-01349;planilha-recepcao;16/11/2026;17/11/2026;13:30;Cardiologia;Particular;Recepção;60;sim;Realizada;R$ 320,00
+PLA-01350;planilha-recepcao;12/11/2026;17/11/2026;14:00;Psiquiatria;Unimed;Portal;78;sim;Realizada;0
+PLA-01351;planilha-recepcao;14/11/2026;17/11/2026;14:30;Psiquiatria;Particular;Recepção;69;não;Realizada;R$ 380,00
+PLA-01352;planilha-recepcao;27/10/2026;17/11/2026;10:00;Pediatria;SulAmérica;Recepção;0;não;Realizada;0
+PLA-01353;planilha-recepcao;10/11/2026;17/11/2026;14:00;Ginecologia;Particular;Recepção;25;sim;Realizada;R$ 260,00
+PLA-01354;planilha-recepcao;03/11/2026;17/11/2026;09:30;Clínica geral;Amil;Portal;20;sim;Realizada;0
+PLA-01355;planilha-recepcao;10/11/2026;17/11/2026;10:30;Clínica geral;Particular;Portal;43;não;Realizada;R$ 180,00
+PLA-01356;planilha-recepcao;07/11/2026;17/11/2026;10:30;Clínica geral;SulAmérica;Recepção;42;sim;Realizada;0
+PLA-01357;planilha-recepcao;03/11/2026;17/11/2026;14:30;Clínica geral;Amil;Recepção;150;não;Realizada;0
+PLA-01358;planilha-recepcao;12/11/2026;17/11/2026;08:00;Cardiologia;Amil;Portal;69;sim;Realizada;0
+PLA-01359;planilha-recepcao;17/11/2026;17/11/2026;09:00;Urologia;Unimed;Portal;31;sim;Realizada;0
+PLA-01360;planilha-recepcao;17/11/2026;17/11/2026;15:00;Psiquiatria;Bradesco Saúde;Recepção;18;sim;Realizada;0
+PLA-01361;planilha-recepcao;04/11/2026;18/11/2026;15:00;Cardiologia;Bradesco Saúde;Recepção;53;sim;Realizada;0
+PLA-01362;planilha-recepcao;16/11/2026;18/11/2026;16:00;Endocrinologia;Unimed;Telefone;55;sim;Realizada;0
+PLA-01363;planilha-recepcao;19/10/2026;18/11/2026;13:00;Clínica geral;Particular;Portal;64;não;Cancelada;R$ 180,00
+PLA-01364;planilha-recepcao;08/11/2026;18/11/2026;14:30;Ginecologia;Amil;Recepção;32;não;Realizada;0
+PLA-01365;planilha-recepcao;18/11/2026;18/11/2026;08:30;Endocrinologia;Amil;Telefone;20;sim;Realizada;0
+PLA-01366;planilha-recepcao;11/11/2026;18/11/2026;17:00;Cardiologia;Particular;Portal;;não;Não compareceu;R$ 320,00
+PLA-01367;planilha-recepcao;19/10/2026;18/11/2026;15:00;Clínica geral;SulAmérica;Telefone;34;não;Realizada;0
+PLA-01368;planilha-recepcao;11/11/2026;18/11/2026;10:00;Clínica geral;SulAmérica;Telefone;55;não;Realizada;0
+PLA-01369;planilha-recepcao;28/10/2026;18/11/2026;09:30;Ginecologia;Porto Saúde;Portal;59;sim;Realizada;0
+PLA-01370;planilha-recepcao;17/11/2026;18/11/2026;10:30;Urologia;Amil;Telefone;34;não;Cancelada;0
+PLA-01371;planilha-recepcao;08/11/2026;18/11/2026;17:00;Cardiologia;SulAmérica;Recepção;84;não;Realizada;0
+PLA-01372;planilha-recepcao;11/11/2026;18/11/2026;10:00;Ortopedia;Hapvida;Portal;45;não;Cancelada;0
+PLA-01373;planilha-recepcao;11/11/2026;18/11/2026;17:00;Endocrinologia;Hapvida;Portal;79;sim;Realizada;0
+PLA-01374;planilha-recepcao;16/11/2026;18/11/2026;11:30;Pediatria;Amil;Portal;16;não;Cancelada;0
+PLA-01375;planilha-recepcao;04/11/2026;18/11/2026;15:00;Ortopedia;SulAmérica;Portal;25;sim;Realizada;0
+PLA-01376;planilha-recepcao;11/11/2026;18/11/2026;17:00;Neurologia;Particular;Recepção;68;não;Não compareceu;R$ 350,00
+PLA-01377;planilha-recepcao;17/11/2026;18/11/2026;11:00;Cardiologia;Amil;Portal;79;sim;Realizada;0
+PLA-01378;planilha-recepcao;08/11/2026;18/11/2026;14:00;Clínica geral;SulAmérica;Portal;;sim;Realizada;0
+PLA-01379;planilha-recepcao;16/11/2026;18/11/2026;13:30;Dermatologia;Amil;Portal;41;não;Não compareceu;0
+PLA-01380;planilha-recepcao;13/11/2026;18/11/2026;10:30;Psiquiatria;Amil;Recepção;64;não;Realizada;0
+PLA-01381;planilha-recepcao;19/10/2026;18/11/2026;09:30;Otorrinolaringologia;Particular;Portal;19;sim;Realizada;R$ 270,00
+PLA-01382;planilha-recepcao;17/11/2026;18/11/2026;10:00;Ginecologia;Particular;Portal;69;sim;Realizada;R$ 260,00
+PLA-01383;planilha-recepcao;13/11/2026;18/11/2026;10:00;Urologia;Hapvida;Portal;19;sim;Realizada;0
+PLA-01384;planilha-recepcao;16/11/2026;18/11/2026;17:30;Endocrinologia;Bradesco Saúde;Recepção;78;não;Realizada;0
+PLA-01385;planilha-recepcao;11/11/2026;18/11/2026;14:30;Psiquiatria;Unimed;Portal;78;não;Realizada;0
+PLA-01386;planilha-recepcao;04/11/2026;18/11/2026;11:30;Clínica geral;Amil;Portal;67;não;Realizada;0
+PLA-01387;planilha-recepcao;16/11/2026;18/11/2026;10:00;Neurologia;Particular;Recepção;55;sim;Realizada;R$ 350,00
+PLA-01388;planilha-recepcao;04/11/2026;18/11/2026;08:00;Ortopedia;Particular;Recepção;;não;Realizada;R$ 300,00
+PLA-01389;planilha-recepcao;11/11/2026;18/11/2026;11:00;Clinica geral;Bradesco Saúde;Recepção;61;sim;Realizada;0
+PLA-01390;planilha-recepcao;29/10/2026;19/11/2026;10:00;Ortopedia;Particular;Telefone;78;não;Realizada;R$ 300,00
+PLA-01391;planilha-recepcao;12/11/2026;19/11/2026;13:30;Dermatologia;Porto Saúde;Portal;69;sim;Realizada;0
+PLA-01392;planilha-recepcao;20/10/2026;19/11/2026;16:30;Neurologia;Amil;Telefone;44;não;Cancelada;0
+PLA-01393;planilha-recepcao;19/11/2026;19/11/2026;08:30;Dermatologia;Unimed;Recepção;21;não;Realizada;0
+PLA-01394;planilha-recepcao;17/11/2026;19/11/2026;14:30;Pediatria;SulAmérica;Recepção;9;não;Remarcada?;0
+PLA-01395;planilha-recepcao;17/11/2026;19/11/2026;16:00;Cardiologia;Unimed;Recepção;44;sim;Realizada;0
+PLA-01396;planilha-recepcao;16/11/2026;19/11/2026;17:30;Cardiologia;SulAmérica;Portal;55;não;Realizada;0
+PLA-01397;planilha-recepcao;18/11/2026;19/11/2026;13:00;Ginecologia;Hapvida;Portal;64;não;Não compareceu;0
+PLA-01398;planilha-recepcao;17/11/2026;19/11/2026;11:30;Clínica geral;Amil;Portal;53;sim;realizada;0
+PLA-01399;planilha-recepcao;19/11/2026;19/11/2026;10:00;Ginecologia;SulAmérica;Portal;64;sim;Realizada;0
+PLA-01400;planilha-recepcao;09/11/2026;19/11/2026;11:30;Cardiologia;Particular;Recepção;36;não;Não compareceu;R$ 320,00
+PLA-01401;planilha-recepcao;16/11/2026;19/11/2026;11:30;Clínica geral;Bradesco Saúde;Recepção;63;não;Realizada;0
+PLA-01402;planilha-recepcao;09/11/2026;19/11/2026;16:00;Cardiologia;Unimed;Telefone;22;sim;Realizada;0
+PLA-01403;planilha-recepcao;20/10/2026;19/11/2026;08:30;Pediatria;Bradesco Saúde;Recepção;11;não;Não compareceu;0
+PLA-01404;planilha-recepcao;19/11/2026;19/11/2026;08:30;Ginecologia;Unimed;Recepção;74;não;Realizada;0
+PLA-01405;planilha-recepcao;29/10/2026;19/11/2026;16:30;Otorrinolaringologia;Unimed;Recepção;48;não;Não compareceu;0
+PLA-01406;planilha-recepcao;20/10/2026;19/11/2026;14:00;Clínica geral;Particular;Recepção;;sim;Realizada;R$ 180,00
+PLA-01407;planilha-recepcao;20/10/2026;19/11/2026;15:00;Ginecologia;Particular;Portal;50;sim;Realizada;R$ 260,00
+PLA-01408;planilha-recepcao;12/11/2026;19/11/2026;08:30;Ortopedia;Hapvida;Portal;48;não;Cancelada;0
+PLA-01409;planilha-recepcao;16/11/2026;19/11/2026;15:30;Dermatologia;Bradesco Saúde;Recepção;85;sim;Não compareceu;0
+PLA-01410;planilha-recepcao;17/11/2026;19/11/2026;14:00;Pediatria;Particular;Portal;9;sim;Realizada;R$ 220,00
+PLA-01411;planilha-recepcao;12/11/2026;19/11/2026;09:00;Psiquiatria;SulAmérica;Portal;32;sim;Não compareceu;0
+PLA-01412;planilha-recepcao;17/11/2026;19/11/2026;11:00;Otorrinolaringologia;SulAmérica;Portal;70;não;Realizada;0
+PLA-01413;planilha-recepcao;29/10/2026;19/11/2026;16:30;Cardiologia;Particular;Recepção;67;não;Cancelada;R$ 320,00
+PLA-01414;planilha-recepcao;20/10/2026;19/11/2026;16:30;Ortopedia;Unimed;Portal;71;não;Cancelada;0
+PLA-01415;planilha-recepcao;20/10/2026;19/11/2026;09:30;Cardiologia;Amil;Portal;;não;Cancelada;0
+PLA-01416;planilha-recepcao;12/11/2026;19/11/2026;16:00;Oftalmologia;Bradesco Saúde;Portal;21;sim;Realizada;0
+PLA-01417;planilha-recepcao;17/11/2026;19/11/2026;09:00;Clínica geral;SulAmérica;Portal;23;não;Realizada;0
+PLA-01418;planilha-recepcao;18/11/2026;19/11/2026;17:00;Dermatologia;Unimed;Recepção;56;sim;Realizada;0
+PLA-01419;planilha-recepcao;13/11/2026;20/11/2026;17:30;Psiquiatria;Particular;Recepção;61;não;Realizada;R$ 380,00
+PLA-01420;planilha-recepcao;30/10/2026;20/11/2026;11:00;Ortopedia;Unimed;Portal;20;não;Realizada;0
+PLA-01421;planilha-recepcao;19/11/2026;20/11/2026;15:30;Clínica geral;Unimed;Portal;57;sim;Realizada;0
+PLA-01422;planilha-recepcao;10/11/2026;20/11/2026;11:00;Endocrinologia;Unimed;Recepção;21;não;Realizada;0
+PLA-01423;planilha-recepcao;17/11/2026;20/11/2026;09:00;Cardiologia;Amil;Portal;53;não;Não compareceu;0
+PLA-01424;planilha-recepcao;10/11/2026;20/11/2026;13:30;Cardiologia;Unimed;Portal;53;sim;Realizada;0
+PLA-01425;planilha-recepcao;18/11/2026;20/11/2026;11:00;Oftalmologia;Unimed;Portal;79;sim;Realizada;0
+PLA-01426;planilha-recepcao;20/11/2026;20/11/2026;09:00;Clínica geral;Bradesco Saúde;Recepção;56;sim;Realizada;0
+PLA-01427;planilha-recepcao;21/10/2026;20/11/2026;14:00;Cardiologia;Amil;Recepção;54;não;Realizada;0
+PLA-01428;planilha-recepcao;20/11/2026;20/11/2026;17:30;Clínica geral;Particular;Recepção;80;sim;Realizada;R$ 180,00
+PLA-01429;planilha-recepcao;10/11/2026;20/11/2026;09:00;Clínica geral;Hapvida;Portal;18;sim;Realizada;0
+PLA-01430;planilha-recepcao;30/10/2026;20/11/2026;08:30;Pediatria;Particular;Portal;;sim;Realizada;R$ 220,00
+PLA-01431;planilha-recepcao;17/11/2026;20/11/2026;11:00;Clinica geral;Particular;Recepção;83;não;Realizada;R$ 180,00
+PLA-01432;planilha-recepcao;17/11/2026;20/11/2026;15:00;Dermatologia;Hapvida;Portal;18;sim;Realizada;0
+PLA-01433;planilha-recepcao;13/11/2026;20/11/2026;15:00;Endocrinologia;Unimed;Recepção;21;sim;Realizada;0
+PLA-01434;planilha-recepcao;10/11/2026;20/11/2026;15:00;Ginecologia;SulAmérica;Telefone;57;não;Realizada;0
+PLA-01435;planilha-recepcao;15/11/2026;20/11/2026;14:30;Ortopedia;Amil;Portal;73;sim;Realizada;0
+PLA-01436;planilha-recepcao;30/10/2026;20/11/2026;11:00;Pediatria;Amil;Telefone;10;não;Realizada;0
+PLA-01437;planilha-recepcao;10/11/2026;20/11/2026;08:30;Clínica geral;Particular;Portal;62;sim;Realizada;R$ 180,00
+PLA-01438;planilha-recepcao;06/11/2026;20/11/2026;11:30;Clínica geral;SulAmérica;Portal;41;sim;;0
+PLA-01438;planilha-recepcao;06/11/2026;20/11/2026;11:30;Clínica geral;SulAmérica;Portal;41;sim;Realizada;0
+PLA-01439;planilha-recepcao;13/11/2026;20/11/2026;16:00;Psiquiatria;Unimed;Portal;48;sim;Realizada;0
+PLA-01440;planilha-recepcao;18/11/2026;20/11/2026;16:30;Ginecologia;SulAmérica;Portal;;sim;Realizada;0
+PLA-01441;planilha-recepcao;30/10/2026;20/11/2026;08:30;Pediatria;Amil;Portal;15;sim;Realizada;0
+PLA-01442;planilha-recepcao;17/11/2026;20/11/2026;10:30;Ginecologia;Particular;Recepção;68;sim;Realizada;R$ 260,00
+PLA-01443;planilha-recepcao;18/11/2026;20/11/2026;16:30;Dermatologia;Particular;Telefone;72;não;Realizada;R$ 280,00
+PLA-01444;planilha-recepcao;21/10/2026;20/11/2026;09:30;Clínica geral;SulAmérica;Portal;34;sim;Realizada;0
+PLA-01445;planilha-recepcao;13/11/2026;20/11/2026;13:00;Oftalmologia;Unimed;Telefone;29;sim;Realizada;0
+PLA-01446;planilha-recepcao;06/11/2026;20/11/2026;17:30;Ortopedia;Bradesco Saúde;Portal;29;sim;Não compareceu;0
+PLA-01447;planilha-recepcao;06/11/2026;20/11/2026;15:30;Pediatria;Particular;Portal;12;não;Realizada;R$ 220,00
+PLA-01448;planilha-recepcao;02/11/2026;23/11/2026;13:30;Dermatologia;Amil;Portal;73;não;Cancelada;0
+PLA-01449;planilha-recepcao;09/11/2026;23/11/2026;09:30;Ortopedia;Hapvida;Recepção;79;sim;Realizada;0
+PLA-01450;planilha-recepcao;13/11/2026;23/11/2026;09:00;Ortopedia;Particular;Telefone;78;não;Realizada;R$ 300,00
+PLA-01451;planilha-recepcao;23/11/2026;23/11/2026;08:30;Urologia;SulAmérica;Telefone;55;sim;Realizada;0
+PLA-01452;planilha-recepcao;09/11/2026;23/11/2026;16:30;Clínica geral;Bradesco Saúde;Telefone;34;sim;Realizada;0
+PLA-01453;planilha-recepcao;09/11/2026;23/11/2026;11:30;Clínica geral;Particular;Telefone;53;sim;Realizada;R$ 180,00
+PLA-01454;planilha-recepcao;18/11/2026;23/11/2026;14:00;Clínica geral;Particular;Recepção;85;sim;Não compareceu;R$ 180,00
+PLA-01455;planilha-recepcao;13/11/2026;23/11/2026;13:00;Clínica geral;Bradesco Saúde;Portal;77;não;Realizada;0
+PLA-01456;planilha-recepcao;16/11/2026;23/11/2026;17:00;Clínica geral;Porto Saúde;Portal;34;não;Realizada;0
+PLA-01457;planilha-recepcao;18/11/2026;23/11/2026;08:30;Endocrinologia;Unimed;Portal;49;sim;Realizada;0
+PLA-01458;planilha-recepcao;24/10/2026;23/11/2026;08:30;Psiquiatria;Particular;Portal;68;sim;Realizada;R$ 380,00
+PLA-01459;planilha-recepcao;09/11/2026;23/11/2026;15:00;Psiquiatria;Bradesco Saúde;Portal;43;não;Não compareceu;0
+PLA-01460;planilha-recepcao;13/11/2026;23/11/2026;17:30;Clínica geral;Hapvida;Telefone;85;sim;Realizada;0
+PLA-01461;planilha-recepcao;22/11/2026;23/11/2026;15:00;Cardiologia;Amil;Portal;76;sim;Realizada;0
+PLA-01462;planilha-recepcao;21/11/2026;23/11/2026;14:30;Pediatria;Particular;Telefone;13;sim;Realizada;R$ 220,00
+PLA-01463;planilha-recepcao;24/10/2026;23/11/2026;11:00;Ortopedia;Particular;Portal;69;sim;Realizada;R$ 300,00
+PLA-01464;planilha-recepcao;09/11/2026;23/11/2026;16:30;Clínica geral;Unimed;Recepção;60;sim;Realizada;0
+PLA-01465;planilha-recepcao;13/11/2026;23/11/2026;13:30;Pediatria;Bradesco Saúde;Portal;3;não;Não compareceu;0
+PLA-01466;planilha-recepcao;13/11/2026;23/11/2026;15:00;Dermatologia;Particular;Telefone;46;não;Realizada;R$ 280,00
+PLA-01467;planilha-recepcao;22/11/2026;23/11/2026;13:00;Cardiologia;Amil;Recepção;87;não;Realizada;0
+PLA-01468;planilha-recepcao;02/11/2026;23/11/2026;17:00;Dermatologia;Particular;Telefone;69;sim;Realizada;R$ 280,00
+PLA-01469;planilha-recepcao;18/11/2026;23/11/2026;08:30;Clínica geral;Unimed;Portal;39;sim;Realizada;0
+PLA-01470;planilha-recepcao;16/11/2026;23/11/2026;17:00;Ginecologia;SulAmérica;Recepção;37;não;Não compareceu;0
+PLA-01471;planilha-recepcao;23/11/2026;23/11/2026;08:30;Dermatologia;Porto Saúde;Telefone;26;sim;Realizada;0
+PLA-01471;planilha-recepcao;23/11/2026;23/11/2026;08:30;Dermatologia;Porto Saúde;Telefone;26;sim;Realizada;0
+PLA-01472;planilha-recepcao;13/11/2026;23/11/2026;10:30;Oftalmologia;Bradesco Saúde;Portal;74;não;Realizada;0
+PLA-01473;planilha-recepcao;16/11/2026;23/11/2026;17:00;Cardiologia;Porto Saúde;Recepção;39;sim;Realizada;0
+PLA-01474;planilha-recepcao;02/11/2026;23/11/2026;08:30;Cardiologia;Hapvida;Portal;40;não;Cancelada;0
+PLA-01475;planilha-recepcao;24/11/2026;24/11/2026;11:30;Clínica geral;Bradesco Saúde;Recepção;76;não;Cancelada;0
+PLA-01476;planilha-recepcao;17/11/2026;24/11/2026;16:00;Otorrinolaringologia;SulAmérica;Recepção;85;sim;Realizada;0
+PLA-01477;planilha-recepcao;21/11/2026;24/11/2026;14:30;Dermatologia;SulAmérica;Recepção;62;sim;Realizada;0
+PLA-01478;planilha-recepcao;17/11/2026;24/11/2026;08:30;Psiquiatria;Particular;Telefone;87;sim;Realizada;R$ 380,00
+PLA-01479;planilha-recepcao;21/11/2026;24/11/2026;16:30;Ginecologia;SulAmérica;Portal;55;sim;Realizada;0
+PLA-01480;planilha-recepcao;10/11/2026;24/11/2026;13:00;Dermatologia;Bradesco Saúde;Recepção;30;sim;Não compareceu;0
+PLA-01481;planilha-recepcao;19/11/2026;24/11/2026;10:00;Clínica geral;Unimed;Portal;43;não;Realizada;0
+PLA-01482;planilha-recepcao;03/11/2026;24/11/2026;17:00;Clínica geral;Amil;Portal;68;sim;Realizada;0
+PLA-01483;planilha-recepcao;23/11/2026;24/11/2026;11:30;Neurologia;Particular;Recepção;44;sim;Realizada;R$ 350,00
+PLA-01484;planilha-recepcao;03/11/2026;24/11/2026;10:30;Psiquiatria;Particular;Portal;26;sim;Realizada;R$ 380,00
+PLA-01485;planilha-recepcao;21/11/2026;24/11/2026;08:30;Ginecologia;Unimed;Portal;64;não;Cancelada;0
+PLA-01486;planilha-recepcao;19/11/2026;24/11/2026;13:00;Clínica geral;Amil;Portal;70;sim;Realizada;0
+PLA-01487;planilha-recepcao;21/11/2026;24/11/2026;13:30;Clínica geral;Unimed;Portal;73;sim;Realizada;0
+PLA-01488;planilha-recepcao;21/11/2026;24/11/2026;14:30;Neurologia;Particular;Portal;56;sim;Não compareceu;R$ 350,00
+PLA-01489;planilha-recepcao;14/11/2026;24/11/2026;10:30;Neurologia;Bradesco Saúde;Portal;59;não;Não compareceu;0
+PLA-01490;planilha-recepcao;22/11/2026;24/11/2026;15:00;Oftalmologia;Particular;Portal;82;sim;Realizada;R$ 250,00
+PLA-01491;planilha-recepcao;17/11/2026;24/11/2026;13:30;Pediatria;SulAmérica;recepção;7;não;Cancelada;0
+PLA-01492;planilha-recepcao;23/11/2026;24/11/2026;11:30;Clínica geral;Bradesco Saúde;Recepção;39;não;Realizada;0
+PLA-01493;planilha-recepcao;10/11/2026;24/11/2026;17:30;Cardiologia;Unimed;Telefone;78;não;Realizada;0
+PLA-01494;planilha-recepcao;23/11/2026;24/11/2026;16:30;Clínica geral;Unimed;Portal;73;não;Realizada;0
+PLA-01495;planilha-recepcao;22/11/2026;24/11/2026;08:30;Otorrinolaringologia;Porto Saúde;Telefone;;sim;Realizada;0
+PLA-01496;planilha-recepcao;23/11/2026;24/11/2026;09:30;Pediatria;Bradesco Saúde;Portal;0;sim;Realizada;0
+PLA-01497;planilha-recepcao;21/11/2026;24/11/2026;11:00;Ginecologia;Particular;Telefone;74;sim;Realizada;R$ 260,00
+PLA-01498;planilha-recepcao;19/11/2026;24/11/2026;16:00;Pediatria;Porto Saúde;Portal;6;não;Realizada;0
+PLA-01499;planilha-recepcao;10/11/2026;24/11/2026;08:00;Oftalmologia;Amil;Telefone;66;sim;Realizada;0
+PLA-01500;planilha-recepcao;17/11/2026;24/11/2026;09:00;Cardiologia;Amil;Recepção;45;não;Realizada;0
+PLA-01501;planilha-recepcao;19/11/2026;24/11/2026;08:30;Dermatologia;Particular;Recepção;22;não;Não compareceu;R$ 280,00
+PLA-01502;planilha-recepcao;14/11/2026;24/11/2026;16:00;Oftalmologia;Particular;Telefone;80;sim;Realizada;R$ 250,00
+PLA-01503;planilha-recepcao;19/11/2026;24/11/2026;15:00;Pediatria;Bradesco Saúde;Telefone;11;não;Não compareceu;0
+PLA-01504;planilha-recepcao;26/10/2026;25/11/2026;14:30;Pediatria;Unimed;Telefone;5;não;Realizada;0
+PLA-01505;planilha-recepcao;18/11/2026;25/11/2026;10:00;Clínica geral;Bradesco Saúde;Recepção;31;não;Cancelada;0
+PLA-01506;planilha-recepcao;15/11/2026;25/11/2026;09:00;Endocrinologia;Hapvida;Recepção;;sim;Realizada;0
+PLA-01507;planilha-recepcao;22/11/2026;25/11/2026;16:30;Pediatria;Particular;Recepção;6;não;Realizada;R$ 220,00
+PLA-01508;planilha-recepcao;22/11/2026;25/11/2026;08:00;Dermatologia;Amil;Telefone;29;não;Realizada;0
+PLA-01509;planilha-recepcao;22/11/2026;25/11/2026;13:00;Psiquiatria;Unimed;Telefone;85;sim;Realizada;0
+PLA-01510;planilha-recepcao;25/11/2026;25/11/2026;10:30;Cardiologia;Unimed;Recepção;36;sim;Realizada;0
+PLA-01511;planilha-recepcao;15/11/2026;25/11/2026;16:00;Clínica geral;Particular;Portal;83;sim;Realizada;R$ 180,00
+PLA-01512;planilha-recepcao;11/11/2026;25/11/2026;08:30;Urologia;Particular;telefone;;sim;Realizada;R$ 290,00
+PLA-01513;planilha-recepcao;23/11/2026;25/11/2026;09:00;Otorrinolaringologia;Unimed;Portal;;não;Realizada;0
+PLA-01514;planilha-recepcao;11/11/2026;25/11/2026;09:00;Psiquiatria;SulAmérica;Telefone;40;sim;Não compareceu;0
+PLA-01515;planilha-recepcao;15/11/2026;25/11/2026;09:00;Cardiologia;Particular;Recepção;22;sim;Realizada;R$ 320,00
+PLA-01516;planilha-recepcao;15/11/2026;25/11/2026;11:00;Clínica geral;Unimed;Portal;65;sim;Realizada;0
+PLA-01517;planilha-recepcao;26/10/2026;25/11/2026;09:00;  PEDIATRIA ;Bradesco Saúde;Recepção;16;sim;Realizada;0
+PLA-01518;planilha-recepcao;20/11/2026;25/11/2026;14:00;Dermatologia;Particular;Portal;28;sim;Realizada;R$ 280,00
+PLA-01519;planilha-recepcao;23/11/2026;25/11/2026;14:30;Cardiologia;SulAmérica;Portal;20;sim;Realizada;0
+PLA-01520;planilha-recepcao;24/11/2026;25/11/2026;10:00;Clínica geral;SulAmérica;Recepção;68;sim;Realizada;0
+PLA-01521;planilha-recepcao;23/11/2026;25/11/2026;13:00;Pediatria;Hapvida;Portal;3;não;Realizada;0
+PLA-01522;planilha-recepcao;18/11/2026;25/11/2026;10:30;Clínica geral;Particular;Telefone;62;sim;Realizada;R$ 180,00
+PLA-01523;planilha-recepcao;23/11/2026;25/11/2026;08:00;Ginecologia;Particular;Telefone;20;talvez;Realizada;R$ 260,00
+PLA-01524;planilha-recepcao;18/11/2026;25/11/2026;17:30;Oftalmologia;Unimed;Recepção;21;não;Realizada;0
+PLA-01525;planilha-recepcao;20/11/2026;25/11/2026;17:00;Dermatologia;Particular;Portal;31;sim;Realizada;R$ 280,00
+PLA-01526;planilha-recepcao;22/11/2026;25/11/2026;14:00;Cardiologia;Particular;Telefone;28;não;Realizada;R$ 320,00
+PLA-01527;planilha-recepcao;23/11/2026;25/11/2026;13:00;Psiquiatria;Hapvida;Portal;65;sim;Realizada;0
+PLA-01528;planilha-recepcao;26/10/2026;25/11/2026;10:00;Clínica geral;Particular;Portal;55;sim;Realizada;R$ 180,00
+PLA-01529;planilha-recepcao;23/11/2026;25/11/2026;10:30;Cardiologia;Particular;Portal;29;sim;Realizada;R$ 320,00
+PLA-01530;planilha-recepcao;21/11/2026;26/11/2026;09:30;Ginecologia;Unimed;Portal;53;não;Realizada;0
+PLA-01531;planilha-recepcao;21/11/2026;26/11/2026;15:00;Pediatria;Bradesco Saúde;Portal;9;não;Realizada;0
+PLA-01532;planilha-recepcao;16/11/2026;26/11/2026;11:00;Ortopedia;Bradesco Saúde;Portal;;sim;Realizada;0
+PLA-01533;planilha-recepcao;21/11/2026;26/11/2026;13:00;Ortopedia;Bradesco Saúde;Portal;63;sim;Realizada;0
+PLA-01534;planilha-recepcao;12/11/2026;26/11/2026;17:00;Cardiologia;Particular;Recepção;46;não;Cancelada;R$ 320,00
+PLA-01535;planilha-recepcao;16/11/2026;26/11/2026;17:30;Dermatologia;Particular;Telefone;59;não;Realizada;R$ 280,00
+PLA-01536;planilha-recepcao;27/10/2026;26/11/2026;09:00;Clínica geral;Porto Saúde;Recepção;47;não;Não compareceu;0
+PLA-01537;planilha-recepcao;27/10/2026;26/11/2026;09:00;Psiquiatria;Particular;Recepção;38;não;Não compareceu;R$ 380,00
+PLA-01538;planilha-recepcao;05/11/2026;26/11/2026;15:30;Pediatria;Bradesco Saúde;Recepção;5;não;Cancelada;0
+PLA-01539;planilha-recepcao;05/11/2026;26/11/2026;13:00;Psiquiatria;Hapvida;Portal;25;não;Não compareceu;0
+PLA-01540;planilha-recepcao;12/11/2026;26/11/2026;10:30;Oftalmologia;Unimed;Portal;;não;Realizada;0
+PLA-01541;planilha-recepcao;19/11/2026;26/11/2026;11:30;Ginecologia;Particular;Portal;83;sim;Realizada;R$ 260,00
+PLA-01541;planilha-recepcao;19/11/2026;26/11/2026;11:30;Ginecologia;Particular;Portal;83;sim;Realizada;R$ 260,00
+PLA-01542;planilha-recepcao;25/11/2026;26/11/2026;13:00;Dermatologia;Amil;Portal;51;sim;Realizada;0
+PLA-01543;planilha-recepcao;25/11/2026;26/11/2026;10:30;Oftalmologia;Amil;Portal;68;não;Realizada;0
+PLA-01544;planilha-recepcao;12/11/2026;26/11/2026;15:00;Pediatria;Hapvida;Recepção;12;sim;Realizada;0
+PLA-01545;planilha-recepcao;19/11/2026;26/11/2026;17:00;Endocrinologia;Unimed;Portal;;sim;Realizada;0
+PLA-01546;planilha-recepcao;05/11/2026;26/11/2026;17:30;Dermatologia;Hapvida;Recepção;40;sim;Realizada;0
+PLA-01547;planilha-recepcao;24/11/2026;26/11/2026;17:30;Ginecologia;Unimed;Telefone;80;sim;Realizada;0
+PLA-01548;planilha-recepcao;19/11/2026;26/11/2026;10:30;Neurologia;Unimed;Telefone;44;sim;Realizada;0
+PLA-01549;planilha-recepcao;12/11/2026;26/11/2026;17:30;Endocrinologia;Bradesco Saúde;Portal;69;não;Realizada;0
+PLA-01550;planilha-recepcao;26/11/2026;26/11/2026;11:30;Ginecologia;SulAmérica;Portal;47;sim;Realizada;0
+PLA-01551;planilha-recepcao;16/11/2026;26/11/2026;16:30;Clínica geral;SulAmérica;Telefone;55;sim;Realizada;0
+PLA-01552;planilha-recepcao;05/11/2026;26/11/2026;09:30;Pediatria;Hapvida;Recepção;11;sim;Realizada;0
+PLA-01553;planilha-recepcao;21/11/2026;26/11/2026;09:00;Ginecologia;Particular;Recepção;81;não;Realizada;R$ 260,00
+PLA-01554;planilha-recepcao;17/11/2026;27/11/2026;10:00;Cardiologia;Unimed;Telefone;19;não;Realizada;0
+PLA-01555;planilha-recepcao;20/11/2026;27/11/2026;14:00;Neurologia;Particular;Portal;58;não;Não compareceu;R$ 350,00
+PLA-01556;planilha-recepcao;17/11/2026;27/11/2026;11:30;Ortopedia;SulAmérica;Portal;49;sim;Realizada;0
+PLA-01557;planilha-recepcao;17/11/2026;27/11/2026;17:30;Pediatria;Unimed;Portal;6;sim;Realizada;0
+PLA-01558;planilha-recepcao;20/11/2026;27/11/2026;13:00;Cardiologia;Particular;Recepção;54;não;Realizada;R$ 320,00
+PLA-01559;planilha-recepcao;06/11/2026;27/11/2026;11:30;Neurologia;Unimed;Recepção;77;não;Realizada;0
+PLA-01560;planilha-recepcao;22/11/2026;27/11/2026;16:00;Ortopedia;Unimed;Portal;19;sim;Não compareceu;0
+PLA-01561;planilha-recepcao;28/10/2026;27/11/2026;15:30;Oftalmologia;Particular;Portal;45;sim;Realizada;R$ 250,00
+PLA-01562;planilha-recepcao;27/11/2026;27/11/2026;13:30;Neurologia;Particular;Recepção;;não;Realizada;R$ 350,00
+PLA-01563;planilha-recepcao;26/11/2026;27/11/2026;15:00;Pediatria;SulAmérica;Portal;8;sim;Realizada;0
+PLA-01564;planilha-recepcao;25/11/2026;27/11/2026;17:30;Clínica geral;Particular;Portal;54;sim;Realizada;R$ 180,00
+PLA-01565;planilha-recepcao;28/10/2026;27/11/2026;08:00;Clínica geral;Particular;Telefone;42;não;Não compareceu;R$ 180,00
+PLA-01566;planilha-recepcao;27/11/2026;27/11/2026;11:00;Ortopedia;Bradesco Saúde;Recepção;56;não;Realizada;0
+PLA-01567;planilha-recepcao;27/11/2026;27/11/2026;10:00;Dermatologia;Unimed;Portal;75;sim;Realizada;0
+PLA-01568;planilha-recepcao;25/11/2026;27/11/2026;10:30;Neurologia;Particular;Portal;63;sim;Realizada;R$ 350,00
+PLA-01569;planilha-recepcao;24/11/2026;27/11/2026;15:30;Clínica geral;Unimed;Portal;38;sim;Realizada;0
+PLA-01570;planilha-recepcao;22/11/2026;27/11/2026;11:30;Cardiologia;Particular;site;44;sim;Realizada;R$ 320,00
+PLA-01571;planilha-recepcao;27/11/2026;27/11/2026;08:30;Ginecologia;Amil;Recepção;53;não;Realizada;0
+PLA-01572;planilha-recepcao;26/11/2026;27/11/2026;11:00;Neurologia;Particular;Portal;54;sim;Realizada;R$ 350,00
+PLA-01573;planilha-recepcao;20/11/2026;27/11/2026;10:00;Pediatria;Porto Saúde;Portal;2;sim;Realizada;0
+PLA-01574;planilha-recepcao;25/11/2026;27/11/2026;17:30;Urologia;Bradesco Saúde;Portal;41;sim;Não compareceu;0
+PLA-01575;planilha-recepcao;24/11/2026;27/11/2026;15:30;Clínica geral;Unimed;Portal;46;sim;Realizada;0
+PLA-01576;planilha-recepcao;28/10/2026;27/11/2026;15:30;Clínica geral;Particular;Portal;52;sim;Realizada;R$ 180,00
+PLA-01577;planilha-recepcao;28/10/2026;27/11/2026;15:30;Cardiologia;SulAmérica;Recepção;76;sim;Realizada;0
+PLA-01578;planilha-recepcao;20/11/2026;27/11/2026;09:00;Cardiologia;Unimed;Recepção;50;sim;Realizada;0
+PLA-01579;planilha-recepcao;17/11/2026;27/11/2026;11:00;Clínica geral;Unimed;Portal;65;sim;Não compareceu;0
+PLA-01580;planilha-recepcao;22/11/2026;27/11/2026;17:30;Clínica geral;Particular;Portal;150;sim;Realizada;R$ 180,00
+PLA-01581;planilha-recepcao;23/11/2026;30/11/2026;14:30;Clínica geral;Unimed;Portal;58;não;Realizada;0
+PLA-01582;planilha-recepcao;27/11/2026;30/11/2026;16:30;Ortopedia;SulAmérica;Portal;27;sim;Realizada;0
+PLA-01583;planilha-recepcao;25/11/2026;30/11/2026;10:30;Ortopedia;Unimed;Recepção;64;sim;Realizada;0
+PLA-01584;planilha-recepcao;30/11/2026;30/11/2026;09:00;Cardiologia;Particular;Recepção;26;sim;Realizada;R$ 320,00
+PLA-01585;planilha-recepcao;30/11/2026;30/11/2026;17:00;Clínica geral;Particular;Portal;64;sim;Realizada;R$ 180,00
+PLA-01586;planilha-recepcao;25/11/2026;30/11/2026;09:00;Clínica geral;SulAmérica;Recepção;38;sim;Realizada;0
+PLA-01587;planilha-recepcao;27/11/2026;30/11/2026;17:00;Pediatria;SulAmérica;Telefone;3;sim;Realizada;0
+PLA-01588;planilha-recepcao;30/11/2026;30/11/2026;16:30;Cardiologia;Unimed;Portal;27;não;Realizada;0
+PLA-01589;planilha-recepcao;23/11/2026;30/11/2026;16:00;Pediatria;Particular;Portal;5;sim;Realizada;R$ 220,00
+PLA-01590;planilha-recepcao;30/11/2026;30/11/2026;11:30;Ortopedia;Unimed;Telefone;23;sim;Realizada;0
+PLA-01591;planilha-recepcao;27/11/2026;30/11/2026;08:30;Clínica geral;Unimed;Portal;71;sim;Realizada;0
+PLA-01592;planilha-recepcao;16/11/2026;30/11/2026;11:30;Pediatria;Bradesco Saúde;Telefone;9;sim;Realizada;0
+PLA-01593;planilha-recepcao;31/10/2026;30/11/2026;09:00;Clínica geral;Porto Saúde;Recepção;61;não;Realizada;0
+PLA-01594;planilha-recepcao;25/11/2026;30/11/2026;15:30;Psiquiatria;Particular;Portal;20;sim;Realizada;R$ 380,00
+PLA-01595;planilha-recepcao;29/11/2026;30/11/2026;11:00;Otorrinolaringologia;Porto Saúde;Recepção;55;sim;Realizada;0
+PLA-01596;planilha-recepcao;09/11/2026;30/11/2026;08:30;Dermatologia;Bradesco Saúde;Portal;70;não;Não compareceu;0
+PLA-01597;planilha-recepcao;30/11/2026;30/11/2026;14:30;Clínica geral;Amil;Recepção;67;não;Realizada;0
+PLA-01598;planilha-recepcao;27/11/2026;30/11/2026;16:00;Ginecologia;Hapvida;Recepção;83;sim;Realizada;0
+PLA-01599;planilha-recepcao;30/11/2026;30/11/2026;17:30;Neurologia;SulAmérica;Recepção;81;não;Realizada;0
+PLA-01600;planilha-recepcao;16/11/2026;30/11/2026;13:30;Clínica geral;Unimed;Recepção;78;não;Não compareceu;0
+PLA-01601;planilha-recepcao;16/11/2026;30/11/2026;10:30;Ginecologia;SulAmérica;Telefone;56;sim;Realizada;0
+PLA-01602;planilha-recepcao;31/10/2026;30/11/2026;17:00;Cardiologia;Amil;Portal;66;sim;Não compareceu;0
+PLA-01603;planilha-recepcao;23/11/2026;30/11/2026;08:30;Dermatologia;Particular;Portal;64;sim;Realizada;R$ 280,00
+PLA-01604;planilha-recepcao;25/11/2026;30/11/2026;11:00;Pediatria;Particular;Recepção;10;não;Não compareceu;R$ 220,00
+PLA-01605;planilha-recepcao;29/11/2026;30/11/2026;17:00;Clínica geral;Particular;Telefone;23;sim;Realizada;R$ 180,00
+PLA-01606;planilha-recepcao;31/10/2026;30/11/2026;11:00;Pediatria;Unimed;Telefone;1;não;Realizada;0
+PLA-01607;planilha-recepcao;20/11/2026;30/11/2026;11:30;Otorrinolaringologia;Particular;Telefone;56;sim;Realizada;R$ 270,00
+PLA-01608;planilha-recepcao;31/10/2026;30/11/2026;16:00;Pediatria;Unimed;Recepção;6;sim;Realizada;0

@@ -1,0 +1,208 @@
+# Pipeline de integração e entrega contínua da API.
+# A cada push e pull request: lint, auditoria de dependências, detecção de segredos, testes com cobertura,
+# validação e análise dos dados, build da imagem Docker com smoke test do health check.
+# Na main: publica a imagem versionada no GitHub Container Registry e confere a versão implantada no Render.
+name: CI/CD
+
+on:
+  push:
+    branches: [main, develop, "feature/**", "bugfix/**", "release/**", "hotfix/**", "docs/**"]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: "22"
+
+jobs:
+  qualidade:
+    name: Lint e dependências
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - name: Análise estática (ESLint)
+        run: npm run lint
+      - name: Vulnerabilidades nas dependências de produção (bloqueia high/critical)
+        run: npm audit --omit=dev --audit-level=high
+
+  segredos:
+    name: Detecção de segredos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Gitleaks em todo o histórico
+        run: docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.21.2 detect --source=/repo --redact --no-banner -v
+
+  testes:
+    name: Testes e cobertura
+    runs-on: ubuntu-latest
+    services:
+      mongo:
+        image: mongo:7
+        ports: ["27017:27017"]
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.adminCommand(\"ping\").ok'"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    env:
+      MONGODB_URI_TESTE: mongodb://127.0.0.1:27017/gestao-consultas-teste
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - name: Testes unitários e de integração com cobertura
+        run: |
+          set -o pipefail
+          npm run test:coverage 2>&1 | tee resultado-testes.txt
+      - name: Resumo no pipeline
+        if: always()
+        run: |
+          {
+            echo "## Testes"
+            grep -E "^ℹ (tests|pass|fail|duration_ms)" resultado-testes.txt | sed 's/^ℹ /- /'
+            echo ""
+            echo "## Cobertura (src/)"
+            echo '```'
+            sed -n '/start of coverage report/,/end of coverage report/p' resultado-testes.txt | grep -E "all files|file  " || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: resultado-testes
+          path: resultado-testes.txt
+
+  dados:
+    name: Qualidade dos dados e análise
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - name: Esquema e regras de qualidade dos CSV (falha se rejeição > 10%)
+        run: npm run dados:validar
+      - name: Dados tratados para a análise
+        run: npm run dados:analise-preparar
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: analise/requirements.txt
+      - run: pip install -r analise/requirements.txt
+      - name: Análise exploratória, testes estatísticos e conferência cruzada com a API
+        run: python analise/analise_atendimentos.py
+      - name: Relatório no resumo do pipeline
+        run: sed 's#](graficos/#](https://github.com/${{ github.repository }}/raw/${{ github.sha }}/analise/resultados/graficos/#g' analise/resultados/relatorio.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: analise-de-dados
+          path: analise/resultados/
+
+  imagem:
+    name: Imagem Docker e smoke test
+    needs: [qualidade, segredos, testes, dados]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      versao: ${{ steps.versao.outputs.versao }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Versão (package.json) e commit
+        id: versao
+        run: |
+          echo "versao=$(node -p 'require("./package.json").version')" >> "$GITHUB_OUTPUT"
+          echo "curto=${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+      - uses: docker/setup-buildx-action@v4
+      - name: Build
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          load: true
+          tags: clinica-backend:ci
+          build-args: |
+            VERSAO=${{ steps.versao.outputs.versao }}
+            GIT_COMMIT=${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Smoke test (banco + API + health check + versão)
+        run: |
+          docker network create ci
+          docker run -d --name mongo --network ci mongo:7
+          until docker exec mongo mongosh --quiet --eval 'db.adminCommand("ping").ok' > /dev/null 2>&1; do sleep 1; done
+          docker run -d --name api --network ci -p 3000:3000 \
+            -e MONGODB_URI=mongodb://mongo:27017/clinica-senai -e JWT_SECRET=ci -e ADMIN_SENHA=ci-senha-123 clinica-backend:ci
+          for tentativa in $(seq 1 30); do
+            if curl -fsS http://localhost:3000/api/health -o health.json; then break; fi
+            sleep 2
+          done
+          cat health.json
+          test "$(jq -r .status health.json)" = "ok"
+          test "$(jq -r .versao health.json)" = "${{ steps.versao.outputs.versao }}"
+          test "$(jq -r .commit health.json)" = "${{ github.sha }}"
+          docker logs api | tail -5
+      - name: Publica a imagem no GitHub Container Registry
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          IMAGEM=ghcr.io/${{ github.repository }}
+          for tag in "${{ steps.versao.outputs.versao }}" "sha-${{ steps.versao.outputs.curto }}" latest; do
+            docker tag clinica-backend:ci "$IMAGEM:$tag"
+            docker push "$IMAGEM:$tag"
+          done
+          echo "Imagem publicada: \`$IMAGEM:${{ steps.versao.outputs.versao }}\` e \`$IMAGEM:sha-${{ steps.versao.outputs.curto }}\`" >> "$GITHUB_STEP_SUMMARY"
+
+  implantacao:
+    name: Implantação no Render
+    needs: imagem
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: producao
+      url: https://clinica-senai-api.onrender.com/api/health
+    steps:
+      - name: Dispara o deploy (se o deploy hook estiver configurado)
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK" > /dev/null && echo "Deploy solicitado ao Render."; else echo "Sem RENDER_DEPLOY_HOOK_URL: o Render faz o deploy automático a cada push na main."; fi
+      - name: Confere que a versão no ar é este commit
+        run: |
+          URL=https://clinica-senai-api.onrender.com/api/health
+          for tentativa in $(seq 1 40); do
+            COMMIT=$(curl -fsS --max-time 60 "$URL" | jq -r '.commit // empty' || true)
+            echo "tentativa $tentativa: commit no ar = ${COMMIT:-indisponível}"
+            if [ "$COMMIT" = "$GITHUB_SHA" ]; then
+              curl -fsS "$URL" | jq . | tee health.json
+              {
+                echo "## Implantação verificada"
+                echo '```json'
+                cat health.json
+                echo '```'
+              } >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "A versão no ar não chegou a este commit em 20 minutos. Veja o painel do Render e docs/operacao.md (recuperação)." >&2
+          exit 1
