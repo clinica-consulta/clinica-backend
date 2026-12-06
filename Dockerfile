@@ -1,12 +1,12 @@
 # Imagem da API Gestão de Consultas. Build reproduzível: npm ci usa o package-lock.json.
 # docker build --build-arg VERSAO=1.16.0 --build-arg GIT_COMMIT=$(git rev-parse HEAD) -t clinica-backend .
 
-FROM node:22-alpine AS dependencias
+FROM node:25-alpine AS dependencias
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
 
-FROM node:22-alpine
+FROM node:25-alpine
 ARG VERSAO=dev
 ARG GIT_COMMIT=local
 LABEL org.opencontainers.image.title="clinica-backend" \
